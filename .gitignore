@@ -1,0 +1,19 @@
+# 原始数据与缓存（可由脚本重建，不入库）
+data/*
+!data/.gitkeep
+
+# 私人交接与会话说明（含邮件往来、签证等个人信息，不公开）
+HANDOFF.md
+CLAUDE.md
+
+# 参考资料：论文 PDF 版权归作者，EDGAR 样本体积大且可重新下载
+refs/*.pdf
+refs/edgar_samples/*.htm
+
+# 本地配置（含 SEC 请求联系人）
+.env.local
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

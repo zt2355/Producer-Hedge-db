@@ -1,0 +1,17 @@
+# Producer Hedge Database (WIP)
+
+A public, point-in-time database of U.S. crude oil producers' hedge positions,
+extracted from SEC 10-Q/10-K filings with AI-assisted parsing.
+
+Status: pilot under construction.
+
+## Layout
+- `src/cqlhedge/` — download, extraction, validation code
+- `scripts/` — one-off probes and pipeline entry points
+- `gold/` — hand-labelled gold standard for measuring extraction accuracy
+- `tests/` — point-in-time and validation assertions
+- `data/` — local cache of raw filings (not committed; rebuilt by scripts)
+
+## Setup
+Set `SEC_USER_AGENT="Your Name your@email"` (SEC rejects requests without a contact),
+either as an environment variable or in `.env.local`.
