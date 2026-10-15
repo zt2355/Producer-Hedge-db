@@ -1,0 +1,79 @@
+{
+  "seed": 20261014,
+  "gold_filings": {
+    "dev": [
+      {
+        "form": "10-K",
+        "period_end": "2024-12-31"
+      },
+      {
+        "form": "10-Q",
+        "period_end": "2025-06-30"
+      }
+    ],
+    "test": [
+      {
+        "form": "10-K",
+        "period_end": "2025-12-31"
+      },
+      {
+        "form": "10-Q",
+        "period_end": "2026-06-30"
+      }
+    ]
+  },
+  "dev": [
+    {
+      "cik": 732834,
+      "company": "CONTINENTAL RESOURCES, INC",
+      "hedger": true
+    },
+    {
+      "cik": 1539838,
+      "company": "Diamondback Energy, Inc.",
+      "hedger": true
+    },
+    {
+      "cik": 1486159,
+      "company": "Chord Energy Corp",
+      "hedger": true
+    },
+    {
+      "cik": 1658566,
+      "company": "Permian Resources Corp",
+      "hedger": true
+    },
+    {
+      "cik": 1090012,
+      "company": "DEVON ENERGY CORP/DE",
+      "hedger": true
+    },
+    {
+      "cik": 821189,
+      "company": "EOG RESOURCES INC",
+      "hedger": false
+    }
+  ],
+  "test": [
+    {
+      "cik": 797468,
+      "company": "OCCIDENTAL PETROLEUM CORP /DE/",
+      "hedger": true
+    },
+    {
+      "cik": 1520006,
+      "company": "Matador Resources Co",
+      "hedger": true
+    },
+    {
+      "cik": 893538,
+      "company": "SM Energy Co",
+      "hedger": true
+    },
+    {
+      "cik": 1792580,
+      "company": "Ovintiv Inc.",
+      "hedger": true
+    }
+  ]
+}

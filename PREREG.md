@@ -140,3 +140,22 @@ Produced by `scripts/build_universe.py` → `scripts/rank_universe.py`; inputs a
   - The 10/11 boundary (SM 110.5 MBbl/d vs California Resources 109 MBbl/d, printed as an
     integer) was re-verified against the 10-K text in the main session.
 - Pending before the list is final: author spot-check of the top-12 citations.
+
+### Appendix B (2026-10-14): pilot list final; dev/test split
+
+- The author spot-checked the citations of the top 12 against the 10-K text: all consistent.
+  The pilot list in Appendix A is final.
+- Operational definition of "company with at least one crude hedge" (§4), fixed before the
+  split and using counts only: at least one crude-oil hedge XBRL fact (bbl unit, non-NGL member)
+  in the 2026-06-30 10-Q (`crude_hedge_facts_latest_10q` in the candidates file). Occidental
+  (1 fact) therefore counts as a hedger; EOG (0) is the only non-hedger.
+- Split (`scripts/split_gold.py`, seed 20261014, output `gold/split.json`):
+  - dev: Continental, Diamondback, Chord, Permian Resources, Devon (hedgers); EOG (non-hedger);
+  - test: Occidental, Matador, SM Energy, Ovintiv (all hedgers).
+- Consequence: the test set has no non-hedger, so the empty-output case is evaluated on dev
+  only. This is a limitation of a single non-hedger, not a change of rule.
+- Contamination check: before the split, only Devon, Diamondback, and EOG filings had been
+  inspected (probe scripts; 2013–2023 Q2 10-Qs and 2026-06-30 10-Qs), none of them gold
+  filings, and all three fell into dev. No test-company filing content has been viewed.
+- Schema work (data dictionary) uses dev companies' non-gold filings only.
+
