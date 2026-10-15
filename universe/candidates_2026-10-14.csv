@@ -1,0 +1,32 @@
+cik,company,revenue_cy2025,active_10q,xbrl_oil_bpd_ref,xbrl_prod_raw,xbrl_prod_unit,xbrl_prod_plausible,latest_10q_period,tenk_url,crude_hedge_facts_latest_10q
+821189,EOG RESOURCES INC,22632000000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/821189/000082118926000054/eog-20251231.htm,0
+797468,OCCIDENTAL PETROLEUM CORP /DE/,21593000000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/797468/000162828026009059/oxy-20251231.htm,1
+1090012,DEVON ENERGY CORP/DE,17188000000,True,389041,142.0,utr:MMBbls,True,2026-06-30,https://www.sec.gov/Archives/edgar/data/1090012/000119312526056485/dvn-20251231.htm,31
+1539838,"Diamondback Energy, Inc.",15026000000,True,497156164,181462000.0,utr:MBbls,False,2026-06-30,https://www.sec.gov/Archives/edgar/data/1539838/000153983826000010/fang-20251231.htm,51
+895126,EXPAND ENERGY Corp,12124000000,True,16164,5.9,utr:MMBbls,True,2026-06-30,https://www.sec.gov/Archives/edgar/data/895126/000089512626000011/exe-20251231.htm,6
+1792580,Ovintiv Inc.,8908000000,True,142740,52.1,utr:MMBbls,True,2026-06-30,https://www.sec.gov/Archives/edgar/data/1792580/000119312526064309/ovv-20251231.htm,12
+33213,EQT Corp,8644211000,True,4888,1784.0,utr:MBbls,True,2026-06-30,https://www.sec.gov/Archives/edgar/data/33213/000003321326000018/eqt-20251231.htm,0
+732834,"CONTINENTAL RESOURCES, INC",7693574000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/732834/000119312526064403/ck0000732834-20251231.htm,6
+821483,"PAR PACIFIC HOLDINGS, INC.",7464650000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/821483/000082148326000005/parr-20251231.htm,9
+1433270,ANTERO RESOURCES Corp,5275823000,True,8219,3.0,utr:MMBbls,True,2026-06-30,https://www.sec.gov/Archives/edgar/data/1433270/000110465926013386/ar-20251231x10k.htm,0
+1658566,Permian Resources Corp,5065211000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/1658566/000165856626000035/pr-20251231.htm,42
+1486159,Chord Energy Corp,4877126000,True,154794521,56500000.0,utr:MBbls,False,2026-06-30,https://www.sec.gov/Archives/edgar/data/1486159/000148615926000005/chrd-20251231.htm,38
+1520006,Matador Resources Co,3696277000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/1520006/000152000626000002/mtdr-20251231.htm,2
+1609253,California Resources Corp,3669000000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/1609253/000160925326000051/crc-20251231.htm,18
+1866175,Crescent Energy Co,3579782000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/1866175/000186617526000026/crgy-20251231.htm,30
+893538,SM Energy Co,3154000000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/893538/000089353826000032/sm-20251231.htm,20
+315852,RANGE RESOURCES CORP,3115515000,True,5413699,1976.0,utr:MMBbls,False,2026-06-30,https://www.sec.gov/Archives/edgar/data/315852/000119312526067292/rrc-20251231.htm,3
+717423,MURPHY OIL CORP,2718823000,True,188767123288,68900000.0,utr:MMBbls,False,2026-06-30,https://www.sec.gov/Archives/edgar/data/717423/000162828026011709/mur-20251231.htm,0
+1104485,"NORTHERN OIL & GAS, INC.",2475723000,True,75646575,27611000.0,utr:MBbls,False,2026-06-30,https://www.sec.gov/Archives/edgar/data/1104485/000110448526000008/nog-20251231.htm,150
+1070412,CNX Resources Corp,2239134000,True,419,153000.0,utr:bbl,False,2026-06-30,https://www.sec.gov/Archives/edgar/data/1070412/000107041226000038/cnx-20251231.htm,0
+23194,COMSTOCK RESOURCES INC,2220289000,True,101370,37.0,utr:MMBbls,True,2026-06-30,https://www.sec.gov/Archives/edgar/data/23194/000119312526059001/crk-20251231.htm,0
+1922446,Diversified Energy Co,1829142000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/1922446/000192244626000020/dec-20251231.htm,4
+1724965,TALOS ENERGY INC.,1780070000,True,65931507,24065.0,utr:MMBbls,False,2026-06-30,https://www.sec.gov/Archives/edgar/data/1724965/000119312526067807/talo-20251231.htm,10
+1789832,Hess Midstream LP,1621300000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/1789832/000119312526071592/hesm-20251231.htm,0
+874499,GULFPORT ENERGY CORP,1422583000,True,5479,2000000.0,utr:bbl,True,2026-06-30,https://www.sec.gov/Archives/edgar/data/874499/000162828026011487/gpor-20251231.htm,8
+2074176,"Viper Energy, Inc.",1395000000,True,48972603,17875000.0,utr:MBbls,False,2026-06-30,https://www.sec.gov/Archives/edgar/data/2074176/000207417626000010/vnom-20251231.htm,26
+1698990,Magnolia Oil & Gas Corp,1311845000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/1698990/000169899026000005/mgy-20251231.htm,2
+1509991,Kosmos Energy Ltd.,1288352000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/1509991/000150999126000017/kos-20251231.htm,45
+1980088,MACH NATURAL RESOURCES LP,1175390000,True,21147945,7719000.0,utr:MBbls,False,2026-06-30,https://www.sec.gov/Archives/edgar/data/1980088/000162828026017249/mnr-20251231.htm,14
+1838406,BKV Corp,1140773000,True,436,159.0,utr:MBbls,False,2026-06-30,https://www.sec.gov/Archives/edgar/data/1838406/000162828026015661/bkv-20251231.htm,0
+1984060,Atlas Energy Solutions Inc.,1095310000,True,,,,,2026-06-30,https://www.sec.gov/Archives/edgar/data/1984060/000119312526067145/aesi-20251231.htm,0

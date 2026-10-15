@@ -1,0 +1,64 @@
+# Data Quality Log
+
+One entry per issue: symptom, root cause, how it was detected, size, and how the pipeline
+handles it. Entries are appended, never rewritten.
+
+## DQ-01 · Submissions API acceptance time is not UTC (2026-10-11)
+
+- **Symptom**: `acceptanceDateTime` in `data.sec.gov/submissions` is labelled `Z`, but it runs
+  one Eastern-time offset ahead of true UTC (+4h under EDT, +5h under EST).
+- **Detection**: compared against `ACCEPTANCE-DATETIME` in the filing header and against the
+  Reg S-T 17:30 ET filing-date rule. Read as UTC, many filings would be accepted after 20:00 ET
+  yet carry same-day filing dates.
+- **Size**: all 204 Devon/Diamondback/EOG 10-Q/10-K filings since 2009 (122 at +4h, 82 at +5h).
+- **Handling**: acceptance time is read from the filing header (`edgar.acceptance_et`) and
+  asserted against the filing date (`pit.check_acceptance`; `scripts/audit_acceptance.py`).
+  A 10-minute grace window after 17:30 covers submission-to-acceptance lag (2 filings).
+
+## DQ-02 · Hedge volume units drop "per day" (2026-10-11)
+
+- **Symptom**: hedge tables print volumes in Bbls/d, but the XBRL unit is `utr:bbl`. Some
+  filers instead tag period totals (Diamondback 2017/2020, e.g., 1,840,000 bbl).
+- **Detection**: probe of Devon, Diamondback, EOG 10-Qs, 2013–2026 (`scripts/probe_xbrl_history.py`),
+  checked against the HTML table headers.
+- **Handling**: the per-day vs total basis is taken from the table header, never from `unitRef`.
+
+## DQ-03 · Mislabelled price units (2026-10-11)
+
+- **Symptom**: Devon tags some $/bbl prices with unit `iso4217:USD/dvn:Customer`; EOG tags a
+  natural gas swap price ($/MMBtu) with `USD/bbl`.
+- **Handling**: units come from table headers; `unitRef` is a cross-check only.
+
+## DQ-04 · Settlement period, instrument, and index live only in member names (2026-10-11)
+
+- **Symptom**: Devon encodes everything in one member
+  (`NYMEXWestTexasIntermediateThreeWayPriceCollarsOilQ3-Q42026Member`); Diamondback and EOG use
+  separate axes but relative years (`DerivativeSettlementYearOneMember`). Concept names change
+  over time (`DerivativeNonmonetaryNotionalAmount` in 2013, `...Volume`/`...EnergyMeasure` later).
+- **Handling**: the LLM maps members plus table context to schema fields; relative years are
+  resolved against the filing's period end. This is the main target of the gold standard.
+
+## DQ-05 · Closed, offsetting, and subsequent-event positions in hedge tables (2026-10-11)
+
+- **Symptom**: EOG tables include closed (`...ClosedMember`) and offsetting contracts;
+  Diamondback 2017 tags hedges entered after period end (`SubsequentEventMember`).
+- **Handling**: `status` and `subsequent_event` fields; such rows are never summed into open
+  positions.
+
+## DQ-06 · Company-level XBRL facts unusable for screening (2026-10-14)
+
+- **Symptom**: while ranking the candidate pool:
+  - `srt:ProvedDevelopedAndUndevelopedReservesProduction` (crude oil member, single dimension)
+    was found for only 21 of 40 companies, and scales were wrong in both directions
+    (Diamondback 181,462,000 tagged `MBbls`, i.e., barrels mislabelled as thousands; small
+    gas producers looked like 100,000+ bbl/d after a magnitude "correction");
+  - crude oil revenue by product dimension was found for about 17 of 40 companies, with at
+    least one implausible value (California Resources $0.09B);
+  - EOG, Occidental, Permian Resources, Matador, and SM Energy appeared to have no reserves
+    production fact at all under the single-dimension filter.
+- **Root cause**: varying member names, extra dimensions (geography), and unit errors.
+- **Handling**: screening uses only non-dimensional revenue (XBRL frames) and the 2026-06-30
+  10-Q filter; production for ranking is read by hand from 10-K text with citations
+  (PREREG.md §2).
+- **Lesson for extraction**: cross-company comparability of dimensional XBRL is poor even for
+  standard concepts; the hedge pipeline must not assume consistent members or units.

@@ -1,0 +1,142 @@
+# Pre-registration: Producer Hedge Database Pilot
+
+Frozen: 2026-10-14. Changes after this date are made **only** as dated appendices at the end
+of this file; the body is never edited.
+
+## 1. Purpose
+
+Build a point-in-time database of U.S. crude oil producers' open hedge positions from SEC
+10-Q/10-K filings, using XBRL facts for numbers and an LLM to map each fact and its table
+context to semantic fields. This pilot measures whether the extraction is accurate enough to
+scale, against a rule-based baseline, on a gold standard labelled before extraction is run.
+
+## 2. Universe and pilot sample
+
+- **Candidate pool, automatic rules** (`scripts/build_universe.py`, output
+  `universe/candidates_2026-10-14.csv`):
+  1. EDGAR filers with SIC 1311 (Crude Petroleum & Natural Gas); integrated majors (SIC 2911)
+     are therefore excluded;
+  2. CY2025 revenue ≥ $1 billion (XBRL frames, maximum over four common revenue concepts);
+  3. filed a 10-Q for the period ended 2026-06-30 (still a U.S. domestic filer, and the latest
+     test-set quarter exists).
+- **Manual exclusions, each with a recorded reason** (`universe/production_manual_2026-10-14.csv`):
+  filers that do not own or operate producing oil and gas properties (refiners, midstream,
+  services); and filers consolidated by another candidate (to avoid counting the same hedges
+  twice).
+- **Ranking**: full-year 2025 average net crude oil production including condensate,
+  excluding NGLs, in bbl/d, read by hand from each FY2025 10-K with section, row label, and
+  printed value recorded. XBRL was tried first and rejected: on 2026-10-14 the reserves
+  roll-forward production fact was missing or mis-scaled for about half of the pool (see
+  `docs/data_quality_log.md`). The author spot-checks the citations of the top 12 before the
+  list is fixed (`scripts/rank_universe.py`).
+- **Pilot sample**: the top 10 remaining candidates by 2025 crude production. Companies are
+  not dropped for not hedging; a company with no crude hedges contributes empty outputs, which
+  are evaluated (an empty filing must produce zero positions).
+- **Pilot window**: every 10-Q and 10-K (and amendments) of the pilot companies with period
+  end from 2024-09-30 to 2026-06-30, i.e., eight quarters.
+- **Known limitation**: the pool is defined as of 2026; companies acquired before then
+  (e.g., Pioneer, Marathon Oil, Endeavor) are absent. Extending history requires a dated
+  universe and a CIK merger map.
+
+## 3. Unit of observation and evaluated fields
+
+One row = one disclosed open hedge position: company × filing × commodity × instrument ×
+pricing index × settlement period. The pilot evaluates **crude oil (incl. condensate)
+positions only**, including basis and roll swaps on crude. Gas and NGL rows may be extracted
+but are not evaluated.
+
+Evaluated fields:
+
+| Field | Values / rule |
+|---|---|
+| `instrument` | swap, two_way_collar, three_way_collar, premium_collar, purchased_put, put_spread, sold_call, sold_put, basis_swap, roll_swap, swaption_or_extendable, other |
+| `index` | normalized pricing index (e.g., WTI_NYMEX, WTI_CUSHING, WTI_MIDLAND, MEH, BRENT, WTI_BRENT_SPREAD) |
+| `settle_start`, `settle_end` | first and last calendar month of the settlement period |
+| `volume_bpd` | volume converted to bbl/d over the settlement period |
+| `volume_basis` | per_day or total, as disclosed |
+| `swap_price`, `floor_price`, `sub_floor_price`, `ceiling_price`, `differential` | $/bbl as disclosed; empty if not applicable |
+| `deferred_premium` | $/bbl; empty if none |
+| `status` | open, closed, offsetting |
+| `subsequent_event` | true if entered after the period end and disclosed as a subsequent event |
+
+## 4. Gold standard
+
+- **Split by company and by time.** Pilot companies with at least one crude hedge in the
+  pilot window are assigned to *dev* or *test* by a seeded shuffle (seed 20261014; dev gets the
+  extra company if odd). Companies without crude hedges are split the same way.
+- **Filings**:
+  - dev: each dev company's 10-K for FY2024 and 10-Q for 2025-06-30;
+  - test: each test company's 10-K for FY2025 and 10-Q for 2026-06-30.
+  Test filings are later in time than dev filings and come from different companies.
+- **Labelling**: positions are entered by reading the HTML hedge tables directly, without
+  looking at XBRL-derived or pipeline outputs for that filing. Labels are written before the
+  extraction pipeline is run on any gold filing. The labeller is Claude, which shares a model
+  family with the extractor; this is disclosed, and the human check below is the safeguard.
+- **Human check (blocking, not optional)**: the author verifies every row flagged uncertain
+  plus a seeded random 30% of the remaining test rows (20% for dev). If the disagreement rate
+  among verified test rows exceeds 5%, the author verifies all test rows. The disagreement
+  rate is reported.
+- **Sealing**: test labels are committed and their SHA-256 recorded in an appendix before the
+  test set is opened.
+
+## 5. Metrics and pass lines
+
+- **Matching**: a predicted position matches a gold position if filing, `instrument`, `index`,
+  `settle_start`, and `settle_end` agree. Numeric fields are correct if equal to the disclosed
+  precision (prices within $0.005, volumes within 0.5 bbl/d).
+- **Reported**: position recall and precision; per-field accuracy on matched positions; and the
+  headline **fully-correct rate** FC = gold positions matched with every field correct ÷ all
+  gold positions. Empty filings count as correct if no positions are predicted.
+- **Baseline**: a rule-based mapper using only XBRL dimension member names, concept names, and
+  regular expressions (no LLM).
+- **Headline ratio**: (1 − FC_llm) / (1 − FC_rule). Below 1 means the LLM pipeline beats the
+  baseline.
+- **Pass lines** (set now): FC_llm ≥ 0.95 **and** ratio ≤ 0.5 on the test set.
+- **Reconciliation gate**: every crude-hedge XBRL fact in a gold filing is either assigned to a
+  row or listed as unmatched with a stated reason; unexplained unmatched facts must be zero.
+- **Uncertainty**: raw counts are always reported. A bootstrap over filings is reported only
+  after it passes a size test on synthetic data with a known answer. With about ten test
+  filings, intervals will be wide; this is stated rather than hidden.
+
+## 6. Procedure and selection discipline
+
+1. All prompt, rule, and schema iteration uses dev filings only.
+2. Before opening the test set, record in an appendix: code commit, prompt hash, model ID,
+   rule-baseline commit, and test-label hash.
+3. Run the test evaluation once with a script that writes results JSON with the commit hash.
+4. Results are reported whether or not pass lines are met. A failed pass line is reported as
+   a negative result, not re-tuned on test.
+5. Any change after opening is evaluated on a fresh holdout (filings accepted after the test
+   opening date, e.g., 2026Q3 10-Qs), never on the opened test set.
+
+## 7. Reproducibility and point-in-time rules
+
+- Acceptance time comes from the filing header (`ACCEPTANCE-DATETIME`, ET); each filing passes
+  `pit.check_acceptance` against the SEC filing date. The submissions-API `acceptanceDateTime`
+  is not used (it runs one ET offset ahead of true UTC).
+- Amended filings are appended as new rows; original rows are never overwritten.
+- LLM calls use temperature 0 and cached raw responses; a rerun from cache must reproduce the
+  output table bit for bit. All iteration over sets is explicitly sorted.
+- Every pipeline step logs its row count; a zero count is an error.
+
+## Appendices
+
+### Appendix A (2026-10-14): realised pilot list
+
+Produced by `scripts/build_universe.py` → `scripts/rank_universe.py`; inputs and citations are in
+`universe/candidates_2026-10-14.csv` and `universe/production_manual_2026-10-14.csv`.
+
+- Automatic rules: 1,382 SIC 1311 filers → 32 with CY2025 revenue ≥ $1B → 31 with a
+  2026-06-30 10-Q (Coterra dropped: acquired by Devon in 2026).
+- Manual exclusions (4): Par Pacific (refiner), Hess Midstream (midstream), Atlas Energy
+  Solutions (proppant/services), Viper Energy (consolidated by Diamondback as a VIE).
+- Pilot (2025 net crude incl. condensate, bbl/d): 1 Occidental 728,000; 2 EOG 521,900;
+  3 Diamondback 497,156; 4 Devon 389,000; 5 Continental 247,019; 6 Ovintiv 209,400;
+  7 Permian Resources 181,819; 8 Chord 154,795; 9 Matador 119,723; 10 SM Energy 110,500.
+  Next: 11 California Resources 109,000; 12 Crescent 104,000.
+- Sensitivity notes (none changes pilot membership):
+  - Ovintiv reports plant condensate under NGLs; crude only would be 142,700 (still rank 8).
+  - Occidental, Crescent, and some gas producers report sales rather than production volumes.
+  - The 10/11 boundary (SM 110.5 MBbl/d vs California Resources 109 MBbl/d, printed as an
+    integer) was re-verified against the 10-K text in the main session.
+- Pending before the list is final: author spot-check of the top-12 citations.
