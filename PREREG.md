@@ -159,3 +159,15 @@ Produced by `scripts/build_universe.py` → `scripts/rank_universe.py`; inputs a
   filings, and all three fell into dev. No test-company filing content has been viewed.
 - Schema work (data dictionary) uses dev companies' non-gold filings only.
 
+### Appendix C (2026-10-14): field clarifications (no change to evaluated fields or pass lines)
+
+Set from dev companies' non-gold filings only; full rules in `docs/data_dictionary.md`.
+- `instrument` describes the payoff structure only; the underlying goes in `index`
+  (e.g., a WTI–Brent "basis put" is `purchased_put` with `index` = WTI_BRENT).
+- `index`: NYMEX WTI and WTI Cushing are one value (`WTI`), being the same contract.
+  The §3 examples `WTI_NYMEX`/`WTI_CUSHING` are merged; `MEH` is named `WTI_HOUSTON`;
+  `WTI_BRENT_SPREAD` is named `WTI_BRENT`; `NYMEX_ROLL`, `WCS`, `LLS` added.
+- `volume_basis`: if a table prints both totals and per-day volumes, `per_day`.
+- A calendar-year settlement label containing the period end means the rest of that year.
+- A position printed in several places of one filing is one row.
+
