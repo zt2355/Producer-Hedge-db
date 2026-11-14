@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ADDED = "2026-11-13"   # 附录 D：漏筛公司的追加日期
 ORIGINAL = {"dev": [732834, 1539838, 1486159, 1658566, 1090012, 821189],
             "test": [797468, 1520006, 893538, 1792580]}   # 10-14 的拆分结果，追加时不得改变
+EXTENSION = [1609253, 1866175]   # California Resources、Crescent（附录 H）
 GOLD_FILINGS = {"dev": ("10-K", "2024-12-31", "10-Q", "2025-06-30"),
                 "test": ("10-K", "2025-12-31", "10-Q", "2026-06-30")}
 
@@ -53,8 +54,15 @@ def main():
         assert a["has_latest_10q"] == "True" and float(a["revenue_cy2025"]) >= 1e9, r["company"]
         out["test"].append({"cik": int(r["cik"]), "company": r["company"],
                             "hedger": int(a["crude_hedge_facts_latest_10q"]) > 0, "added": ADDED})
+    # 附录 H：测试集扩充，取产量排名紧随试点之后的公司（第 13、14 名），同样不洗牌、直接进测试集
+    cand = {r["cik"]: r for r in csv.DictReader((ROOT / "universe" / "candidates_2026-10-14.csv").open())}
+    for cik in EXTENSION:
+        r = cand[str(cik)]
+        out["test"].append({"cik": cik, "company": r["company"],
+                            "hedger": int(r["crude_hedge_facts_latest_10q"]) > 0, "added": ADDED,
+                            "reason": "test-set extension (Appendix H)"})
     assert not {c["cik"] for c in out["dev"]} & {c["cik"] for c in out["test"]}
-    assert len(out["dev"]) + len(out["test"]) == 12
+    assert len(out["dev"]) + len(out["test"]) == 14
     (ROOT / "gold" / "split.json").write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n")
     for k in ("dev", "test"):
         print(k, [(c["company"], "套保" if c["hedger"] else "非套保") for c in out[k]])

@@ -300,3 +300,48 @@ or pass lines):
   so an upper bound): of 278 labelled numbers, 267 (96%) equal a tagged hedge fact and 274
   (99%) equal some tagged fact; 103 of 112 rows have every number among hedge facts. The
   shortfall is Continental (DQ-08). Test coverage is computed at test opening, as counts.
+
+### Appendix H (2026-11-13): rule baseline frozen; test set extended by two companies; extractor model; two forced changes
+
+**Rule baseline.** `src/cqlhedge/rulebase.py` at commit `a896d76`, tuned on dev only: dev FC =
+66/112 = 0.589. It is frozen at that commit. Its remaining dev errors are structural
+(settlement periods or indexes that exist only in table text or footnotes, numbers printed
+only in MD&A, total-versus-daily volume).
+
+**Test set extension (author's decision, 2026-11-13).**
+- Reason: Appendix G showed 40 test rows, 30 of them from one company. The decision rests on
+  row counts only; no extraction of any kind has been run on a test filing and no test label
+  content has been seen by the main session.
+- Rule: add the next companies in the production ranking after the pilot, without a shuffle,
+  to **test**: California Resources (13th) and Crescent Energy (14th in the combined ranking of
+  Appendix D). Both are hedgers under the Appendix B definition (18 and 30 crude-hedge XBRL
+  facts in the 2026-06-30 10-Q). Their production citations were among the top-12 citations
+  spot-checked by the author on 2026-10-14. Gold filings as for other test companies
+  (manifest entries 24–27). The pilot is now 14 companies.
+- **Deviation from §4, stated plainly.** §4 says labels are written before the extraction
+  pipeline is run on any gold filing. The rule baseline has already been run on the dev gold
+  filings. The four new label files are therefore written after a pipeline ran on (other) gold
+  filings. What still holds: labellers read only the filing text through `gold_view.py`, have
+  no access to any pipeline output, and no LLM extraction has been run on anything.
+- **Labellers.** All labels so far were written by Claude Fable 5.2 sub-agents. For the four
+  new filings labeller A is Claude Fable 5.2 and labeller B is Claude Opus 5.5, the same model
+  as the extractor (below). Any row on which they disagree is settled by a third reader
+  (Fable 5.2) who re-reads the filing, and is flagged uncertain.
+- **Reporting.** Test results are reported on all eight test companies (headline), on the six
+  of Appendix D, and on the original four, with per-company figures.
+- **Author check.** The 30% sample for the new rows is drawn separately (same seed), so the
+  sample already drawn for the first 40 rows does not change.
+
+**Extractor.** Claude Opus 5.5 (`claude-opus-5-5`) through the Anthropic API, chosen by the
+author on 2026-11-13 before any LLM extraction. The model is not changed before the test set
+is opened.
+
+**Two changes forced by what was found.**
+- §7 "temperature 0": `claude-opus-5-5` does not accept sampling parameters. Reproducibility is
+  instead: every raw response is cached, and a rerun from cache must reproduce the output
+  table bit for bit. Run-to-run variation is measured by three independent fresh runs on the
+  dev gold filings and reported.
+- §1 "XBRL facts for numbers": not every disclosed position is tagged (DQ-08). The LLM reads the
+  filing text (the same linearised text the labellers read) and extracts the rows; XBRL facts
+  are used to verify numbers. Each number records whether a tagged fact confirms it, and the
+  confirmed share is reported. The reconciliation gate of §5 is unchanged.

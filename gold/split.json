@@ -86,6 +86,20 @@
       "company": "APA Corp",
       "hedger": false,
       "added": "2026-11-13"
+    },
+    {
+      "cik": 1609253,
+      "company": "California Resources Corp",
+      "hedger": true,
+      "added": "2026-11-13",
+      "reason": "test-set extension (Appendix H)"
+    },
+    {
+      "cik": 1866175,
+      "company": "Crescent Energy Co",
+      "hedger": true,
+      "added": "2026-11-13",
+      "reason": "test-set extension (Appendix H)"
     }
   ]
 }
