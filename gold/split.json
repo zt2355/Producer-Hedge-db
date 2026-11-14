@@ -74,6 +74,18 @@
       "cik": 1792580,
       "company": "Ovintiv Inc.",
       "hedger": true
+    },
+    {
+      "cik": 1163165,
+      "company": "CONOCOPHILLIPS",
+      "hedger": false,
+      "added": "2026-11-13"
+    },
+    {
+      "cik": 1841666,
+      "company": "APA Corp",
+      "hedger": false,
+      "added": "2026-11-13"
     }
   ]
 }

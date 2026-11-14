@@ -171,3 +171,59 @@ Set from dev companies' non-gold filings only; full rules in `docs/data_dictiona
 - A calendar-year settlement label containing the period end means the rest of that year.
 - A position printed in several places of one filing is one row.
 
+
+### Appendix D (2026-11-13): two producers omitted from the candidate pool; pilot extended to 12; holdout clarified
+
+Written before any gold label exists and before any test-company hedge disclosure has been
+viewed. Details and root causes are in `docs/data_quality_log.md` DQ-07.
+
+**What was wrong.** A review found two large producers missing from the candidate pool:
+- *APA Corp* (SIC 1311): an execution error of §2 rule 2. APA tags total revenue with a
+  company-extension concept (`apa:RevenuesAndOther`, $9.22B for 2025), has no value under the
+  four us-gaap concepts queried, and was dropped without a message.
+- *ConocoPhillips* (SIC 2911): a design error of §2 rule 1. The rule equated SIC 2911 with
+  integrated majors; ConocoPhillips is an independent producer with no refining.
+
+**Check for further omissions** (`scripts/audit_universe.py` → `universe/audit_2026-11-13.csv`).
+Screening on total assets (CY2025Q4I ≥ $2B) instead of revenue: no other SIC 1311 filer is
+outside the pool except Coterra (Appendix A). Of 15 large SIC 2911 filers, ConocoPhillips is the
+only independent producer; Exxon Mobil (and its holding company) and Chevron remain excluded as
+integrated majors, the rest are refiners, fuel distributors, or a conglomerate. SIC codes other
+than 1311 and 2911 were not searched; this is a stated limitation.
+
+**Eligibility and ranking** (`universe/production_manual_additions_2026-11-13.csv`). Both filed
+a 10-Q for 2026-06-30. 2025 net crude incl. condensate, read from the FY2025 10-K production
+tables: ConocoPhillips 1,145,000 bbl/d (includes equity affiliates 12,000; excludes bitumen
+133,000); APA 237,431 bbl/d (as reported, includes the Egypt noncontrolling interest of 29,267).
+In the combined ranking ConocoPhillips is 1st and APA 7th; Matador and SM Energy become 11th
+and 12th.
+
+**Decision (author, 2026-11-13).**
+- The pilot is extended from 10 to 12 companies: the ten of Appendix A are unchanged, and APA
+  and ConocoPhillips are added. The pilot window (§2) applies to them unchanged.
+- The seeded split of Appendix B is not rerun (dev companies' non-gold filings have been
+  inspected since). Both additions are assigned to **test** without a shuffle; gold filings as
+  for other test companies (FY2025 10-K, 2026-06-30 10-Q). `gold/split.json` marks them `added`.
+- Both have zero crude-hedge XBRL facts in the 2026-06-30 10-Q (counts only), so under the
+  Appendix B definition both are non-hedgers. Gold labels are still read from the HTML: if
+  either discloses positions without XBRL tags, those positions are gold rows.
+
+**Deviations from the frozen body, stated plainly.**
+- §2 says "top 10". A strict re-rank would drop Matador and SM Energy, leaving two hedgers in
+  test (one of them with a single XBRL hedge fact). Keeping them is a deviation, chosen because
+  it cannot improve results: no test filing has been viewed, and the test set only grows.
+- §4 assigns companies by seeded shuffle. The two additions bypass it.
+- To keep the effect visible, test results are reported **both** on all six test companies
+  (headline) and on the original four alone.
+
+**What has been read from the two additions.** Counts of hedge facts in the 2026-06-30 10-Q;
+non-dimensional revenue facts in the FY2025 10-K instance; the FY2025 10-K production tables
+(by a sub-agent with derivative-related text masked; the main session checked only the matched
+number strings). No hedge disclosure of either company has been viewed.
+
+**Holdout (§6 item 5).** The rule stands: a fresh holdout consists of filings accepted after
+the test opening date. The example given (2026Q3 10-Qs) is obsolete, since those were filed in
+early November 2026 before the test set is opened. The expected holdout is the FY2026 10-Ks
+(due February 2027) or later filings.
+
+**Pending.** Author spot-check of the two production citations.

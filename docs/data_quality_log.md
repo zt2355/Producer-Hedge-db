@@ -62,3 +62,26 @@ handles it. Entries are appended, never rewritten.
   (PREREG.md §2).
 - **Lesson for extraction**: cross-company comparability of dimensional XBRL is poor even for
   standard concepts; the hedge pipeline must not assume consistent members or units.
+
+## DQ-07 · Candidate-pool screen silently dropped two large producers (2026-11-13)
+
+- **Symptom**: a review one month after the pilot list was fixed found APA Corp and
+  ConocoPhillips absent from `universe/candidates_2026-10-14.csv`.
+- **Root cause**:
+  - APA tags total revenue with a company-extension concept (`apa:RevenuesAndOther`,
+    $9.22B for 2025), so it has no CY2025 value under any of the four us-gaap revenue concepts
+    queried through XBRL frames and failed the revenue floor without a message;
+  - ConocoPhillips is classified under SIC 2911 (petroleum refining) although it has had no
+    refining since 2012; PREREG §2 treated SIC 2911 as "integrated majors".
+- **Check for further omissions** (`scripts/audit_universe.py`, output
+  `universe/audit_2026-11-13.csv`): screening on `us-gaap:Assets` (CY2025Q4I ≥ $2B) instead of
+  revenue finds no other SIC 1311 filer outside the pool except Coterra (no 2026-06-30 10-Q,
+  already noted in Appendix A). Of the 15 large SIC 2911 filers, ConocoPhillips is the only
+  independent producer; the rest are integrated majors (Exxon Mobil and its holding company,
+  Chevron), refiners or fuel distributors, and one conglomerate.
+- **Not checked**: producers filed under SIC codes other than 1311 and 2911. The E&P-specific
+  XBRL concepts that could support a SIC-free sweep are tagged by too few filers (41 and 23
+  for the two capitalized-cost concepts; DQ-06).
+- **Handling**: PREREG Appendix D.
+- **Lesson**: a screen that depends on a tag must report how many entities had no value, and
+  the large ones among them must be looked at by hand. Same failure class as DQ-06.
