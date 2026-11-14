@@ -15,7 +15,8 @@ XSI_NIL = "{http://www.w3.org/2001/XMLSchema-instance}nil"
 # 套保头寸相关概念：量（历年概念名不同）、各类价格、差价、递延权利金
 HEDGE_CONCEPT = re.compile(
     r"NonmonetaryNotionalAmount|Floor|Cap(Price)?$|Ceiling|SwapType\w*Price|StrikePrice"
-    r"|FixedPrice|Differential|DeferredPremium|ShortPutPrice|LongPutPrice",
+    r"|FixedPrice|Differential|DeferredPremium|ShortPutPrice|LongPutPrice"
+    r"|VolumeHedged|VariablePrice",   # 2026-11-13 在开发集上补充（DQ-08）：Continental 的量、Permian 的价差
     re.I,
 )
 
