@@ -1,0 +1,112 @@
+{
+  "cik": 1792580,
+  "company": "Ovintiv Inc.",
+  "set": "test",
+  "form": "10-Q",
+  "period_end": "2026-06-30",
+  "accession": "0001193125-26-314501",
+  "url": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526314501/ovv-20260630.htm",
+  "labeller": "test-A+B (identical; merged mechanically)",
+  "labelled_on": "2026-11-13",
+  "table_as_of": "2026-06-30",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "file_uncertain": true,
+  "file_uncertain_reason": "[A] The period-end position table (Note 20) prints an oil 'Basis Contracts (1)' line for term 2026 with a fair value only: no notional volume and no price/differential. Footnote (1) says these are oil differential swaps associated with Canadian condensate and WTI. A crude basis position therefore exists but cannot be entered as a row (no volume, no differential); it was left out. The protocol does not say how to treat a crude position line inside the main position table that lacks volume and price. [B] The Note 20 position table (viewer lines 852-895) prints, under 'Oil and NGL Contracts', the line 'Basis Contracts (1) | 2026 | 5' with footnote (1) 'Ovintiv has entered into oil differential swaps associated with Canadian condensate and WTI.' That line carries a term and a fair value but no notional volume and no price, so no row can be written for it. I left it out; the file therefore knowingly omits a crude/condensate basis position that the filing says exists. Whether such a line is in scope is not settled by the protocol.",
+  "labeller_notes": "[A] Only one position table in the filing: Note 20 'Risk Management Positions as at June 30, 2026' (viewer lines 852-895). Crude rows labelled: 4 (one WTI fixed price, two WTI three-way options, one WTI costless collar). Protocol gaps: (1) 'Basis Contracts (1) | 2026 | 5' in the Oil and NGL block - term and fair value only, no volume or price; footnote (1): 'Ovintiv has entered into oil differential swaps associated with Canadian condensate and WTI.' Not labelled; see file_uncertain_reason. (2) 'WTI Fixed Price' under the heading 'Fixed Price Contracts' is not literally called a swap anywhere in the note; the instrument mapping table lists only 'fixed price swaps / price swaps / fixed swaps'. Mapped to swap and flagged uncertain. Also NOT labelled: 'Other Financial Positions | (3)' in the Oil and NGL block (fair value only, no description); all natural gas lines; MD&A 'Company Outlook' sentence as at June 30, 2026 giving only an aggregate hedged oil-and-condensate volume for the remainder of the year without prices (summary sentence, v2 ruling). Item 3 has only a fair-value sensitivity table; MD&A has only gain/loss tables. No subsequent-event derivative disclosure found. Note 9 (NuVista acquisition, closed February 3, 2026, i.e. before period end) shows acquired risk management assets only as a fair value in the purchase price allocation; no separate position table. Bare year '2026' contains the period end, so it is read as July-December 2026; '2027' as the whole year. Combined price cells were assigned in the printed label order: 'sold call / bought put / sold put' -> ceiling / floor / sub-floor; 'sold call / bought put' -> ceiling / floor. Units: Mbbls/d x 1,000 = bbl/d. [B] Only one position table exists: Note 20 'Risk Management Positions as at June 30, 2026' (viewer lines 852-895). Crude lines under the heading 'Oil and NGL Contracts' (US$/bbl): WTI Fixed Price (1 line), WTI Three-Way Options (2 lines: 2026 and 2027), WTI Costless Collars (1 line) - 4 rows labelled. NOT labelled: 'Basis Contracts (1) | 2026 | 5' (oil differential swaps, Canadian condensate vs WTI; term and fair value only, no volume or price - see file_uncertain_reason); 'Other Financial Positions | (3)' (fair value only); 'Oil and NGLs Fair Value Position' (total). Option prices are printed in one cell per line (e.g. '70.57 / 58.35 / 50.09') under the line label 'Sold call / bought put / sold put' (or 'Sold call / bought put'); I assigned them in that printed order (ceiling / floor / sub-floor); cols mode cannot split them because they share one cell (@6). Note 19 (line 817) defines the three-way options as sold call + bought put + sold put and costless collars as sold call + bought put. Bare year '2026' in a 2026-06-30 filing read as July-December 2026 (rule 2); MD&A line 1090 confirms the hedges are 'for the remainder of the year'. The heading groups oil with NGLs; WTI-indexed lines are treated as crude (MD&A speaks of hedged 'oil and condensate production'). Not labelled, by rule: MD&A Company Outlook sentence (line 1090) giving only a total hedged volume as at June 30, 2026 without prices; Item 3 (lines 1696-1705) has only a fair-value sensitivity table; the acquisition note (lines 542-583) and the reconciliation table (lines 921-930) mention acquired contracts only as fair-value amounts. No subsequent-event disclosure of derivative positions was found. Natural gas, physical forward and foreign-currency lines are out of scope. Protocol-uncovered situations in this filing: 2 - (i) the basis-contracts line with a term but no volume or price; (ii) the printed instrument label 'Fixed Price Contracts / WTI Fixed Price' is not literally in the data-dictionary mapping table (which lists 'Fixed price swaps, Price swaps, Fixed swaps'); mapped to swap and flagged uncertain.",
+  "positions": [
+    {
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2026-07",
+      "settle_end": "2026-12",
+      "volume_as_printed": 4000,
+      "volume_basis": "per_day",
+      "swap_price": 61.8,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Fixed Price Contracts - WTI Fixed Price",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "2026",
+      "index_reference": "",
+      "source_locations": [
+        "Note 20 Financial Instruments and Risk Management"
+      ],
+      "source_quote": "Oil and NGL Contracts | US$/bbl | Fixed Price Contracts | WTI Fixed Price | 4.0 Mbbls/d | 2026 | 61.80 | (5)",
+      "notes": "Printed volume 4.0 Mbbls/d entered as 4,000 bbl/d. Last printed number (5) in parentheses is fair value, not a price.",
+      "uncertain": true,
+      "uncertain_reason": "[A] Printed as 'Fixed Price Contracts / WTI Fixed Price', never called a swap; mapped to swap as the most plausible reading of a financial fixed-price derivative in the risk management positions table. The mapping table does not list this label. [B] Instrument printed as 'Fixed Price Contracts' / 'WTI Fixed Price', never called a swap in the position table; the label is not literally in the mapping table. Read as a fixed-price swap (a financial derivative listed among risk management positions with a notional daily volume and a single average price); numbers themselves are unambiguous."
+    },
+    {
+      "instrument": "three_way_collar",
+      "index": "WTI",
+      "settle_start": "2026-07",
+      "settle_end": "2026-12",
+      "volume_as_printed": 46000,
+      "volume_basis": "per_day",
+      "sub_floor_price": 50.09,
+      "floor_price": 58.35,
+      "ceiling_price": 70.57,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "WTI Three-Way Options - Sold call / bought put / sold put",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "2026",
+      "index_reference": "",
+      "source_locations": [
+        "Note 20 Financial Instruments and Risk Management"
+      ],
+      "source_quote": "Oil and NGL Contracts | US$/bbl | WTI Three-Way Options | Sold call / bought put / sold put | 46.0 Mbbls/d | 2026 | 70.57 / 58.35 / 50.09 | (27)",
+      "notes": "Printed volume 46.0 Mbbls/d entered as 46,000 bbl/d. Last printed number is fair value.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "three_way_collar",
+      "index": "WTI",
+      "settle_start": "2027-01",
+      "settle_end": "2027-12",
+      "volume_as_printed": 12400,
+      "volume_basis": "per_day",
+      "sub_floor_price": 50.0,
+      "floor_price": 59.47,
+      "ceiling_price": 91.0,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "WTI Three-Way Options - Sold call / bought put / sold put",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "2027",
+      "index_reference": "",
+      "source_locations": [
+        "Note 20 Financial Instruments and Risk Management"
+      ],
+      "source_quote": "Oil and NGL Contracts | US$/bbl | WTI Three-Way Options | Sold call / bought put / sold put | 12.4 Mbbls/d | 2027 | 91.00 / 59.47 / 50.00 | (4)",
+      "notes": "Printed volume 12.4 Mbbls/d entered as 12,400 bbl/d. Last printed number is fair value.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "two_way_collar",
+      "index": "WTI",
+      "settle_start": "2026-07",
+      "settle_end": "2026-12",
+      "volume_as_printed": 1000,
+      "volume_basis": "per_day",
+      "floor_price": 56.32,
+      "ceiling_price": 67.79,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "WTI Costless Collars - Sold call / bought put",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "2026",
+      "index_reference": "",
+      "source_locations": [
+        "Note 20 Financial Instruments and Risk Management"
+      ],
+      "source_quote": "Oil and NGL Contracts | US$/bbl | WTI Costless Collars | Sold call / bought put | 1.0 Mbbls/d | 2026 | 67.79 / 56.32 | (1)",
+      "notes": "Printed volume 1.0 Mbbls/d entered as 1,000 bbl/d. Last printed number is fair value.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    }
+  ]
+}

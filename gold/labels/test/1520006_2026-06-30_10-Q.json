@@ -1,0 +1,86 @@
+{
+  "cik": 1520006,
+  "company": "Matador Resources Co",
+  "set": "test",
+  "form": "10-Q",
+  "period_end": "2026-06-30",
+  "accession": "0001520006-26-000041",
+  "url": "https://www.sec.gov/Archives/edgar/data/1520006/000152000626000041/mtdr-20260630.htm",
+  "labeller": "test-A+B (identical; merged mechanically)",
+  "labelled_on": "2026-11-13",
+  "table_as_of": "2026-06-30",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "file_uncertain": false,
+  "file_uncertain_reason": "",
+  "labeller_notes": "[A] Crude position tables in Note 8: costless collar table (two oil lines; natural gas line out of scope) and price call table (one oil line). Natural gas swap and natural gas basis differential swap tables are out of scope; 'Total ...' lines are fair-value totals, not positions. Item 3 repeats the introductory sentences and incorporates Note 8 by reference without reprinting the tables. MD&A states that at August 5, 2026 there were no derivative contracts in place for the Midland-Cushing oil price differential for 2026; no oil basis rows. Note 13 Subsequent Events contains no hedge disclosure. PROTOCOL GAP (1): the 'price call' table is a purchased call (MD&A: 'purchased oil call contracts'; Item 3: 'purchased calls to mitigate potential losses associated with our costless collar contracts'), which is not in the instrument list. Labelled as `other` per protocol, but neither the protocol nor the data dictionary says which price field holds the strike of a purchased call (`ceiling_price` is defined as a SOLD call strike). I left all price fields empty and put the printed 'Fixed Price' (strike) in the row's `notes`. Deferred call premiums are mentioned in MD&A only in aggregate (no per-barrel figure), so `deferred_premium` is empty. [B] Crude positions are printed only in Note 8: two 'Oil - WTI' rows in the open costless collar table and one 'Oil - WTI' row in the open price call table, all at June 30, 2026. Out of scope: natural gas collar row, natural gas swap table, natural gas basis differential swap table. Item 3 and MD&A print no per-position volumes or prices (Item 3 incorporates Note 8 by reference). Note 13 Subsequent Events discloses acquisitions only, no derivative positions; no later-dated position table. MD&A states that at August 5, 2026 the company had no derivative contracts for the Midland-Cushing oil differential for 2026 (no rows). CASE NOT COVERED BY PROTOCOL (1): the 'price call' table. The filing's MD&A and Item 3 describe these as purchased oil call contracts with deferred call premiums, bought to mitigate losses on the costless collars when oil prices rise. The instrument list has no purchased-call value (sold_call would be the wrong direction), so the row is entered as instrument 'other' with the strike in notes and no price field filled, and flagged uncertain. The adjudicator may want to rule on (a) the instrument value for purchased calls and (b) whether the printed strike should be carried in a price field. The table's price column is headed 'Fixed Price ($/Bbl)'; Item 3 calls it an 'established strike price'. Deferred premiums are mentioned in MD&A text but no per-barrel premium is printed, so deferred_premium is left empty.",
+  "positions": [
+    {
+      "instrument": "two_way_collar",
+      "index": "WTI",
+      "settle_start": "2026-07",
+      "settle_end": "2026-12",
+      "volume_as_printed": 12328000,
+      "volume_basis": "total",
+      "floor_price": 52.75,
+      "ceiling_price": 66.36,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Costless collar",
+      "index_as_printed": "Oil - WTI",
+      "settle_as_printed": "07/01/2026 - 12/31/2026",
+      "index_reference": "",
+      "source_locations": [
+        "Note 8 Derivative Financial Instruments"
+      ],
+      "source_quote": "The following is a summary of the Company’s open costless collar contracts at June 30, 2026. | Oil - WTI | 07/01/2026 - 12/31/2026 | 12,328,000 | 52.75 | 66.36 | (66,064)",
+      "notes": "Last column is fair value in thousands, not a price.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "two_way_collar",
+      "index": "WTI",
+      "settle_start": "2027-01",
+      "settle_end": "2027-12",
+      "volume_as_printed": 3650000,
+      "volume_basis": "total",
+      "floor_price": 55.0,
+      "ceiling_price": 76.0,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Costless collar",
+      "index_as_printed": "Oil - WTI",
+      "settle_as_printed": "01/01/2027 - 12/31/2027",
+      "index_reference": "",
+      "source_locations": [
+        "Note 8 Derivative Financial Instruments"
+      ],
+      "source_quote": "The following is a summary of the Company’s open costless collar contracts at June 30, 2026. | Oil - WTI | 01/01/2027 - 12/31/2027 | 3,650,000 | 55.00 | 76.00 | (2,807)",
+      "notes": "Last column is fair value in thousands, not a price.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "other",
+      "index": "WTI",
+      "settle_start": "2026-07",
+      "settle_end": "2026-12",
+      "volume_as_printed": 12236000,
+      "volume_basis": "total",
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Price call",
+      "index_as_printed": "Oil - WTI",
+      "settle_as_printed": "07/01/2026 - 12/31/2026",
+      "index_reference": "",
+      "source_locations": [
+        "Note 8 Derivative Financial Instruments"
+      ],
+      "source_quote": "The following is a summary of the Company’s open price call contracts at June 30, 2026. | Oil - WTI | 07/01/2026 - 12/31/2026 | 12,236,000 | 100.00 | (57,059)",
+      "notes": "PURCHASED call option: strike (printed under column 'Fixed Price ($/Bbl)') = 100.00 $/Bbl. Direction is not stated in the table; MD&A refers to 'the deferred call premiums on certain of our purchased oil call contracts' and Item 3 says 'At times we have also purchased calls to mitigate potential losses associated with our costless collar contracts in a rising oil price environment'. Premium is deferred but no per-barrel premium is printed. No price field filled because ceiling_price is defined as a sold-call strike. Last column (57,059 in parentheses) is fair value in thousands (a liability).",
+      "uncertain": true,
+      "uncertain_reason": "[A] Structure not in the instrument list (purchased call) -> `other`; strike 100.00 recorded only in notes. Bought/sold direction inferred from MD&A and Item 3 text, not stated in the table; the printed fair value is a liability, which fits a purchased call only because of the deferred premium. [B] Structure not in the instrument list (purchased call); entered as 'other' with terms in notes. Direction (purchased, not sold) is inferred from MD&A and Item 3 text, not stated in the Note 8 table itself."
+    }
+  ]
+}

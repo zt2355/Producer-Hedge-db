@@ -1,0 +1,18 @@
+{
+  "cik": 1163165,
+  "company": "CONOCOPHILLIPS",
+  "set": "test",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "accession": "0001163165-26-000009",
+  "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm",
+  "labeller": "test-B",
+  "labelled_on": "2026-11-13",
+  "table_as_of": "2025-12-31",
+  "no_crude_positions": true,
+  "no_position_evidence": "MD&A (Business Environment/Outlook): \"As such, we are unhedged, remain committed to our disciplined investment framework and continually monitor market fundamentals\". Note 10 Derivative and Financial Instruments: \"The table below summarizes our net exposures resulting from outstanding commodity derivative contracts:\" | Open Position Long/(Short) | Commodity | Natural gas and power (BCF equivalent) | Fixed price | Basis -- no crude oil line is printed. Item 7A Commodity Price Risk: \"Consistent with our policy to generally remain exposed to market prices, we use swap contracts to convert fixed-price sales contracts, which are often requested by natural gas consumers, to floating market prices.\"",
+  "file_uncertain": true,
+  "file_uncertain_reason": "No sentence states that no crude derivative contracts were outstanding. The conclusion rests on (a) the MD&A statement 'we are unhedged', (b) the net-exposure table listing only natural gas and power, and (c) the absence of any per-position crude table, while the note says the commodity business (including crude oil) uses futures, forwards, swaps and options and reports aggregate commodity-derivative fair values that may include crude contracts held by the Commercial organization.",
+  "labeller_notes": "Derivative note (commodity section) read start to end; Item 7A / Item 3, MD&A outlook and fair-value note also searched (find patterns: swap|collar|hedg|derivative; put/call/floor/ceiling/roll/three-way/costless/fixed price/open position/net exposure/notional/futures/forwards/options; subsequent; per barrel/Bbl/Brent/WTI). The filing discusses commodity derivatives only in aggregate: gross fair values, income-statement gains/losses, and a net-exposure table whose only commodity line is 'Natural gas and power (BCF equivalent)' (fixed price / basis) with volumes and no prices. There is no crude line in that table and no per-position volume-and-price table for crude anywhere in the filing, so there are no rows. No subsequent-event derivative disclosure found. Excluded per v2 ruling: the Surmont contingent consideration arrangement linked to WCS pricing (fair-value note) is contingent consideration, not a position. Foreign-exchange forwards and PALNG interest-rate swaps are out of scope. Not settled by the protocol: what to enter in table_as_of when the filing has no position table; I entered the period end (the date of the aggregate net-exposure table).",
+  "positions": []
+}

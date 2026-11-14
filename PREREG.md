@@ -273,3 +273,30 @@ or pass lines):
   no `test` access precedes this appendix's commit) and apply equally to test labels, the LLM
   pipeline, and the rule baseline.
 - Dev labels were brought in line with v2; the two changes are logged in `gold/corrections.md`.
+
+### Appendix G (2026-11-13): test labels written; composition; author check sample; dev XBRL coverage
+
+- **Test labelling.** Each of the 12 test filings was labelled by two independent sub-agents
+  (`gold/labels_a/`, `gold/labels_b/`). `scripts/gold_compare.py`: A 40 rows, B 40 rows; all 40
+  pairs agree on every evaluated field; no row appears on one side only; `table_as_of` and the
+  no-position conclusion agree for every filing.
+- **Deviation from Appendix E.** With no disagreement there was nothing to adjudicate, so no
+  third reader was used. The final files in `gold/labels/test/` are a mechanical merge
+  (`scripts/gold_finalize_test.py`): A's rows, with a row or file flagged uncertain if either
+  labeller flagged it. Result: 4 rows and 8 filings flagged.
+- **Isolation held.** The main session has seen counts only. Access log: 143 accesses by
+  test-A, 126 by test-B, none by anyone else. One labeller's viewer output was spilled by the
+  agent harness to a file outside the repository; the main session has not opened it.
+- **Test composition (counts only).** Rows per company: SM Energy 30, Ovintiv 5, Matador 4,
+  Occidental 1, ConocoPhillips 0, APA 0. Three quarters of the test rows come from one
+  company, and with 40 rows FC ≥ 0.95 allows at most two wrong rows. The pass lines are not
+  changed. Per-company results will be reported beside the pooled figures, and this
+  concentration will be stated with the result.
+- **Author check (§4).** `scripts/gold_review_sheet.py`, seed 20261113, sample sizes rounded up:
+  dev 6 uncertain rows + 22 of the other 106, and 2 filings at file level; test 4 uncertain
+  rows + 11 of the other 36, and 8 filings at file level. Sheets are in `gold/review/`.
+  Test labels are sealed (hash recorded in a later appendix) after this check.
+- **XBRL coverage, dev** (`scripts/xbrl_coverage.py`; value match allowing a factor of 1,000,
+  so an upper bound): of 278 labelled numbers, 267 (96%) equal a tagged hedge fact and 274
+  (99%) equal some tagged fact; 103 of 112 rows have every number among hedge facts. The
+  shortfall is Continental (DQ-08). Test coverage is computed at test opening, as counts.

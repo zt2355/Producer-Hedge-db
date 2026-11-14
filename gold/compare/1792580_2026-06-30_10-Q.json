@@ -1,0 +1,15 @@
+{
+ "filing": {
+  "cik": 1792580,
+  "company": "Ovintiv Inc.",
+  "form": "10-Q",
+  "period_end": "2026-06-30"
+ },
+ "field_disagreements": [],
+ "only_in_a": [],
+ "only_in_b": [],
+ "table_as_of": {
+  "a": "2026-06-30",
+  "b": "2026-06-30"
+ }
+}

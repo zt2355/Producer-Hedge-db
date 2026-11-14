@@ -1,0 +1,18 @@
+{
+  "cik": 1841666,
+  "company": "APA Corp",
+  "set": "test",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "accession": "0001841666-26-000015",
+  "url": "https://www.sec.gov/Archives/edgar/data/1841666/000184166626000015/apa-20251231.htm",
+  "labeller": "test-A",
+  "labelled_on": "2026-11-13",
+  "table_as_of": "2025-12-31",
+  "no_crude_positions": true,
+  "no_position_evidence": "Note 4 Derivative Instruments and Hedging Activities, 'Commodity Derivative Instruments': \"As of December 31, 2025, the Company had the following open natural gas financial basis swap contracts:\" followed by a single table line \"January—December 2026 | NYMEX Henry Hub/IF Waha | 89,425 | $(1.96) | — | —\" (units MMBtu in 000's; natural gas, out of scope). No crude oil position table or sentence follows. Item 7A Commodity Price Risk: \"As of December 31, 2025, the Company had open natural gas derivatives not designated as cash flow hedges in a net liability position with a fair value of $77 million.\" The filing never states explicitly that there are no crude oil derivative positions; it is silent on crude. Searched (gold_view find, case-insensitive): swap|collar|hedg|derivative; put|call option|basis|roll|floor|ceiling|subsequent|Brent|WTI|Bbl|fixed.price|costless|notional|option; SUBSEQUENT EVENT|crude oil (derivative|swap|collar|put|contract)|oil (derivative|swap|collar|put|hedg)|contingent consideration; risk management|price protection|futures|forward contract|/bbl|open (crude|oil)|no (open|outstanding). Read in full: Note 4 (lines 1654-1708), Item 7A commodity price risk (lines 1033-1035), MD&A basis-swap bullet (line 666), accounting policy (lines 1534-1536), risk factor (lines 447-448).",
+  "file_uncertain": true,
+  "file_uncertain_reason": "No explicit statement that the Company has no crude oil derivative positions. The conclusion is inferred from the notes listing only natural gas basis swaps under commodity derivative instruments and from Item 7A describing the open commodity derivatives at period end as natural gas derivatives.",
+  "labeller_notes": "No crude (or condensate) derivative position with volume and price is printed anywhere in the filing. The only commodity position table is the natural gas Henry Hub/Waha basis swap table (out of scope). The only subsequent-event derivative disclosure in Note 4 is a GBP/USD foreign currency costless collar (out of scope). Contingent consideration arrangements appear only in fair value and gain/loss tables (not positions per v2 ruling). Realized/unrealized commodity derivative gains and losses are printed in aggregate only (not labelled). Cases not covered by the protocol: none.",
+  "positions": []
+}

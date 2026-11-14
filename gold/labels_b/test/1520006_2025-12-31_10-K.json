@@ -1,0 +1,42 @@
+{
+  "cik": 1520006,
+  "company": "Matador Resources Co",
+  "set": "test",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "accession": "0001520006-26-000002",
+  "url": "https://www.sec.gov/Archives/edgar/data/1520006/000152000626000002/mtdr-20251231.htm",
+  "labeller": "test-B",
+  "labelled_on": "2026-11-13",
+  "table_as_of": "2025-12-31",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "file_uncertain": false,
+  "file_uncertain_reason": "",
+  "labeller_notes": "Only one crude position table in the filing (Note 12, open costless collar contracts at December 31, 2025); the natural gas collar row and the natural gas basis differential swap table are out of scope. Item 7A prints no positions and incorporates Note 12 by reference; MD&A prints no per-position volumes or prices. No subsequent-events note and no later-dated position table. MD&A states that at February 24, 2026 the company had no derivative contracts for the Midland-Cushing oil differential for 2026 (no rows). The table labels the row only 'Oil' and the filing never names the pricing index of the oil collars; WTI entered as most plausible and the row flagged per protocol.",
+  "positions": [
+    {
+      "instrument": "two_way_collar",
+      "index": "WTI",
+      "settle_start": "2026-01",
+      "settle_end": "2026-12",
+      "volume_as_printed": 6752500,
+      "volume_basis": "total",
+      "floor_price": 50.0,
+      "ceiling_price": 65.0,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Costless collar",
+      "index_as_printed": "",
+      "settle_as_printed": "01/01/2026 - 12/31/2026",
+      "index_reference": "",
+      "source_locations": [
+        "Note 12 Derivative Financial Instruments"
+      ],
+      "source_quote": "The following is a summary of the Company’s open costless collar contracts at December 31, 2025. | Oil | 01/01/2026 - 12/31/2026 | 6,752,500 | 50.00 | 65.00 | 717",
+      "notes": "Columns: Notional Quantity (Bbl or MMBtu); Weighted Average Price Floor; Weighted Average Price Ceiling; last number is fair value in thousands (not a price).",
+      "uncertain": true,
+      "uncertain_reason": "Index not named: the table row is labelled only 'Oil' and neither the note nor the introducing paragraph names the pricing index. WTI entered as the most plausible value (the filing elsewhere refers to the NYMEX WTI oil price as the relevant benchmark)."
+    }
+  ]
+}

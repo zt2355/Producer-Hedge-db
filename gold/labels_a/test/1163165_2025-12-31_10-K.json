@@ -1,0 +1,18 @@
+{
+  "cik": 1163165,
+  "company": "CONOCOPHILLIPS",
+  "set": "test",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "accession": "0001163165-26-000009",
+  "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm",
+  "labeller": "test-A",
+  "labelled_on": "2026-11-13",
+  "table_as_of": "2025-12-31",
+  "no_crude_positions": true,
+  "no_position_evidence": "MD&A (Business Environment): \"As such, we are unhedged, remain committed to our disciplined investment framework and continually monitor market fundamentals\" // Note 10—Derivative and Financial Instruments: \"The table below summarizes our net exposures resulting from outstanding commodity derivative contracts:\" followed by a table whose only commodity heading is \"Natural gas and power (BCF equivalent)\" with lines \"Fixed price\" and \"Basis\"; no crude oil line is printed. // Searched (find) for: swap, collar, hedg, derivative, put, call option, basis, roll, floor, ceiling, subsequent, per barrel, /Bbl, Bbls, MBbl, fixed price, open position, notional, futures, options, unhedged, commodity derivative, net exposure, WTI, Brent. Read in full: Item 7A (Commodity Price Risk), Note 10 commodity derivative section, fair value hierarchy section. No table or sentence gives a crude derivative position with volume and price.",
+  "file_uncertain": true,
+  "file_uncertain_reason": "No sentence states outright that there were no outstanding crude oil derivative contracts. The conclusion rests on (a) the MD&A strategy statement that the company is unhedged, and (b) the absence of any per-position volume-and-price table for crude; the only volume table in the derivatives note (net exposures) prints natural gas and power lines only. The company does hold commodity derivatives for commercial/marketing purposes, reported only as aggregate fair values and gains/losses, and the commodity business is described as including crude oil, so crude derivatives may exist in aggregate without being itemised.",
+  "labeller_notes": "No rows. Crude derivatives are discussed only in aggregate (gross/net fair values of commodity derivatives, income-statement gains/losses, VaR described as immaterial); no per-position volume and price is printed anywhere. The net-exposures table in Note 10 gives volumes without prices and for natural gas and power only (out of scope). Item 7A has no position table. No subsequent-event disclosure of derivative positions was found. Not labelled per protocol: contingent consideration linked to an oil price index (Surmont arrangement, v2 ruling: not a position); physical delivery commitments in Item 1 (physical sales contracts). Case not settled by the protocol (1): whether a general strategy statement that the company is 'unhedged' counts as an 'explicit statement that there are no crude positions' for the purpose of file_uncertain, given that the filer simultaneously reports commodity derivatives held for commercial purposes in aggregate. I treated it as not explicit and set file_uncertain=true.",
+  "positions": []
+}

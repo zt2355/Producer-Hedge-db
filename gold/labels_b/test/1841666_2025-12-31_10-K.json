@@ -1,0 +1,18 @@
+{
+  "cik": 1841666,
+  "company": "APA Corp",
+  "set": "test",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "accession": "0001841666-26-000015",
+  "url": "https://www.sec.gov/Archives/edgar/data/1841666/000184166626000015/apa-20251231.htm",
+  "labeller": "test-B",
+  "labelled_on": "2026-11-13",
+  "table_as_of": "2025-12-31",
+  "no_crude_positions": true,
+  "no_position_evidence": "Filing is silent on crude derivatives (no explicit 'no crude oil derivative' sentence). Evidence: (1) Note 4 'Commodity Derivative Instruments' prints only one position table, introduced by \"As of December 31, 2025, the Company had the following open natural gas financial basis swap contracts:\" (single row, settlement index NYMEX Henry Hub/IF Waha, MMBtu). (2) Item 7A: \"As of December 31, 2025, the Company had open natural gas derivatives not designated as cash flow hedges in a net liability position with a fair value of $77 million.\" The Note 4 fair-value table shows total 'Commodity derivative instruments' liabilities of 77 at December 31, 2025, i.e. the whole commodity derivative balance is the natural gas position. Searched (gold_view find): swap|collar|hedg|derivative; put|call|basis|roll|floor|ceiling|subsequent|Brent|WTI|Bbl; Item 7A|Commodity Price Risk|fixed price|costless|open ... contracts|Subsequent to; three-way|Mbbls|contingent consideration|price risk management. Read Note 4 in full (lines 1654-1708), Item 7A (1030-1043), MD&A highlight (666), accounting-policy paragraph (1534-1536).",
+  "labeller_notes": "No crude oil (or condensate) derivative position with volume and price is printed anywhere. Out-of-scope items seen and not labelled: natural gas basis swaps (Note 4, MD&A line 666); GBP/USD foreign currency costless collars entered subsequent to period end (Note 4, Item 7A); contingent consideration arrangements (fair-value / gain-loss tables only, prior year). No subsequent-event disclosure of crude derivatives. Viewer index used: N=22 (0-based manifest entry).",
+  "file_uncertain": true,
+  "file_uncertain_reason": "No explicit statement that there are no crude oil derivative positions; conclusion rests on inference from the only commodity position table being natural gas and from Item 7A attributing the entire commodity derivative fair value to natural gas derivatives.",
+  "positions": []
+}

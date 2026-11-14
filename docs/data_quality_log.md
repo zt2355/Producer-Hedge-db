@@ -85,3 +85,17 @@ handles it. Entries are appended, never rewritten.
 - **Handling**: PREREG Appendix D.
 - **Lesson**: a screen that depends on a tag must report how many entities had no value, and
   the large ones among them must be looked at by hand. Same failure class as DQ-06.
+
+## DQ-08 · Positions printed outside the financial statements carry no XBRL tags (2026-11-13)
+
+- **Symptom**: dev XBRL coverage is 100% for Diamondback, Chord, Permian Resources, and Devon,
+  but Continental's FY2024 10-K has 1 of 6 labelled numbers among hedge facts (2 among all
+  facts), and its 2025-06-30 10-Q has 8 of 14 among hedge facts although all 14 are tagged.
+- **Root cause**:
+  - the 10-K prints its post-period-end contracts only in MD&A; XBRL tagging covers the
+    financial statements and notes, not MD&A, so those numbers have no tag at all;
+  - in the 10-Q some hedge numbers are tagged with concepts or dimensions that the current
+    `xbrl.hedge_facts` filter does not recognise.
+- **Handling**: the pipeline cannot rely on XBRL alone. Each extracted number records whether
+  it came from a tagged fact or from the HTML text, and the share is reported. The hedge-fact
+  filter is to be widened on dev filings only.

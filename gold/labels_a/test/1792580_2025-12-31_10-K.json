@@ -1,0 +1,41 @@
+{
+  "cik": 1792580,
+  "company": "Ovintiv Inc.",
+  "set": "test",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "accession": "0001193125-26-064309",
+  "url": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526064309/ovv-20251231.htm",
+  "labeller": "test-A",
+  "labelled_on": "2026-11-13",
+  "table_as_of": "2025-12-31",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "file_uncertain": true,
+  "file_uncertain_reason": "The period-end position table (Note 25) prints an oil 'Basis Contracts (1)' line for term 2026 with a fair value only: no notional volume and no price/differential. Footnote (1) says these are oil differential swaps associated with Canadian condensate and WTI. A crude basis position therefore exists but cannot be entered as a row (no volume, no differential); it was left out. The protocol does not say how to treat a crude position line inside the main position table that lacks volume and price.",
+  "labeller_notes": "Only one position table in the filing: Note 25 'Risk Management Positions as at December 31, 2025' (viewer lines 2996-3020). Crude rows labelled: 1 (WTI three-way options, 2026). NOT labelled: (a) 'Basis Contracts (1) | 2026 | -' in the Oil and NGL block - term and fair value only, no volume or price; footnote (1): 'Ovintiv has entered into oil differential swaps associated with Canadian condensate and WTI.' Protocol gap, see file_uncertain_reason. (b) MD&A 'Company Outlook' sentence stated as at February 20, 2026 giving only an aggregate hedged oil-and-condensate volume for the remainder of the year, without prices or instruments - summary sentence, not a position (v2 ruling). (c) All natural gas lines (fixed price, three-way options, basis, physical forward). Item 7A contains only a fair-value sensitivity table; MD&A contains only realized/unrealized gain-loss tables. Note 28 Subsequent Events (NuVista acquisition closed February 3, 2026; Anadarko divestiture) prints no derivative positions. The three-way price cell is printed as one cell 'sold call / bought put / sold put'; the strikes were assigned in that printed order to ceiling / floor / sub-floor. The Note 24 text defines three-way options as a combination of a sold call, a bought put and a sold put. Units: Mbbls/d x 1,000 = bbl/d.",
+  "positions": [
+    {
+      "instrument": "three_way_collar",
+      "index": "WTI",
+      "settle_start": "2026-01",
+      "settle_end": "2026-12",
+      "volume_as_printed": 36200,
+      "volume_basis": "per_day",
+      "sub_floor_price": 50.86,
+      "floor_price": 60.21,
+      "ceiling_price": 71.14,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "WTI Three-Way Options - Sold call / bought put / sold put",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "2026",
+      "index_reference": "",
+      "source_locations": ["Note 25 Financial Instruments and Risk Management"],
+      "source_quote": "Oil and NGL Contracts | US$/bbl | WTI Three-Way Options | Sold call / bought put / sold put | 36.2 Mbbls/d | 2026 | 71.14 / 60.21 / 50.86 | 48",
+      "notes": "Printed volume 36.2 Mbbls/d entered as 36,200 bbl/d. Last printed number (48) is fair value, not a price.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    }
+  ]
+}

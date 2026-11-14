@@ -1,0 +1,42 @@
+{
+  "cik": 797468,
+  "company": "OCCIDENTAL PETROLEUM CORP /DE/",
+  "set": "test",
+  "form": "10-Q",
+  "period_end": "2026-06-30",
+  "accession": "0001628280-26-053388",
+  "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026053388/oxy-20260630.htm",
+  "labeller": "test-B",
+  "labelled_on": "2026-11-13",
+  "table_as_of": "2026-06-30",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "file_uncertain": true,
+  "file_uncertain_reason": "Same scope doubt as in the 10-K: Note 5 also prints an aggregate net oil volume for marketing derivatives with a single weighted-average settlement price; judged out of scope (aggregate, no instrument/index/settlement period) and not labelled. In addition, the only crude position is disclosed in a narrative paragraph, not in a table stated as of the period end.",
+  "labeller_notes": "One crude position, disclosed only in a narrative paragraph of Note 5 (heading 'CRUDE COLLARS'); there is no position table. The paragraph gives inception terms (entered February 2026, beginning in March for the remainder of 2026) and is not explicitly stated 'as of June 30, 2026'; that the collars were still outstanding at period end is inferred from the fair-value table (a 'Crude Collars' line under June 30, 2026) in the same note. Protocol does not settle whether a printed range that starts before the period end should be read literally or trimmed to the remaining months; I read it literally (2026-03 to 2026-12) and flagged the row. MD&A and the cash-flow discussion mention crude collar gains/losses and cash settlements only (no volumes or prices). Item 3 refers back to the 2025 Form 10-K with no position data. No subsequent-event disclosure of derivatives found. Marketing derivatives (net oil volume in MMbbl plus one weighted-average settlement price for short-duration physical and financial forwards) not labelled: aggregate, no instrument/index/settlement period.",
+  "positions": [
+    {
+      "instrument": "two_way_collar",
+      "index": "WTI",
+      "settle_start": "2026-03",
+      "settle_end": "2026-12",
+      "volume_as_printed": 100000,
+      "volume_basis": "per_day",
+      "floor_price": 55.0,
+      "ceiling_price": 75.89,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "crude two-way collar",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "beginning in March for the remainder of 2026",
+      "index_reference": "",
+      "source_locations": [
+        "Note 5 Derivatives"
+      ],
+      "source_quote": "CRUDE COLLARS | In February 2026, the Company entered into crude two-way collar derivative instruments beginning in March for the remainder of 2026 to manage its near-term exposure to cash flow variability from crude oil price risk. | The collars have a notional volume of 100 Mbbl per day, a floor WTI price of $55.00 per barrel and a weighted average ceiling WTI price of $75.89 per barrel.",
+      "notes": "Volume printed as '100 Mbbl per day' (Mbbl = thousands of barrels per the filing's glossary) -> 100,000 bbl/d. Floor printed as a single price; ceiling printed as a weighted average. No premium mentioned.",
+      "uncertain": true,
+      "uncertain_reason": "Position is described in a narrative sentence giving inception terms, not in a table stated as of the period end. Settlement period entered literally as printed (March-December 2026); the portion still open at the 2026-06-30 period end would be 2026-07 to 2026-12, so settle_start could alternatively be 2026-07. Whether the full printed volume was still outstanding at period end is inferred, not stated."
+    }
+  ]
+}

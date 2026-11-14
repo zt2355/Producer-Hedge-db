@@ -1,0 +1,41 @@
+{
+  "cik": 1792580,
+  "company": "Ovintiv Inc.",
+  "set": "test",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "accession": "0001193125-26-064309",
+  "url": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526064309/ovv-20251231.htm",
+  "labeller": "test-B",
+  "labelled_on": "2026-11-13",
+  "table_as_of": "2025-12-31",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "file_uncertain": true,
+  "file_uncertain_reason": "The Note 25 position table (viewer lines 2996-3020) prints a second line under 'Oil and NGL Contracts': 'Basis Contracts (1) | 2026 | -', with footnote (1) 'Ovintiv has entered into oil differential swaps associated with Canadian condensate and WTI.' That line carries a term and a fair value but no notional volume and no price, so no row can be written for it (no volume, no differential). I left it out; the file therefore knowingly omits a crude/condensate basis position that the filing says exists. Whether such a line is in scope is not settled by the protocol.",
+  "labeller_notes": "Only one position table exists: Note 25 'Risk Management Positions as at December 31, 2025' (viewer lines 2996-3020). Crude lines under the heading 'Oil and NGL Contracts' (US$/bbl): (a) WTI Three-Way Options, labelled as one row; (b) 'Basis Contracts (1) | 2026 | -' with footnote 'oil differential swaps associated with Canadian condensate and WTI' - term and fair value only, no volume or price, NOT labelled (see file_uncertain_reason). The three prices are printed in one cell as '71.14 / 60.21 / 50.86' under the line label 'Sold call / bought put / sold put'; I assigned them in that order (ceiling / floor / sub-floor); cols mode cannot split them because they share one cell (@6). Note 24 (line 2959) defines the three-way options as 'a combination of a sold call, a bought put and a sold put'. The heading groups oil with NGLs; the WTI-indexed line is treated as crude (MD&A line 1093 speaks of hedged 'oil and condensate production'). Not labelled, by rule: MD&A Company Outlook sentence (line 1093) 'As at February 20, 2026, the Company has hedged approximately 52.4 Mbbls/d of expected oil and condensate production ... for the remainder of the year' - a later-dated summary volume without prices; Item 7A (lines 1583-1593) has only a fair-value sensitivity table; Note 28 Subsequent Events (lines 3123-3127) discloses an acquisition and a divestiture but no derivative positions; natural gas, physical forward and foreign-currency lines are out of scope. Protocol-uncovered situations in this filing: 1 (the basis-contracts line with a term but no volume or price).",
+  "positions": [
+    {
+      "instrument": "three_way_collar",
+      "index": "WTI",
+      "settle_start": "2026-01",
+      "settle_end": "2026-12",
+      "volume_as_printed": 36200,
+      "volume_basis": "per_day",
+      "sub_floor_price": 50.86,
+      "floor_price": 60.21,
+      "ceiling_price": 71.14,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Three-Way Options (Sold call / bought put / sold put)",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "2026",
+      "index_reference": "",
+      "source_locations": ["Note 25 Financial Instruments and Risk Management"],
+      "source_quote": "Oil and NGL Contracts | US$/bbl | WTI Three-Way Options | Sold call / bought put / sold put | 36.2 Mbbls/d | 2026 | 71.14 / 60.21 / 50.86 | 48",
+      "notes": "Volume printed as 36.2 Mbbls/d (thousand barrels per day) = 36,200 bbl/d. Prices printed in one cell in the order sold call / bought put / sold put. Last printed number (48) is fair value in US$ millions, not a price.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    }
+  ]
+}
