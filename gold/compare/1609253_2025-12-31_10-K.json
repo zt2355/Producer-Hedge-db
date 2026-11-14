@@ -1,0 +1,15 @@
+{
+ "filing": {
+  "cik": 1609253,
+  "company": "California Resources Corp",
+  "form": "10-K",
+  "period_end": "2025-12-31"
+ },
+ "field_disagreements": [],
+ "only_in_a": [],
+ "only_in_b": [],
+ "table_as_of": {
+  "a": "2025-12-31",
+  "b": "2025-12-31"
+ }
+}

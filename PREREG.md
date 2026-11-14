@@ -345,3 +345,21 @@ is opened.
   filing text (the same linearised text the labellers read) and extracts the rows; XBRL facts
   are used to verify numbers. Each number records whether a tagged fact confirms it, and the
   confirmed share is reported. The reconciliation gate of §5 is unchanged.
+
+### Appendix I (2026-11-13): extension labels written; test set composition
+
+- The four extension filings (manifest 24–27) were labelled by labeller A (self-reported
+  `claude-fable-5-2`) and labeller B (self-reported `claude-opus-5-5`), independently.
+  `scripts/gold_compare.py`: A 56 rows, B 56 rows; all 56 pairs agree on every evaluated field,
+  no one-sided rows, `table_as_of` agrees. No adjudication was needed; the final files are the
+  mechanical merge of Appendix G (a row or file is flagged uncertain if either labeller flagged
+  it). The merge left the 12 earlier final files byte-identical.
+- Test set now: 16 filings, 96 rows, 18 flagged uncertain, 9 filings flagged at file level.
+  Rows per company: California Resources 36, SM Energy 30, Crescent 20, Ovintiv 5, Matador 4,
+  Occidental 1, ConocoPhillips 0, APA 0. With 96 rows, FC ≥ 0.95 allows at most four wrong rows.
+- Crescent carries 14 of the 18 uncertain rows: both labellers reached the same reading, and
+  one or both flagged it. All are checked by the author.
+- Author check for the extension (`gold/review/review_test_ext.md`, same seed): 14 uncertain
+  rows + 13 of the other 42, and 1 filing at file level. The sheets for dev and for the first
+  40 test rows are unchanged.
+- Isolation: the main session has seen counts only. Access log totals: test-A 188, test-B 163.

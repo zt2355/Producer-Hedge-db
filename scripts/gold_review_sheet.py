@@ -15,7 +15,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from cqlhedge.gold import GOLD, label_path, manifest  # noqa: E402
 
 SEED = 20261113
-SHARE = {"dev": 0.20, "test": 0.30}
+SHARE = {"dev": 0.20, "test": 0.30, "test_ext": 0.30}
+FIRST_EXT = 24      # manifest 序号 24 起是附录 H 扩充的测试集申报；单独抽样，原有样本不变
+TITLE = {"dev": "开发集", "test": "测试集", "test_ext": "测试集扩充部分（附录 H）"}
 PRICES = ("swap_price", "sub_floor_price", "floor_price", "ceiling_price", "differential", "deferred_premium")
 
 
@@ -28,10 +30,12 @@ def describe(r):
 
 def main():
     (GOLD / "review").mkdir(exist_ok=True)
-    for s in ("dev", "test"):
+    for s in ("dev", "test", "test_ext"):
         rows, files = [], []
-        for e in manifest():
-            if e["set"] != s:
+        for n, e in enumerate(manifest()):
+            if e["set"] != s.split("_")[0] or (s == "test") != (n < FIRST_EXT) and e["set"] == "test":
+                continue
+            if not label_path(e).exists():
                 continue
             d = json.loads(label_path(e).read_text())
             if d.get("file_uncertain"):
@@ -42,8 +46,11 @@ def main():
         k = math.ceil(SHARE[s] * len(rest))
         sample = sorted(random.Random(SEED).sample(range(len(rest)), k))
         picked = unc + [rest[i] for i in sample]
-        tag = "D" if s == "dev" else "T"
-        out = [f"# 金标准抽查清单（{'开发集' if s == 'dev' else '测试集'}）", "",
+        if not rows and not files and s == "test_ext":
+            print("test_ext：尚无标签")
+            continue
+        tag = {"dev": "D", "test": "T", "test_ext": "X"}[s]
+        out = [f"# 金标准抽查清单（{TITLE[s]}）", "",
                f"共 {len(rows)} 行：不确定 {len(unc)} 行全部列出；其余 {len(rest)} 行按种子 {SEED} 随机抽 "
                f"{int(SHARE[s] * 100)}%（{k} 行）。另有 {len(files)} 份申报需要文件级核对。", "",
                "做法：点开链接，按\"原文位置\"找到那一行，核对\"标注\"是否与原文一致，在结论处打勾。"
