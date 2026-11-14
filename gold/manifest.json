@@ -1,0 +1,242 @@
+[
+ {
+  "set": "dev",
+  "cik": 732834,
+  "company": "CONTINENTAL RESOURCES, INC",
+  "form": "10-K",
+  "period_end": "2024-12-31",
+  "accession": "0000950170-25-025741",
+  "url": "https://www.sec.gov/Archives/edgar/data/732834/000095017025025741/ck0000732834-20241231.htm",
+  "filing_date": "2025-02-24"
+ },
+ {
+  "set": "dev",
+  "cik": 732834,
+  "company": "CONTINENTAL RESOURCES, INC",
+  "form": "10-Q",
+  "period_end": "2025-06-30",
+  "accession": "0000950170-25-101245",
+  "url": "https://www.sec.gov/Archives/edgar/data/732834/000095017025101245/ck0000732834-20250630.htm",
+  "filing_date": "2025-08-01"
+ },
+ {
+  "set": "dev",
+  "cik": 1539838,
+  "company": "Diamondback Energy, Inc.",
+  "form": "10-K",
+  "period_end": "2024-12-31",
+  "accession": "0001539838-25-000021",
+  "url": "https://www.sec.gov/Archives/edgar/data/1539838/000153983825000021/fang-20241231.htm",
+  "filing_date": "2025-02-26"
+ },
+ {
+  "set": "dev",
+  "cik": 1539838,
+  "company": "Diamondback Energy, Inc.",
+  "form": "10-Q",
+  "period_end": "2025-06-30",
+  "accession": "0001539838-25-000127",
+  "url": "https://www.sec.gov/Archives/edgar/data/1539838/000153983825000127/fang-20250630.htm",
+  "filing_date": "2025-08-06"
+ },
+ {
+  "set": "dev",
+  "cik": 1486159,
+  "company": "Chord Energy Corp",
+  "form": "10-K",
+  "period_end": "2024-12-31",
+  "accession": "0001486159-25-000005",
+  "url": "https://www.sec.gov/Archives/edgar/data/1486159/000148615925000005/chrd-20241231.htm",
+  "filing_date": "2025-02-27"
+ },
+ {
+  "set": "dev",
+  "cik": 1486159,
+  "company": "Chord Energy Corp",
+  "form": "10-Q",
+  "period_end": "2025-06-30",
+  "accession": "0001486159-25-000036",
+  "url": "https://www.sec.gov/Archives/edgar/data/1486159/000148615925000036/chrd-20250630.htm",
+  "filing_date": "2025-08-07"
+ },
+ {
+  "set": "dev",
+  "cik": 1658566,
+  "company": "Permian Resources Corp",
+  "form": "10-K",
+  "period_end": "2024-12-31",
+  "accession": "0001658566-25-000014",
+  "url": "https://www.sec.gov/Archives/edgar/data/1658566/000165856625000014/pr-20241231.htm",
+  "filing_date": "2025-02-26"
+ },
+ {
+  "set": "dev",
+  "cik": 1658566,
+  "company": "Permian Resources Corp",
+  "form": "10-Q",
+  "period_end": "2025-06-30",
+  "accession": "0001658566-25-000069",
+  "url": "https://www.sec.gov/Archives/edgar/data/1658566/000165856625000069/pr-20250630.htm",
+  "filing_date": "2025-08-07"
+ },
+ {
+  "set": "dev",
+  "cik": 1090012,
+  "company": "DEVON ENERGY CORP/DE",
+  "form": "10-K",
+  "period_end": "2024-12-31",
+  "accession": "0000950170-25-022844",
+  "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095017025022844/dvn-20241231.htm",
+  "filing_date": "2025-02-19"
+ },
+ {
+  "set": "dev",
+  "cik": 1090012,
+  "company": "DEVON ENERGY CORP/DE",
+  "form": "10-Q",
+  "period_end": "2025-06-30",
+  "accession": "0000950170-25-103695",
+  "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095017025103695/dvn-20250630.htm",
+  "filing_date": "2025-08-06"
+ },
+ {
+  "set": "dev",
+  "cik": 821189,
+  "company": "EOG RESOURCES INC",
+  "form": "10-K",
+  "period_end": "2024-12-31",
+  "accession": "0000821189-25-000011",
+  "url": "https://www.sec.gov/Archives/edgar/data/821189/000082118925000011/eog-20241231.htm",
+  "filing_date": "2025-02-27"
+ },
+ {
+  "set": "dev",
+  "cik": 821189,
+  "company": "EOG RESOURCES INC",
+  "form": "10-Q",
+  "period_end": "2025-06-30",
+  "accession": "0000821189-25-000070",
+  "url": "https://www.sec.gov/Archives/edgar/data/821189/000082118925000070/eog-20250630.htm",
+  "filing_date": "2025-08-07"
+ },
+ {
+  "set": "test",
+  "cik": 797468,
+  "company": "OCCIDENTAL PETROLEUM CORP /DE/",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "accession": "0001628280-26-009059",
+  "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026009059/oxy-20251231.htm",
+  "filing_date": "2026-02-18"
+ },
+ {
+  "set": "test",
+  "cik": 797468,
+  "company": "OCCIDENTAL PETROLEUM CORP /DE/",
+  "form": "10-Q",
+  "period_end": "2026-06-30",
+  "accession": "0001628280-26-053388",
+  "url": "https://www.sec.gov/Archives/edgar/data/797468/000162828026053388/oxy-20260630.htm",
+  "filing_date": "2026-08-05"
+ },
+ {
+  "set": "test",
+  "cik": 1520006,
+  "company": "Matador Resources Co",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "accession": "0001520006-26-000002",
+  "url": "https://www.sec.gov/Archives/edgar/data/1520006/000152000626000002/mtdr-20251231.htm",
+  "filing_date": "2026-02-26"
+ },
+ {
+  "set": "test",
+  "cik": 1520006,
+  "company": "Matador Resources Co",
+  "form": "10-Q",
+  "period_end": "2026-06-30",
+  "accession": "0001520006-26-000041",
+  "url": "https://www.sec.gov/Archives/edgar/data/1520006/000152000626000041/mtdr-20260630.htm",
+  "filing_date": "2026-08-07"
+ },
+ {
+  "set": "test",
+  "cik": 893538,
+  "company": "SM Energy Co",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "accession": "0000893538-26-000032",
+  "url": "https://www.sec.gov/Archives/edgar/data/893538/000089353826000032/sm-20251231.htm",
+  "filing_date": "2026-02-26"
+ },
+ {
+  "set": "test",
+  "cik": 893538,
+  "company": "SM Energy Co",
+  "form": "10-Q",
+  "period_end": "2026-06-30",
+  "accession": "0000893538-26-000121",
+  "url": "https://www.sec.gov/Archives/edgar/data/893538/000089353826000121/sm-20260630.htm",
+  "filing_date": "2026-08-06"
+ },
+ {
+  "set": "test",
+  "cik": 1792580,
+  "company": "Ovintiv Inc.",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "accession": "0001193125-26-064309",
+  "url": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526064309/ovv-20251231.htm",
+  "filing_date": "2026-02-23"
+ },
+ {
+  "set": "test",
+  "cik": 1792580,
+  "company": "Ovintiv Inc.",
+  "form": "10-Q",
+  "period_end": "2026-06-30",
+  "accession": "0001193125-26-314501",
+  "url": "https://www.sec.gov/Archives/edgar/data/1792580/000119312526314501/ovv-20260630.htm",
+  "filing_date": "2026-07-23"
+ },
+ {
+  "set": "test",
+  "cik": 1163165,
+  "company": "CONOCOPHILLIPS",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "accession": "0001163165-26-000009",
+  "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000009/cop-20251231.htm",
+  "filing_date": "2026-02-17"
+ },
+ {
+  "set": "test",
+  "cik": 1163165,
+  "company": "CONOCOPHILLIPS",
+  "form": "10-Q",
+  "period_end": "2026-06-30",
+  "accession": "0001163165-26-000032",
+  "url": "https://www.sec.gov/Archives/edgar/data/1163165/000116316526000032/cop-20260630.htm",
+  "filing_date": "2026-08-06"
+ },
+ {
+  "set": "test",
+  "cik": 1841666,
+  "company": "APA Corp",
+  "form": "10-K",
+  "period_end": "2025-12-31",
+  "accession": "0001841666-26-000015",
+  "url": "https://www.sec.gov/Archives/edgar/data/1841666/000184166626000015/apa-20251231.htm",
+  "filing_date": "2026-02-26"
+ },
+ {
+  "set": "test",
+  "cik": 1841666,
+  "company": "APA Corp",
+  "form": "10-Q",
+  "period_end": "2026-06-30",
+  "accession": "0001841666-26-000053",
+  "url": "https://www.sec.gov/Archives/edgar/data/1841666/000184166626000053/apa-20260630.htm",
+  "filing_date": "2026-08-06"
+ }
+]

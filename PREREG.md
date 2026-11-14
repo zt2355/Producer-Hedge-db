@@ -227,3 +227,34 @@ early November 2026 before the test set is opened. The expected holdout is the F
 (due February 2027) or later filings.
 
 **Pending.** Author spot-check of the two production citations.
+
+### Appendix E (2026-11-13): labelling protocol (fixed before any gold filing is opened)
+
+The protocol is `docs/gold_labelling_protocol.md`; the 24 gold filings are listed in
+`gold/manifest.json`. Clarifications of §3–§5 that it relies on (no change to evaluated fields
+or pass lines):
+
+- **Access.** Gold filings are read only through `scripts/gold_view.py`, which outputs plain
+  text with all XBRL removed and appends every access to `gold/access_log.csv`.
+- **`volume_bpd`** is computed by code from the printed volume, its basis, and the settlement
+  months (`cqlhedge.gold.to_position`); labellers transcribe and do not divide.
+- **Granularity.** Rows are labelled at the finest settlement granularity printed; totals that
+  aggregate labelled rows are not rows.
+- **Later-dated tables.** A full position table stated as of a date after the period end is
+  not labelled when a period-end table exists; explicit subsequent-event disclosures are
+  labelled with `subsequent_event` = true. If the later-dated table is the only one, it is
+  labelled and every row flagged uncertain.
+- **Duplicate keys (§5 matching).** When several gold or predicted rows of one filing share
+  `instrument`, `index`, `settle_start`, and `settle_end`, they are paired so as to maximise the
+  number of fully-correct pairs; unpaired rows count as missed or spurious. The same pairing
+  is used for the LLM pipeline and the rule baseline.
+- **Test labels: double labelling.** Each test filing is labelled by two independent Claude
+  sub-agents; a third re-reads the filing and writes the final label file, flagging every row
+  on which the two disagreed as uncertain (hence checked by the author under §4). The number of
+  disagreements is reported. Dev filings have one labeller; dev label errors found during
+  iteration are corrected and logged in `gold/corrections.md`.
+- **Isolation.** The main development session does not read test label content at any time
+  before the test set is opened; it sees row counts and validation error counts only
+  (`scripts/gold_check.py --summary`).
+- **XBRL coverage** (share of gold numbers that carry an XBRL tag) is computed only after all
+  labels are written, and for test filings only as counts.
