@@ -44,6 +44,8 @@ def check(doc: dict, entry: dict | None = None) -> list[str]:
         errs.append("no_crude_positions 与 positions 是否为空不一致")
     if doc["no_crude_positions"] and not doc["no_position_evidence"].strip():
         errs.append("无头寸时必须在 no_position_evidence 里抄录依据")
+    if doc.get("file_uncertain") and not str(doc.get("file_uncertain_reason", "")).strip():
+        errs.append("文件级标了不确定但没写原因")
     for i, row in enumerate(doc["positions"]):
         extra = set(row) - _FIELDS - set(LABEL_ONLY)
         if extra:

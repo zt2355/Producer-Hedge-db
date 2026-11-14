@@ -258,3 +258,18 @@ or pass lines):
   (`scripts/gold_check.py --summary`).
 - **XBRL coverage** (share of gold numbers that carry an XBRL tag) is computed only after all
   labels are written, and for test filings only as counts.
+
+### Appendix F (2026-11-13): labelling protocol v2, after dev labelling and before test labelling
+
+- The 12 dev filings were labelled under Appendix E: 112 crude rows (6 flagged uncertain); both
+  EOG filings have no crude positions. All files pass `scripts/gold_check.py`.
+- The dev labellers reported cases the protocol did not settle. Rulings were added to
+  `docs/gold_labelling_protocol.md` ("Rulings added after dev labelling"): roll swaps are always
+  `roll_swap` / `NYMEX_ROLL` whatever the table prints; unspecified puts are purchased; printed
+  sign for differentials; commodity follows the hedged product; side-by-side tables are split;
+  bare-year rule also for subsequent-event rows; combined "period end plus later additions"
+  tables are later-dated tables; a file-level uncertainty flag.
+- These rulings were written **before any test filing was opened** (see `gold/access_log.csv`:
+  no `test` access precedes this appendix's commit) and apply equally to test labels, the LLM
+  pipeline, and the rule baseline.
+- Dev labels were brought in line with v2; the two changes are logged in `gold/corrections.md`.

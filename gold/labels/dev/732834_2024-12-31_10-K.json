@@ -1,0 +1,83 @@
+{
+  "cik": 732834,
+  "company": "CONTINENTAL RESOURCES, INC",
+  "set": "dev",
+  "form": "10-K",
+  "period_end": "2024-12-31",
+  "accession": "0000950170-25-025741",
+  "url": "https://www.sec.gov/Archives/edgar/data/732834/000095017025025741/ck0000732834-20241231.htm",
+  "labeller": "dev-single",
+  "labelled_on": "2026-11-13",
+  "table_as_of": "2024-12-31",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "labeller_notes": "Period-end crude table (Note 6, viewer lines 1372-1375) has a single line. MD&A (viewer lines 872-880) prints a separate table of additional derivative instruments entered between January 1, 2025 and February 14, 2025; labelled as subsequent_event rows. That table is not repeated in the notes (no subsequent-events note with positions). Item 7A has only fair value and +/-10% sensitivity, not labelled. Natural gas Henry Hub swaps not labelled. Index for WTI rows: table label 'WTI' plus Note 6 text 'crude oil derivative settlements based on NYMEX West Texas Intermediate (\"WTI\") pricing'.",
+  "positions": [
+    {
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2025-01",
+      "settle_end": "2025-02",
+      "volume_as_printed": 24000,
+      "volume_basis": "per_day",
+      "swap_price": 80.25,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Fixed Swaps - WTI",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "January 2025 - February 2025",
+      "index_reference": "",
+      "source_locations": [
+        "Note 6. Derivative Instruments (Item 8, crude oil derivatives table)"
+      ],
+      "source_quote": "January 2025 - February 2025 | Fixed Swaps - WTI | 24,000 | Bbls/day | 80.25",
+      "notes": "",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2025-01",
+      "settle_end": "2025-12",
+      "volume_as_printed": 52000,
+      "volume_basis": "per_day",
+      "swap_price": 70.64,
+      "status": "open",
+      "subsequent_event": true,
+      "instrument_as_printed": "Fixed Swaps - WTI",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "January 2025 - December 2025",
+      "index_reference": "",
+      "source_locations": [
+        "Item 7 MD&A, Liquidity and Capital Resources - Derivative Instruments (table of contracts entered between January 1, 2025 and February 14, 2025)"
+      ],
+      "source_quote": "January 2025 - December 2025 | Fixed Swaps - WTI | 52,000 | Bbls/day | 70.64",
+      "notes": "Introduced by: 'Between January 1, 2025 and February 14, 2025 we entered into additional derivative instruments as summarized below.' Price 70.64 sits under the 'Fixed Swaps' column (cols @13 vs header @12). Printed period starts January 2025 although the contracts were entered on or after January 1, 2025; transcribed as printed. Additional to (not a restatement of) the 24,000 Bbls/day Jan-Feb 2025 swap in Note 6.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "roll_swap",
+      "index": "NYMEX_ROLL",
+      "settle_start": "2025-02",
+      "settle_end": "2025-12",
+      "volume_as_printed": 51700,
+      "volume_basis": "per_day",
+      "differential": 0.94,
+      "status": "open",
+      "subsequent_event": true,
+      "instrument_as_printed": "Roll Swaps - NYMEX",
+      "index_as_printed": "NYMEX",
+      "settle_as_printed": "February 2025 - December 2025",
+      "index_reference": "",
+      "source_locations": [
+        "Item 7 MD&A, Liquidity and Capital Resources - Derivative Instruments (table of contracts entered between January 1, 2025 and February 14, 2025)"
+      ],
+      "source_quote": "February 2025 - December 2025 | Roll Swaps - NYMEX | 51,700 | Bbls/day | 0.94",
+      "notes": "Same subsequent-event table as the 52,000 Bbls/day swap. Price 0.94 sits under the 'Roll Swaps' column (cols @9 vs header @8); printed without parentheses, so positive. index_reference left empty (roll swap, not a location basis).",
+      "uncertain": false,
+      "uncertain_reason": ""
+    }
+  ]
+}

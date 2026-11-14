@@ -125,3 +125,67 @@ Price fields that do not apply are omitted (or `null`). Before finishing, run
   row on which the two disagreed as uncertain. The main development session never reads test
   labels; it sees only row counts.
 - The author's blocking check (PREREG §4) applies to the final files.
+
+## Rulings added after dev labelling (v2, 2026-11-13, before any test filing was opened)
+
+The six dev labellers reported cases the text above did not settle. These rulings bind test
+labelling and the extraction pipeline alike.
+
+**Instrument and index**
+- A line printed as a roll (NYMEX roll, roll swap, roll differential swap) is `roll_swap` with
+  `index` = `NYMEX_ROLL`, whichever table it sits in and whatever index the table prints
+  (some filers print it inside "basis swaps" or with index "WTI Cushing"). The printed index
+  goes in `index_as_printed`; `index_reference` is "". This alone is not a reason to flag.
+- "Collars" with a floor and a ceiling and no premium are `two_way_collar`.
+- "Puts" printed without saying bought or sold are `purchased_put`. A "Strike Price" column
+  goes to `floor_price` for purchased puts, `ceiling_price` for sold calls, `sub_floor_price`
+  for sold puts.
+- `differential` records the printed sign only. If the text describes the direction differently
+  (e.g., a positive number called a "deduction"), say so in `notes`; do not flag.
+- Commodity follows what is hedged, as the filing classifies it, not the pricing index or the
+  unit. NGL products quoted in barrels (ethane, propane, butane, natural gasoline) are not
+  crude. A gas sales contract priced off Brent is not crude. Condensate grouped by the filing
+  with oil is crude.
+- Not positions: contingent consideration or earn-outs linked to oil prices; expired transport
+  or buy/sell derivative contracts; summary sentences giving only total hedged volumes or
+  percentages without prices.
+
+**Rows**
+- One printed line that carries two instruments side by side (e.g., swaps on the left, collars
+  on the right) is split into one row per instrument.
+- If both a total and a daily volume are printed, enter the daily volume and put the printed
+  total in the row's `notes`.
+- Printed labels that differ in spelling between places: use the notes' spelling.
+
+**Dates**
+- "Q1–Q4 2025", "Q3–Q4 2025" and the like are read literally.
+- The bare-year rule applies to subsequent-event rows too: a year containing the period end
+  means the remaining months, a later year the whole year, even if the contracts were entered
+  part-way through. Volumes printed as totals are spread over that period; the resulting
+  daily volume can understate the true rate, which is a property of the disclosure, not an
+  error. Do not flag for this alone.
+- A settlement label that looks like a misprint (e.g., a four-month "quarter") is entered as
+  printed and flagged uncertain.
+
+**Subsequent events and later-dated tables**
+- An explicit disclosure of positions entered after the period end, with their own volumes and
+  prices, is labelled with `subsequent_event: true` wherever it is printed (notes, MD&A,
+  Item 3 / 7A).
+- A table that combines period-end positions with later additions ("as of June 30 and
+  additional contracts entered into through July 31") is a later-dated table: not labelled
+  when a period-end table exists. Do not derive rows by subtracting one table from the other.
+  Do not list it in `source_locations`, even where its numbers equal the period-end table.
+- Positions assumed through an acquisition closed after the period end and printed in their own
+  table are labelled with `subsequent_event: true` and flagged uncertain.
+
+**File level**
+- `file_uncertain` (true/false) and `file_uncertain_reason` are added to the file header. Set
+  it when the conclusion about the filing as a whole rests on inference: no explicit statement
+  that there are no crude positions, or doubt about whether a table is in scope. The author
+  checks every file flagged this way.
+- `company` is the name in `gold/manifest.json`.
+
+**`source_quote`**
+- Copy the printed line. If the period or the instrument is printed on a heading line above,
+  prepend that heading joined by " | ". If you relied on a footnote, append
+  " // footnote: " and its text.

@@ -1,0 +1,130 @@
+{
+  "cik": 1090012,
+  "company": "DEVON ENERGY CORP/DE",
+  "set": "dev",
+  "form": "10-K",
+  "period_end": "2024-12-31",
+  "accession": "0000950170-25-022844",
+  "url": "https://www.sec.gov/Archives/edgar/data/1090012/000095017025022844/dvn-20241231.htm",
+  "labeller": "dev-single",
+  "labelled_on": "2026-11-13",
+  "table_as_of": "2024-12-31",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "labeller_notes": "Crude positions are printed only in Note 3 (viewer lines 1413-1423): three tables (Price Swaps | Price Collars side by side; Three-Way Price Collars; Oil Basis Swaps). MD&A (line 828) and Item 7A (line 947) only cross-reference Note 3 and print no positions. No subsequent-event derivative disclosure found. Not labelled: natural gas tables, NGL price swaps (incl. Natural Gasoline, an NGL product on OPIS Mont Belvieu), fair-value/netting tables, the 10% forward-curve sensitivity in Item 7A, hedge settlement tables in MD&A, and the Barnett contingent earnout (WTI-linked, no volume-and-price table). Index for swaps/collars/three-way collars comes from the intro paragraph: 'The first two tables present Devon's oil derivatives that settle against the average of the prompt month NYMEX WTI futures price.'",
+  "positions": [
+    {
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2025-01",
+      "settle_end": "2025-12",
+      "volume_as_printed": 12468,
+      "volume_basis": "per_day",
+      "swap_price": 71.86,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Price Swaps",
+      "index_as_printed": "average of the prompt month NYMEX WTI futures price",
+      "settle_as_printed": "Q1-Q4 2025",
+      "index_reference": "",
+      "source_locations": [
+        "Note 3 Derivative Financial Instruments (Item 8)"
+      ],
+      "source_quote": "Price Swaps | Price Collars / Q1-Q4 2025 | 12,468 | 71.86 | 83,025 | 66.77 | 74.87",
+      "notes": "Left half of the combined Price Swaps | Price Collars table (cols @3 volume, @7 price).",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "two_way_collar",
+      "index": "WTI",
+      "settle_start": "2025-01",
+      "settle_end": "2025-12",
+      "volume_as_printed": 83025,
+      "volume_basis": "per_day",
+      "floor_price": 66.77,
+      "ceiling_price": 74.87,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Price Collars",
+      "index_as_printed": "average of the prompt month NYMEX WTI futures price",
+      "settle_as_printed": "Q1-Q4 2025",
+      "index_reference": "",
+      "source_locations": [
+        "Note 3 Derivative Financial Instruments (Item 8)"
+      ],
+      "source_quote": "Price Swaps | Price Collars / Q1-Q4 2025 | 12,468 | 71.86 | 83,025 | 66.77 | 74.87",
+      "notes": "Right half of the combined table (cols @11 volume, @15 floor, @19 ceiling). Accounting policy note describes these as costless two-way price collars.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "three_way_collar",
+      "index": "WTI",
+      "settle_start": "2025-01",
+      "settle_end": "2025-12",
+      "volume_as_printed": 8000,
+      "volume_basis": "per_day",
+      "sub_floor_price": 51.25,
+      "floor_price": 65.0,
+      "ceiling_price": 77.11,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Three-Way Price Collars",
+      "index_as_printed": "average of the prompt month NYMEX WTI futures price",
+      "settle_as_printed": "Q1-Q4 2025",
+      "index_reference": "",
+      "source_locations": [
+        "Note 3 Derivative Financial Instruments (Item 8)"
+      ],
+      "source_quote": "Three-Way Price Collars / Q1-Q4 2025 | 8,000 | 51.25 | 65.00 | 77.11",
+      "notes": "Columns: Floor Sold Price 51.25, Floor Purchased Price 65.00, Ceiling Price 77.11.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "basis_swap",
+      "index": "WTI_MIDLAND",
+      "settle_start": "2025-01",
+      "settle_end": "2025-12",
+      "volume_as_printed": 63000,
+      "volume_basis": "per_day",
+      "differential": 1.0,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Oil Basis Swaps",
+      "index_as_printed": "Midland Sweet",
+      "settle_as_printed": "Q1-Q4 2025",
+      "index_reference": "WTI",
+      "source_locations": [
+        "Note 3 Derivative Financial Instruments (Item 8)"
+      ],
+      "source_quote": "Oil Basis Swaps / Q1-Q4 2025 | Midland Sweet | 63,000 | 1.00",
+      "notes": "Header: Weighted Average Differential to WTI ($/Bbl); printed without parentheses, positive.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "basis_swap",
+      "index": "WTI_MIDLAND",
+      "settle_start": "2026-01",
+      "settle_end": "2026-12",
+      "volume_as_printed": 20000,
+      "volume_basis": "per_day",
+      "differential": 1.2,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Oil Basis Swaps",
+      "index_as_printed": "Midland Sweet",
+      "settle_as_printed": "Q1-Q4 2026",
+      "index_reference": "WTI",
+      "source_locations": [
+        "Note 3 Derivative Financial Instruments (Item 8)"
+      ],
+      "source_quote": "Oil Basis Swaps / Q1-Q4 2026 | Midland Sweet | 20,000 | 1.20",
+      "notes": "Header: Weighted Average Differential to WTI ($/Bbl); printed without parentheses, positive.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    }
+  ]
+}

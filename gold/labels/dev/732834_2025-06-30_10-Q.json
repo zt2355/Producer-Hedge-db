@@ -1,0 +1,151 @@
+{
+  "cik": 732834,
+  "company": "CONTINENTAL RESOURCES, INC",
+  "set": "dev",
+  "form": "10-Q",
+  "period_end": "2025-06-30",
+  "accession": "0000950170-25-101245",
+  "url": "https://www.sec.gov/Archives/edgar/data/732834/000095017025101245/ck0000732834-20250630.htm",
+  "labeller": "dev-single",
+  "labelled_on": "2026-11-13",
+  "table_as_of": "2025-06-30",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "labeller_notes": "Only one crude position table: Note 5 (viewer lines 375-386), 'At June 30, 2025 the Company had outstanding derivative contracts'. MD&A has no position table; Item 3 has only fair value and +/-10% sensitivity; Note 10 Subsequent Event concerns tax legislation only, no derivative positions. Natural gas Henry Hub swaps and collars not labelled. Index for WTI rows: table label 'WTI' plus Note 5 text 'crude oil derivative settlements based on NYMEX West Texas Intermediate (\"WTI\") pricing'. Collars printed simply as 'Collars' with Floor and Ceiling columns and no premium mentioned, so two_way_collar.",
+  "positions": [
+    {
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2025-07",
+      "settle_end": "2025-12",
+      "volume_as_printed": 59000,
+      "volume_basis": "per_day",
+      "swap_price": 70.63,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Fixed Swaps - WTI",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "July 2025 - December 2025",
+      "index_reference": "",
+      "source_locations": [
+        "Note 5. Derivative Instruments (crude oil derivatives table)"
+      ],
+      "source_quote": "July 2025 - December 2025 | Fixed Swaps - WTI | 59,000 | Bbls/day | 70.63",
+      "notes": "Price under 'Fixed Swaps' column (cols @13 vs header @12).",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "two_way_collar",
+      "index": "WTI",
+      "settle_start": "2025-07",
+      "settle_end": "2025-12",
+      "volume_as_printed": 55000,
+      "volume_basis": "per_day",
+      "floor_price": 60.0,
+      "ceiling_price": 68.27,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Collars - WTI",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "July 2025 - December 2025",
+      "index_reference": "",
+      "source_locations": [
+        "Note 5. Derivative Instruments (crude oil derivatives table)"
+      ],
+      "source_quote": "July 2025 - December 2025 | Collars - WTI | 55,000 | Bbls/day | 60.00 | 68.27",
+      "notes": "60.00 under 'Floor' (cols @17 vs header @16), 68.27 under 'Ceiling' (cols @21 vs header @20).",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "roll_swap",
+      "index": "NYMEX_ROLL",
+      "settle_start": "2025-07",
+      "settle_end": "2025-12",
+      "volume_as_printed": 53000,
+      "volume_basis": "per_day",
+      "differential": 0.95,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Roll Swaps - NYMEX",
+      "index_as_printed": "NYMEX",
+      "settle_as_printed": "July 2025 - December 2025",
+      "index_reference": "",
+      "source_locations": [
+        "Note 5. Derivative Instruments (crude oil derivatives table)"
+      ],
+      "source_quote": "July 2025 - December 2025 | Roll Swaps - NYMEX | 53,000 | Bbls/day | 0.95",
+      "notes": "Price under 'Roll Swaps' column (cols @9 vs header @8); printed without parentheses, so positive. index_reference left empty.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2026-01",
+      "settle_end": "2026-12",
+      "volume_as_printed": 55000,
+      "volume_basis": "per_day",
+      "swap_price": 62.17,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Fixed Swaps - WTI",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "January 2026 - December 2026",
+      "index_reference": "",
+      "source_locations": [
+        "Note 5. Derivative Instruments (crude oil derivatives table)"
+      ],
+      "source_quote": "January 2026 - December 2026 | Fixed Swaps - WTI | 55,000 | Bbls/day | 62.17",
+      "notes": "Price under 'Fixed Swaps' column (cols @13 vs header @12).",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "two_way_collar",
+      "index": "WTI",
+      "settle_start": "2026-01",
+      "settle_end": "2026-12",
+      "volume_as_printed": 33000,
+      "volume_basis": "per_day",
+      "floor_price": 60.0,
+      "ceiling_price": 69.38,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Collars - WTI",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "January 2026 - December 2026",
+      "index_reference": "",
+      "source_locations": [
+        "Note 5. Derivative Instruments (crude oil derivatives table)"
+      ],
+      "source_quote": "January 2026 - December 2026 | Collars - WTI | 33,000 | Bbls/day | 60.00 | 69.38",
+      "notes": "60.00 under 'Floor' (cols @17 vs header @16), 69.38 under 'Ceiling' (cols @21 vs header @20).",
+      "uncertain": false,
+      "uncertain_reason": ""
+    },
+    {
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2027-01",
+      "settle_end": "2027-12",
+      "volume_as_printed": 19000,
+      "volume_basis": "per_day",
+      "swap_price": 64.52,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Fixed Swaps - WTI",
+      "index_as_printed": "WTI",
+      "settle_as_printed": "January 2027 - December 2027",
+      "index_reference": "",
+      "source_locations": [
+        "Note 5. Derivative Instruments (crude oil derivatives table)"
+      ],
+      "source_quote": "January 2027 - December 2027 | Fixed Swaps - WTI | 19,000 | Bbls/day | 64.52",
+      "notes": "Price under 'Fixed Swaps' column (cols @13 vs header @12).",
+      "uncertain": false,
+      "uncertain_reason": ""
+    }
+  ]
+}
