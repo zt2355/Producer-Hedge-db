@@ -363,3 +363,26 @@ is opened.
   rows + 13 of the other 42, and 1 filing at file level. The sheets for dev and for the first
   40 test rows are unchanged.
 - Isolation: the main session has seen counts only. Access log totals: test-A 188, test-B 163.
+
+### Appendix J (2026-11-15): author check complete; gold labels sealed
+
+- **Author check (§4).** On 2026-11-15 the author reported that every item on the three review
+  sheets and both manually added production figures (Appendix D) had been checked against the
+  filings, with no disagreement. Counts: dev 28 rows and 2 filings at file level; test 15 + 27 =
+  42 rows (all 18 uncertain rows and 24 of the other 78) and 9 filings at file level.
+  Disagreement rate among verified test rows: 0/42, below the 5% trigger, so the remaining 54
+  test rows are not checked by the author. No label was changed; `gold/corrections.md` has no
+  new entry.
+- **Form of the record.** `gold/review/review_dev.md` carries the author's marks (30 of 30
+  items). The two test sheets were not marked in the files; for them the record is the
+  author's statement in the working session, noted here. The main session counted check marks
+  only and did not open the test sheets.
+- **Sealing.** `gold/test_labels.sha256` lists the SHA-256 of each of the 16 test label files
+  (as committed in `a89b433`); the SHA-256 of that list is
+  `92a8029ccbe6ea544e61b18afcdc112ed8f96445f9babffdecf05ed28ad3eb52`. `gold/dev_labels.sha256`
+  does the same for the 12 dev files as of this appendix (list hash
+  `bc7310f9bd28b228fd95f17f57c1e31d9cd7af37cd01b07ad2c4837cabb71386`); dev labels may still be
+  corrected through `gold/corrections.md`, test labels may not. `tests/test_seal.py` fails if
+  any test label file differs from the sealed hash.
+- **Order of events, for the record.** No LLM extraction has been run on any filing as of this
+  appendix; the rule baseline (frozen at `a896d76`) has been run on dev filings only.
