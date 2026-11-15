@@ -17,3 +17,6 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
+
+# 写给用户本人的操作指南（含本机路径和个人事务）
+用户操作指南.md
