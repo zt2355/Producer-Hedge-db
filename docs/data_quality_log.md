@@ -99,3 +99,18 @@ handles it. Entries are appended, never rewritten.
 - **Handling**: the pipeline cannot rely on XBRL alone. Each extracted number records whether
   it came from a tagged fact or from the HTML text, and the share is reported. The hedge-fact
   filter is to be widened on dev filings only.
+
+## DQ-09 · Put spread printed with the short put above the floor; zero-valued placeholder tags (2026-11-15)
+
+- **Where**: Diamondback 10-Qs for 2026-03-31 and 2026-06-30 (dev company, non-gold filings),
+  found when the frozen pipeline was run on all dev-company filings in the pilot window.
+- **Symptom**: one row, "Jul.–Sep. 2026, Put Spread, 15,000 Bbls/d, WTI Cushing", prints Floor
+  Price $50.00 and Short Put Price $55.00. `schema.validate` reports "sold put must be below
+  purchased put". The XBRL tags agree with the print (`DerivativeFloorPrice` 50,
+  `DerivativeShortPutPrice` 55), so this is how the filer reports it, not a reading error.
+- **Handling**: the row is kept as printed (`floor_price` 50, `sub_floor_price` 55); the
+  extractor flags it uncertain by itself. The validation message is recorded per filing in
+  `output/filings_*.csv` and the row is not dropped. Users should treat the price ordering
+  rule as a warning, not a filter.
+- **Related**: Diamondback tags a zero for price columns that do not apply to a row (printed
+  "$—"). The reconciliation gate counts these as `zero`, not as unexplained facts.

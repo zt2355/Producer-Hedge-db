@@ -386,3 +386,57 @@ is opened.
   any test label file differs from the sealed hash.
 - **Order of events, for the record.** No LLM extraction has been run on any filing as of this
   appendix; the rule baseline (frozen at `a896d76`) has been run on dev filings only.
+
+### Appendix K (2026-11-15): dev results, pipeline frozen, record before opening the test set
+
+**What was run on dev (12 gold filings, 112 rows).**
+- Pipeline: `src/cqlhedge/llm.py`, prompt `prompts/extract_v1.md` plus the data dictionary and
+  the rule sections of the labelling protocol. One request per filing: the whole linearised
+  filing text with column indices (the text the labellers read), `claude-opus-5-5`,
+  `output_config.effort` = `high`, JSON-schema structured output, no sampling parameters.
+- First run: FC 112/112, recall 112/112, no spurious rows, both empty filings empty. Rule
+  baseline on the same filings: 66/112 (Appendix H).
+- **No prompt iteration was done.** The first version of the prompt is the frozen version; there
+  was no error on dev to correct.
+- Run-to-run variation (Appendix H): two further independent runs. All 12 filings give
+  identical evaluated tables in all three runs (112/112 rows identical field by field).
+- Reconciliation gate (§5), implemented in `src/cqlhedge/reconcile.py` after the first run and
+  before any look at test: of 624 tagged hedge facts in the dev gold filings, 316 are assigned
+  to an extracted row, 299 are out of scope (not crude), 9 are zero-valued placeholders for
+  price columns that do not apply (DQ-09), 0 are unexplained. The `zero` category was added on
+  dev after seeing those 9 facts.
+- Share of extracted numbers confirmed by a tagged hedge fact: 274/278 (98.6%); the other four
+  are Continental's MD&A-only contracts (DQ-08).
+
+**Label-free check on dev companies' other filings.** The frozen pipeline was run on all 49
+10-Q/10-K filings of the six dev companies in the pilot window (12 gold, 37 others): 455 rows,
+no row failed conversion, 0 unexplained hedge facts, 1,139/1,150 numbers confirmed by tags,
+every filing passed the acceptance-time assertion. Two rows failed one validation rule, both
+the same printed anomaly (DQ-09), kept as printed. Nothing was changed as a result.
+
+**How to read the dev figure.** It is in-sample in two ways and will overstate test accuracy:
+the protocol rulings (Appendix F) were written to settle exactly the cases the dev filings
+raised, and the dev labels were written by a model of the same family as the extractor from
+the same linearised text. The independent evidence on dev is the author's check (28 rows and
+2 filings, no disagreement).
+
+**Record required by §6 before opening.**
+- Model `claude-opus-5-5`, effort `high`, max output 64,000 tokens.
+- Prompt hash (system prompt + output schema + model + effort), `llm.prompt_hash()`:
+  `4bfcb77555409615…`; the full value is written into the results file.
+- Rule baseline: `a896d76`; `rulebase.py`, `xbrl.py`, `match.py`, `schema.py`, `gold.py` are
+  unchanged since that commit.
+- Test label seal: list hash `92a8029c…` (Appendix J).
+- Code: the commit that adds this appendix; `scripts/open_test.py` records the commit it runs
+  at in `results/test_result.json`, refuses to run with a dirty tree, a changed seal, or an
+  existing results file, and was rehearsed on dev (`results/dev_result.json`, 112/112 and
+  66/112, matching `scripts/evaluate.py`).
+- What will be reported, whatever the outcome: FC, recall, spurious rows, and the error ratio
+  against the rule baseline for three scopes (8 companies, 6 without the extension, original
+  4), per company, with the pass lines of §5 applied to each scope; the reconciliation counts;
+  the confirmed-number share. No bootstrap interval is reported (the size test of §5 has not
+  been run); raw counts are given instead.
+- One run only (run 0). The test filings have not been sent to the extractor, and the main
+  session has not read any test label or test review sheet.
+
+**Cost so far.** Three dev runs $20.40, other dev-company filings $15.22; total $35.62.
