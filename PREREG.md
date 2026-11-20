@@ -440,3 +440,70 @@ the same linearised text. The independent evidence on dev is the author's check 
   session has not read any test label or test review sheet.
 
 **Cost so far.** Three dev runs $20.40, other dev-company filings $15.22; total $35.62.
+
+### Appendix L (2026-11-20): test set opened; results
+
+**Opening.** Authorised by the author on 2026-11-20. `scripts/open_test.py test --unsealed` ran
+once at commit `eb8a024` (clean tree, seal verified), finished 2026-11-20T23:52Z, and wrote
+`results/test_result.json`. Nothing was changed between Appendix K and the run.
+
+**Headline (16 filings, 96 gold rows, 8 companies).**
+
+| Scope | LLM FC | LLM recall | Spurious | Empty filings correct | Rule FC | Error ratio | Pass lines |
+|---|---|---|---|---|---|---|---|
+| 8 companies | 94/96 = 0.979 | 96/96 | 0 | 5/5 | 0/96 | 0.021 | met |
+| 6 companies (no extension) | 40/40 | 40/40 | 0 | 5/5 | 0/40 | 0 | met |
+| original 4 | 40/40 | 40/40 | 0 | 1/1 | 0/40 | 0 | met |
+
+Per company (LLM): California Resources 36/36, SM Energy 30/30, Crescent 18/20, Ovintiv 5/5,
+Matador 4/4, Occidental 1/1, ConocoPhillips and APA 0 rows expected and 0 returned.
+
+**The two errors.** Both are in Crescent's FY2025 10-K, both are counterparty-exercisable swap
+options (`swaption_or_extendable`). Instrument, index, settlement period, volume, status are
+right; the printed fixed price ($67.03, $75.00) was written into `notes` and `swap_price` left
+empty, where the gold rows carry it in `swap_price`. In Crescent's 2026-06-30 10-Q the same
+kind of row was returned with `swap_price` filled and scored correct. The data dictionary says
+of this instrument "none fixed; describe in notes", so the rule is under-specified and the
+extractor resolved it two ways. Both gold rows were flagged uncertain by the labellers and
+checked by the author. They are counted as errors.
+
+**The rule baseline scored zero, and the ratio is therefore not informative.** The baseline
+returned no row for 14 of the 16 filings and 12 unmatched rows for Crescent. Its regular
+expressions read instrument and settlement period from XBRL member names, and those were
+written on six dev companies; on the test companies 64 fact groups had an unreadable instrument
+or period, 20 had no volume fact in the group, and 28 failed validation for a missing price.
+This is a true property of the frozen baseline (it reached 0.589 on dev), not a failure to
+run: the same facts are parsed and 173 of them reconcile to LLM rows. The pre-registered ratio
+is met, but with a baseline at zero it says nothing beyond the absolute FC. The honest summary
+is the absolute figure, 94/96, and the observation that member-name rules do not transfer
+across filers.
+
+**Reconciliation gate (§5): not met on one filing.** 173 crude hedge facts assigned, 340 out of
+scope, 3 prior-period, 32 zero placeholders, **2 unexplained**. The two unexplained facts are
+the two fixed prices above, in the filing where the two errors are. On the other 15 filings
+the count is zero. The gate was meant to catch exactly this, and did, without labels.
+
+**Tag confirmation.** Of 219 extracted numbers, 177 (81%) equal a fact passing the hedge-concept
+filter and 219 (100%) equal some tagged fact in the filing; Matador and California Resources
+tag hedge numbers with concepts the filter (written on dev) does not recognise. Of the 219
+numbers in the gold labels, `scripts/xbrl_coverage.py --test` finds 179 among hedge facts and
+219 among all facts. Matching against all facts is a loose upper bound.
+
+**Limits on what this shows.**
+- 96 rows from 8 companies, 86 of them from three (California Resources, SM Energy, Crescent).
+  Rows within a filing are not independent. No interval is reported (Appendix K).
+- The test labels were written independently by `claude-fable-5-2` and `claude-opus-5-5`
+  (Appendix H) and were identical; the extractor is `claude-opus-5-5` reading the same
+  linearised text under the same rules. Agreement between the extractor and the labels is
+  therefore partly agreement of one model with itself. The independent evidence is the
+  author's check of 42 of the 96 rows (all 18 uncertain ones) and 9 filings against the
+  original filings, with no disagreement (Appendix J). The remaining 54 rows have not been
+  verified by a human.
+- Dev and test filings come from 14 large producers and eight quarters. Smaller filers and
+  older filings (pre-inline-XBRL, different table layouts) are untested.
+
+**After opening.** The prompt and pipeline are unchanged. The swaption rule will be made
+explicit (fixed price of a swap option goes in `swap_price`), but that change, and any other,
+can only be evaluated on filings accepted after 2026-11-20 (§6.5), not on this test set.
+
+**Cost.** Test run $10.22 (2.32M input tokens, 47K output tokens); project total $45.84.
