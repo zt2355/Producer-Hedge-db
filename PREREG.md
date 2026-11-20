@@ -485,9 +485,9 @@ the count is zero. The gate was meant to catch exactly this, and did, without la
 
 **Tag confirmation.** Of 219 extracted numbers, 177 (81%) equal a fact passing the hedge-concept
 filter and 219 (100%) equal some tagged fact in the filing; Matador and California Resources
-tag hedge numbers with concepts the filter (written on dev) does not recognise. Of the 219
+tag hedge numbers with concepts the filter (written on dev) does not recognise. Of the 221
 numbers in the gold labels, `scripts/xbrl_coverage.py --test` finds 179 among hedge facts and
-219 among all facts. Matching against all facts is a loose upper bound.
+221 among all facts (the two extra numbers are the two fixed prices the extractor left out). Matching against all facts is a loose upper bound.
 
 **Limits on what this shows.**
 - 96 rows from 8 companies, 86 of them from three (California Resources, SM Energy, Crescent).
