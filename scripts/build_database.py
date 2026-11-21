@@ -31,7 +31,9 @@ OUTRIGHT = {"WTI", "WTI_MIDLAND", "WTI_HOUSTON", "BRENT", "LLS", "WCS"}
 
 def read(name):
     rows = []
-    for which in ("dev", "test"):
+    for which in ("dev", "test", "pool"):
+        if which == "pool" and not (OUT / f"{name}_pool.csv").exists():
+            continue
         for r in csv.DictReader((OUT / f"{name}_{which}.csv").open()):
             rows.append({**r, "gold_set": which})
     return rows

@@ -526,3 +526,48 @@ can only be evaluated on filings accepted after 2026-11-20 (§6.5), not on this 
   5xx responses in `edgar.fetch`, made after one download timed out; model outputs were
   already cached and are unaffected.
 - Total model cost for the project: 138 calls, 14.4M input and 0.49M output tokens, $67.46.
+
+### Appendix N (2026-11-20): review of the approach; coverage extension; two further author checks
+
+Written after the pilot database (Appendix M) and before any of the steps below was run.
+
+**Weaknesses found on review.**
+- The author's check (Appendices G, I, J) verified that labelled rows are right. It did not
+  verify that no row is missing: the review sheets list labelled rows only. "Recall 96/96" is
+  recall against the labels. The XBRL reconciliation covers tagged positions; positions printed
+  only outside the financial statements (DQ-08) have no independent recall check.
+- One of the two test labellers is the extractor model (Appendix L). This was a design choice
+  made in Appendix H and it weakens the independence of the test labels.
+- The pilot takes the largest producers by volume, and large producers hedge least: three of
+  the 14 disclose no crude price hedge. The sample says little about producers collectively.
+- The quarterly totals are not like-for-like: the universe is defined as of 2026, so a
+  company's hedge book includes acquired books from the quarter of the acquisition (SM Energy
+  and Civitas in 2026 Q1). The 2025 production denominators have the same problem and include
+  non-U.S. volumes for three companies.
+- Commit dates of this pre-registration exist only in a local repository that had not been
+  pushed when the test set was opened; an outside reader cannot verify them.
+
+**Coverage extension (not part of the pre-registered pilot).** The frozen pipeline (same prompt
+hash, same model) is run on every 10-Q/10-K in the pilot window of the 15 remaining companies
+of the candidate pool (`universe/candidates_2026-10-14.csv`) that operate oil and gas
+production and are not consolidated by another candidate: Murphy, Northern Oil & Gas, Talos,
+Kosmos, Magnolia, Diversified, Mach, Expand, Antero, Gulfport, Range, EQT, BKV, CNX, Comstock
+(116 filings). Viper stays excluded (consolidated by Diamondback). Many of these are gas
+producers and are expected to return few or no crude rows. No gold labels exist for them and
+none will be written. Nothing in the pipeline is changed on the basis of these outputs.
+
+**Check A, precision on new companies (label-free).** After the run, 30 rows are drawn
+uniformly without replacement (seed 20261120) from all rows of the 15 new companies, ordered
+by CIK, acceptance time, and position in the filing. The author checks each against the
+original filing, field by field, as in the earlier sheets. All 30 if fewer exist. The result
+is reported as k/30 fully correct. It is an estimate of row precision on unseen filers, made
+without any model-written label.
+
+**Check B, recall (label-free).** Four filings with at least one extracted row are drawn with
+the same seed: two from the 28 gold filings, two from the new companies. Without looking at
+labels or extracted rows, the author lists every table or sentence in the filing that gives a
+crude oil derivative position with volume and price, and counts its lines. The counts are then
+compared with the extracted rows by location. Reported as: filings where the counts agree, and
+every difference with its cause.
+
+Neither check changes the test result of Appendix L.

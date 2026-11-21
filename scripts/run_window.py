@@ -3,6 +3,7 @@
 用法：
   python3 scripts/run_window.py dev --list           只列申报和估算的输入 token（按字符数），不调用接口
   python3 scripts/run_window.py dev [--workers 3]    抽取（已有缓存的跳过）、时点断言、XBRL 对账，写 output/
+  python3 scripts/run_window.py pool                 候选池里试点以外的 15 家生产商（PREREG 附录 N）
 测试集公司（test）在开封前拒绝运行；开封时加 --unsealed（PREREG 第 6 节，开封附录写好之后）。
 输出：output/positions_<set>.csv（一行一笔头寸）、output/filings_<set>.csv（一行一份申报的行数与对账结果）。
 """
@@ -25,9 +26,22 @@ WINDOW = ("2024-09-30", "2026-06-30")
 CHARS_PER_TOKEN = 2.64      # 开发集 12 份实测：377 万字符 / 143 万 token
 
 
+def companies(which):
+    split = json.loads((ROOT / "gold" / "split.json").read_text())
+    if which != "pool":
+        return split[which]
+    # pool：候选池（universe/candidates_2026-10-14.csv）里试点 14 家以外、自己经营油气生产、且未被其他候选公司并表的全部公司
+    pilot = {c["cik"] for c in split["dev"] + split["test"]}
+    manual = {int(r["cik"]): r for r in csv.DictReader((ROOT / "universe" / "production_manual_2026-10-14.csv").open())}
+    out = [{"cik": cik, "company": r["company"]} for cik, r in manual.items()
+           if cik not in pilot and r["operates_oil_production"] == "yes" and not r["consolidated_by"]]
+    assert len(out) == 15, len(out)
+    return out
+
+
 def window_filings(which):
     out = []
-    for c in sorted(json.loads((ROOT / "gold" / "split.json").read_text())[which], key=lambda c: c["cik"]):
+    for c in sorted(companies(which), key=lambda c: c["cik"]):
         for f in filings(c["cik"]):
             if WINDOW[0] <= f["period_end"] <= WINDOW[1]:
                 out.append({**f, "set": which})
@@ -35,7 +49,7 @@ def window_filings(which):
 
 
 def main(which, unsealed):
-    assert which == "dev" or (which == "test" and unsealed), "测试集公司只在开封时运行（加 --unsealed）"
+    assert which in ("dev", "pool") or (which == "test" and unsealed), "测试集公司只在开封时运行（加 --unsealed）"
     fs = window_filings(which)
     assert fs, "窗口内没有申报"
     texts = {f["accession"]: llm.filing_text(f) for f in fs}          # 先顺序下载（SEC 限速），再并行调用模型

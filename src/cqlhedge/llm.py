@@ -115,7 +115,7 @@ def _call(cl, req: dict) -> dict:
 def raw_response(entry: dict, run: int = 0, text: str | None = None, cl=None, offline: bool = False,
                  allow_test: bool = False) -> tuple[dict, bool]:
     """返回 (缓存记录, 是否命中缓存)。offline=True 时缓存没有就报错，绝不调用接口。"""
-    assert entry["set"] == "dev" or allow_test, "测试集申报只在开封时处理（PREREG 第 6 节）"
+    assert entry["set"] != "test" or allow_test, "测试集申报只在开封时处理（PREREG 第 6 节）"
     req = build_request(entry, filing_text(entry) if text is None else text)
     key = sha(req)
     path = CACHE / f"{entry['accession']}_{key[:16]}_r{run}.json"
