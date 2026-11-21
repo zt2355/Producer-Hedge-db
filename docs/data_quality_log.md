@@ -114,3 +114,36 @@ handles it. Entries are appended, never rewritten.
   rule as a warning, not a filter.
 - **Related**: Diamondback tags a zero for price columns that do not apply to a row (printed
   "$—"). The reconciliation gate counts these as `zero`, not as unexplained facts.
+
+## DQ-10 · Natural gas volumes tagged with crude sold-call members (2026-11-20)
+
+- **Where**: California Resources 10-Qs for 2025-06-30 and 2025-09-30 (five facts each).
+- **Symptom**: the reconciliation gate lists `DerivativeNonmonetaryNotionalAmountEnergyMeasure`
+  facts with members such as `SoldCallsCrudeOilQ12026Member` and values (20,350; 13,250; …)
+  that match no extracted crude row.
+- **Root cause**: filer tagging error. The values are the MMBtu-per-day volumes of the SoCal
+  Border natural gas swaps printed in the next table; the crude sold calls print 35,000 bbl/d.
+  The extracted rows agree with the printed crude table.
+- **Handling**: none in the data; the facts stay listed as unexplained in `output/filings.csv`.
+  It is a reason not to build the database from XBRL tags alone.
+
+## DQ-11 · Fixed price of counterparty swap options not always in `swap_price` (2026-11-20)
+
+- **Where**: Crescent Energy, all eight filings in the window (16 swap-option rows).
+- **Symptom**: for rows labelled `swaption_or_extendable` that are options on swaps, the
+  extractor put the printed fixed price in `swap_price` in 6 rows and only in `notes` in 10.
+  Two of the 10 are the two test-set errors (PREREG Appendix L). The reconciliation gate flags
+  every one of them (17 unexplained price facts across five filings).
+- **Root cause**: the data dictionary says of this instrument "none fixed; describe in notes",
+  which leaves the field open. This is a pipeline weakness, not a filing problem.
+- **Handling**: rows are released as extracted. Volume, period, index, and instrument are
+  right; read the price from `notes` or `source_quote` when `swap_price` is empty. These rows
+  are excluded from the aggregate tables and figures. The rule will be fixed in the next
+  prompt version and measured on filings accepted after 2026-11-20.
+
+## DQ-12 · Volume tagged in millions of barrels (2026-11-20)
+
+- **Where**: SM Energy 10-Q for 2024-09-30, one subsequent-event swap ("1.9 MMBbl").
+- **Symptom**: one unexplained fact with value 1.9; the extracted row has 1,900,000 barrels.
+- **Root cause**: the gate compares values up to a factor of 1,000, not 1,000,000.
+- **Handling**: listed as unexplained; the row is correct as printed.

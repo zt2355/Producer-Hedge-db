@@ -507,3 +507,22 @@ explicit (fixed price of a swap option goes in `swap_price`), but that change, a
 can only be evaluated on filings accepted after 2026-11-20 (§6.5), not on this test set.
 
 **Cost.** Test run $10.22 (2.32M input tokens, 47K output tokens); project total $45.84.
+
+### Appendix M (2026-11-20): pilot database, produced by the frozen pipeline after opening
+
+- `scripts/run_window.py test --unsealed` ran the frozen pipeline (commit `eb8a024` code, same
+  prompt hash) on all 65 filings of the eight test companies in the pilot window; with the 49
+  dev-company filings (Appendix K) this gives `output/hedge_positions.csv`: 14 companies,
+  114 filings (112 originals and 2 amendments without financial statements), 857 rows; 82
+  filings have at least one row. Every filing passed the acceptance-time assertion.
+- No row failed conversion. Validation messages: the two Diamondback rows of DQ-09.
+- Reconciliation over all 114 filings: 28 unexplained hedge facts, in three groups, each
+  examined against the filing text: 17 fixed prices of Crescent swap options that the
+  extractor left in `notes` (DQ-11, the same weakness as the two test errors); 10 natural gas
+  volumes that California Resources tagged with crude members (DQ-10, filer error); 1 volume
+  tagged in millions of barrels (DQ-12, gate tolerance). The gate's rules were not changed.
+- Extracted numbers equal to a fact passing the hedge-concept filter: 1,884 of 2,054 (92%).
+- Nothing in the pipeline was changed after opening. The only code change is a retry on SEC
+  5xx responses in `edgar.fetch`, made after one download timed out; model outputs were
+  already cached and are unaffected.
+- Total model cost for the project: 138 calls, 14.4M input and 0.49M output tokens, $67.46.

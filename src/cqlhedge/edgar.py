@@ -41,8 +41,18 @@ def fetch(url: str, max_age: float | None = None) -> bytes:
     if wait > 0:
         time.sleep(wait)
     req = urllib.request.Request(url, headers={"User-Agent": sec_user_agent()})
-    with urllib.request.urlopen(req, timeout=60, context=_SSL) as r:
-        body = r.read()
+    for attempt in range(4):        # SEC 偶发 5xx 和超时：退避重试；4xx 不重试
+        try:
+            with urllib.request.urlopen(req, timeout=60, context=_SSL) as r:
+                body = r.read()
+            break
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or attempt == 3:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 3:
+                raise
+        time.sleep(5 * (attempt + 1))
     _last = time.time()
     path.write_bytes(body)
     (CACHE / f"{key}.url").write_text(url)
