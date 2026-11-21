@@ -36,14 +36,14 @@ puts and put spreads on a single price index, open at the period end. Basis swap
 separately listed sold calls, and counterparty swap options are in the database but not in
 these totals (`scripts/build_database.py` states the rule).
 
-Three cautions before reading either figure as producer behaviour:
+Before reading either figure as producer behaviour:
 
 - **The series is not like-for-like.** The company list is fixed as of 2026, so an acquirer's
   book includes the target's hedges from the quarter of the deal. SM Energy's jump in 2026 Q1
   is the Civitas merger. Diversified enters only when it starts filing 10-Qs.
-- **Zero rows is not the same as unhedged.** Diversified and Expand hold crude derivatives but
-  print only totals and fair values, without prices or periods, so no position can be written
-  ([DQ-13](docs/data_quality_log.md)). Their volumes are absent from the first figure.
+- **A company with zero rows may still hedge.** Diversified and Expand hold crude derivatives
+  but print only totals and fair values, without prices or periods, so no position can be
+  written ([DQ-13](docs/data_quality_log.md)). Their volumes are absent from the first figure.
 - **The denominator of the second figure is 2025 crude production**, which includes non-U.S.
   barrels for Occidental, ConocoPhillips, APA, and Kosmos and excludes acquired production.
   It shows producers with at least 20 kb/d of crude.
@@ -64,13 +64,13 @@ On test: recall 96/96, no spurious rows, all five filings without crude hedges r
 The pre-registered pass lines (fully-correct rate at least 0.95, error at most half the
 baseline's) are met.
 
-What these numbers do and do not show:
+How to read these numbers:
 
 - **The baseline comparison is uninformative on test.** The baseline reads instrument and
   settlement period from XBRL member names with regular expressions written on the six dev
-  companies. On the eight test companies it returns no usable row. That is a finding about
-  member-name rules (they do not transfer across filers), not a measure of how much better the
-  LLM is. Read the absolute figure, 94/96.
+  companies. On the eight test companies it returns no usable row. Member-name rules do not
+  transfer across filers, and a ratio against a baseline of zero says nothing about the LLM.
+  Read the absolute figure, 94/96.
 - **The two errors** are counterparty swap options in one Crescent 10-K: the fixed price was
   written to `notes` instead of `swap_price`. The same weakness recurs in Crescent's other
   filings ([DQ-11](docs/data_quality_log.md)).
@@ -110,10 +110,8 @@ are no gold labels for these companies. What is known about their rows:
     row counts, so 21 of the 30 rows are Northern's.
   - **Recall:** four filings (two from the measured set, two from the added companies) were
     read from scratch and every crude position table counted, without looking at any output.
-    All four agree with the extracted rows, 38 rows in all; nothing missed, nothing extra.
-
-These are small samples. They are also the only evidence here that does not depend on a
-model's reading of the filing.
+    All four agree with the extracted rows, 38 rows in all. Nothing missed, nothing extra.
+    Four filings is a small sample.
 
 ## Files
 
@@ -178,7 +176,7 @@ about $0.46 per filing; the whole project (254 calls, including three dev runs) 
 
 ## Next
 
-A longer history (which needs a dated universe and a merger map so that totals are
-like-for-like), the fix for swap-option prices measured on new filings, a second volume field
-for asymmetric collars, a source for companies that disclose totals only, gas and NGL
-positions, and deltas for comparison with swap-dealer positioning in the CFTC data.
+A longer history comes first. It needs a dated universe and a merger map so that totals are
+like-for-like. Then: the fix for swap-option prices, measured on new filings; a second volume
+field for asymmetric collars; a source for companies that disclose totals only; gas and NGL
+positions; and deltas, for comparison with swap-dealer positioning in the CFTC data.
