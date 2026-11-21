@@ -147,3 +147,38 @@ handles it. Entries are appended, never rewritten.
 - **Symptom**: one unexplained fact with value 1.9; the extracted row has 1,900,000 barrels.
 - **Root cause**: the gate compares values up to a factor of 1,000, not 1,000,000.
 - **Handling**: listed as unexplained; the row is correct as printed.
+
+## DQ-13 · Hedges disclosed as totals only: zero rows does not mean unhedged (2026-11-20)
+
+- **Where**: Diversified Energy (all three filings in the window) and Expand Energy (six of
+  eight), found in the coverage extension (PREREG Appendix N).
+- **Symptom**: the filing's derivative note prints crude derivatives only as a notional volume
+  and a fair value per instrument type (Diversified at 2026-06-30: oil swaps 33,585 MBbl,
+  three-way collars 3,291 MBbl, sold calls 1,335 MBbl), with no prices and no settlement
+  periods. The extractor returns no rows, as the protocol requires, and says why in its notes.
+  The reconciliation gate lists the tagged volumes as unexplained.
+- **Why it matters**: in `hedge_positions.csv` such a company looks the same as one with no
+  hedges. Diversified's swap book is not small.
+- **Handling**: `filings.csv` carries the extractor's notes and evidence for every filing. A
+  filing with `rows` = 0 and `facts_unexplained` > 0 has tagged crude derivatives that the
+  position table does not show. The second figure labels such companies instead of showing 0%.
+  Recovering these books needs another source (earnings releases, investor presentations).
+
+## DQ-14 · Northern Oil & Gas: collars with unequal put and call volumes; two tables at different granularity (2026-11-20)
+
+- **Where**: Northern Oil & Gas, all eight filings (214 rows, the largest new filer).
+- **Symptom 1**: collars print a put (floor) volume and a larger call (ceiling) volume. The
+  schema has one volume per row. The extractor enters the floor volume, records the ceiling
+  volume in `notes`, and flags the row uncertain; this accounts for most of the 173 uncertain
+  rows in the database.
+- **Symptom 2**: Item 3 / 7A prints swaps and collars by quarter, the notes print the same
+  positions by year. Following the finest-granularity rule the extractor labels the quarters
+  and skips the annual lines, so the annual volumes and prices tagged in the notes show up as
+  unexplained facts (about 70), although nothing is missing.
+- **Symptom 3**: propane swaps are tagged with members named after the price reporter
+  (`OPISSwapsMember`; Gulfport: `MontBelvieuC3…`), which the gate's crude/non-crude regular
+  expression does not recognise (62 facts across the two filers). They are NGL and correctly
+  not extracted.
+- **Handling**: none in the data. The gate was built on six companies and over-reports on new
+  filers; each group above was checked against the filing text. Sold-call volume in excess of
+  the put volume is not represented as a separate row.

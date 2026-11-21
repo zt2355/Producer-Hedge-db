@@ -1,15 +1,22 @@
-company,hedged_bpd_next12m,oil_bpd_2025,hedge_ratio_pct
-SM Energy,93864,110500,84.9
-California Resources,77217,109000,70.8
-Crescent,53133,104000,51.1
-Continental,106899,247019,43.3
-Devon,152140,389000,39.1
-Diamondback,193151,497156,38.9
-Matador,38734,119723,32.4
-Chord,43476,154795,28.1
-Permian Resources,40247,181819,22.1
-Ovintiv,31859,209400,15.2
-Occidental,50411,728000,6.9
-EOG,0,521900,0.0
-ConocoPhillips,0,1145000,0.0
-APA,0,237431,0.0
+company,hedged_bpd_next12m,oil_bpd_2025,hedge_ratio_pct,totals_only_disclosure
+SM Energy,93864,110500,84.9,False
+California Resources,77217,109000,70.8,False
+Crescent,53133,104000,51.1,False
+Continental,106899,247019,43.3,False
+Mach,8779,21148,41.5,False
+Kosmos,18459,45074,41.0,False
+Devon,152140,389000,39.1,False
+Diamondback,193151,497156,38.9,False
+Northern Oil & Gas,24724,76000,32.5,False
+Matador,38734,119723,32.4,False
+Talos,21096,65900,32.0,False
+Chord,43476,154795,28.1,False
+Permian Resources,40247,181819,22.1,False
+Ovintiv,31859,209400,15.2,False
+Occidental,50411,728000,6.9,False
+Murphy,0,93197,0.0,False
+Magnolia,0,39810,0.0,False
+EOG,0,521900,0.0,False
+Diversified,0,21740,,True
+ConocoPhillips,0,1145000,0.0,False
+APA,0,237431,0.0,False

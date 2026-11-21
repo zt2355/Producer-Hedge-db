@@ -571,3 +571,32 @@ compared with the extracted rows by location. Reported as: filings where the cou
 every difference with its cause.
 
 Neither check changes the test result of Appendix L.
+
+### Appendix O (2026-11-20): coverage extension run; state before the author's checks A and B
+
+- The frozen pipeline ran on the 116 filings of the 15 remaining pool producers (Appendix N):
+  398 rows, no conversion failure, no validation message, every filing passed the
+  acceptance-time assertion. Rows by company: Northern Oil & Gas 214, Kosmos 72, Mach 53,
+  Talos 28, Gulfport 21, Range 5, Antero 3, Magnolia 2; none for Murphy, EQT, CNX, Comstock,
+  BKV, Expand, Diversified.
+- Database now: 29 companies, 230 filings (227 originals, 3 amendments), 1,255 rows, 19
+  companies with at least one row, 173 rows flagged uncertain by the extractor.
+- Reconciliation on the 116 new filings: 184 unexplained facts. Grouped by cause after reading
+  the filing text: about 70, annual totals tagged in Northern's notes where the extractor
+  labelled the quarterly table (DQ-14); 62, NGL swaps whose member names the gate does not
+  recognise as non-crude (DQ-14); 26, swap-option prices left in `notes` (DQ-11, now also in
+  Northern); 24, crude derivatives disclosed as totals without prices by Diversified and
+  Expand, for which no row can be written (DQ-13); 2, a Kosmos call-spread cap. The gate
+  written on dev over-reports on new filers; it still pointed at every real issue found.
+- Two things the extension showed that the pilot could not: a company can hedge and yield no
+  rows (DQ-13), and one row cannot hold a collar with different put and call volumes (DQ-14).
+- Check A sample (seed 20261120, uniform over the 398 rows): 21 rows Northern, 5 Kosmos,
+  3 Mach, 1 Talos. Uniform sampling follows row counts, so it mostly tests Northern; this was
+  fixed in Appendix N before the run and is not changed. Check B filings: SM Energy 10-Q
+  2026-06-30, California Resources 10-Q 2026-06-30, Talos 10-K 2024-12-31, Kosmos 10-K
+  2024-12-31. Sheets: `gold/review/check_A_precision.md`, `check_B_recall.md`,
+  `check_B_key.md`. Results will be appended when the author has done them.
+- `output/filings.csv` now carries each filing's URL and the extractor's file-level notes.
+  The second figure is limited to producers with at least 20 kb/d of 2025 crude and labels
+  totals-only disclosers. These are presentation changes; no model output changed.
+- Model cost: extension $52.79; project total 254 calls, $120.25.

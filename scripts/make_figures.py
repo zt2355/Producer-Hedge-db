@@ -25,7 +25,13 @@ SHORT = {"OCCIDENTAL PETROLEUM CORP /DE/": "Occidental", "CONOCOPHILLIPS": "Cono
          "CONTINENTAL RESOURCES, INC": "Continental", "APA Corp": "APA", "Ovintiv Inc.": "Ovintiv",
          "Permian Resources Corp": "Permian Resources", "Chord Energy Corp": "Chord",
          "Matador Resources Co": "Matador", "SM Energy Co": "SM Energy",
-         "California Resources Corp": "California Resources", "Crescent Energy Co": "Crescent"}
+         "California Resources Corp": "California Resources", "Crescent Energy Co": "Crescent",
+         "MURPHY OIL CORP": "Murphy", "NORTHERN OIL & GAS, INC.": "Northern Oil & Gas", "TALOS ENERGY INC.": "Talos",
+         "Kosmos Energy Ltd.": "Kosmos", "Magnolia Oil & Gas Corp": "Magnolia", "Diversified Energy Co": "Diversified",
+         "MACH NATURAL RESOURCES LP": "Mach", "EXPAND ENERGY Corp": "Expand", "ANTERO RESOURCES Corp": "Antero",
+         "GULFPORT ENERGY CORP": "Gulfport", "RANGE RESOURCES CORP": "Range", "EQT Corp": "EQT", "BKV Corp": "BKV",
+         "CNX Resources Corp": "CNX", "COMSTOCK RESOURCES INC": "Comstock"}
+MIN_OIL_BPD = 20_000        # 图 2 只画 2025 年原油产量不低于 2 万桶/日的公司；气为主的公司分母太小，比例没有意义
 
 
 def style(ax):
@@ -91,25 +97,32 @@ def main():
             tot[r["cik"]] += float(r["hedged_bpd_next12m"])
             name[r["cik"]] = SHORT.get(r["company"], r["company"])
     assert set(tot) <= set(prod), f"缺产量：{set(tot) - set(prod)}"
-    rows = sorted(((100 * tot[c] / prod[c], name[c], tot[c], prod[c]) for c in tot))
-    fig, ax = plt.subplots(figsize=(8.2, 5.0))
+    # 有原油衍生品但只披露汇总量、没有价格和期限的公司（抽取为 0 行，但 XBRL 里有原油套保事实）：不能当作"没有套保"
+    totals_only = {f["cik"] for f in csv.DictReader((ROOT / "output" / "filings.csv").open())
+                   if f["period_end"] == last and not f["form"].endswith("/A") and f["rows"] == "0"
+                   and int(f["facts_unexplained"]) > 0}
+    rows = sorted(((100 * tot[c] / prod[c], name[c], tot[c], prod[c], c in totals_only) for c in tot
+                   if prod[c] >= MIN_OIL_BPD))
+    fig, ax = plt.subplots(figsize=(8.2, 0.33 * len(rows) + 1.2))
     style(ax)
     ax.barh(range(len(rows)), [r[0] for r in rows], height=0.62, color=COLORS[0])
     for i, r in enumerate(rows):
-        ax.text(r[0] + 1, i, f"{r[0]:.0f}%", va="center", fontsize=9, color=INK)
+        ax.text(r[0] + 1, i, "hedges disclosed as totals only, no prices" if r[4] else f"{r[0]:.0f}%",
+                va="center", fontsize=9, color=MUTED if r[4] else INK)
     ax.set_yticks(range(len(rows)), [r[1] for r in rows])
     ax.tick_params(axis="y", labelsize=9.5, labelcolor=INK)
     ax.xaxis.grid(True, color=GRID, linewidth=0.8)
     ax.set_xlim(0, max(r[0] for r in rows) * 1.12 + 1)
     ax.set_xlabel("hedged volume, next 12 months, as % of 2025 crude production", color=MUTED, fontsize=9)
-    ax.set_title(f"Share of crude production hedged, positions open at {last}", loc="left", fontsize=11, color=INK)
+    ax.set_title(f"Share of crude production hedged, positions open at {last}\n"
+                 f"producers with at least {MIN_OIL_BPD // 1000} kb/d of crude in 2025", loc="left", fontsize=11, color=INK)
     fig.tight_layout()
     fig.savefig(FIG / "hedge_ratio_latest.png", dpi=200)
     with (FIG / "hedge_ratio_latest.csv").open("w", newline="") as fh:
         w = csv.writer(fh)
-        w.writerow(["company", "hedged_bpd_next12m", "oil_bpd_2025", "hedge_ratio_pct"])
+        w.writerow(["company", "hedged_bpd_next12m", "oil_bpd_2025", "hedge_ratio_pct", "totals_only_disclosure"])
         for r in reversed(rows):
-            w.writerow([r[1], round(r[2]), round(r[3]), round(r[0], 1)])
+            w.writerow([r[1], round(r[2]), round(r[3]), "" if r[4] else round(r[0], 1), r[4]])
     print("已写出", sorted(p.name for p in FIG.iterdir()))
 
 

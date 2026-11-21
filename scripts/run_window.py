@@ -88,10 +88,14 @@ def main(which, unsealed):
             rows.append(d)
         spent += 0.0 if ex.cached else llm.cost_usd(ex.usage)
         summary.append({"cik": f["cik"], "company": f["company"], "form": f["form"], "period_end": f["period_end"],
-                        "accession": f["accession"], "accepted_et": acc.isoformat(), "rows": len(ex.positions),
+                        "accession": f["accession"], "url": f["url"], "accepted_et": acc.isoformat(),
+                        "rows": len(ex.positions),
                         "problems": " | ".join(ex.problems), "file_uncertain": ex.doc["file_uncertain"],
                         "facts_assigned": r["assigned"], "facts_unexplained": len(r["unexplained"]),
-                        "numbers": len(conf_all), "numbers_xbrl_confirmed": sum(conf_all)})
+                        "numbers": len(conf_all), "numbers_xbrl_confirmed": sum(conf_all),
+                        "file_uncertain_reason": ex.doc["file_uncertain_reason"],
+                        "extractor_notes": ex.doc["labeller_notes"],
+                        "no_position_evidence": ex.doc["no_position_evidence"]})
         print(f"{f['company'][:24]:24} {f['form']:6} {f['period_end']} 行 {len(ex.positions):>3} 问题 {len(ex.problems)} "
               f"未解释事实 {len(r['unexplained']):>2} 数字 {len(conf_all):>3} 印证 {sum(conf_all):>3}"
               f"{' 文件级存疑' if ex.doc['file_uncertain'] else ''}")
