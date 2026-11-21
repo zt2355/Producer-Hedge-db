@@ -1,0 +1,47 @@
+{
+ "accession": "0000950170-25-025741",
+ "created_utc": "2026-11-15T19:11:31Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "019f1cc5874873b2fba484643e13204fc010a27a98ba67ae3f17844f2c036994",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS7AsKEAgTGAI4AUIIdGhpbmtpbmcSDBqbEkTT8MNeOoZH+xoMShlBSVT1hWWEPYpsIjBcChzmkgdKrPNFz7Lavf3a9Vuw1mwDo6JMrpYjOrdYmFQyiUsC5BUqWZBFbnGObjwqiQvH2yK38gYKp+x7czwuasl700DhKxkX5V7a9ceUPUYTVM12VpfpIW/im3LIY4aNPYDuAnMd7SvuQaFIeVuUOpuB6lnA+C7ZU7yRuuN4HPcNBje9XDBqKykqBT7Y0M/izK/DIa9hON3vqKhkcHA6SAfxYa82DJf7EyIcVWFdeft0039PjXDS81T8pL5ZBPD45gnJkG2RsYpcdup4sYctg9Qeae57pKt7CpRpAxmyjcIkOE82OloC6xwwsWmtqZALQL/5Vwz3tVjtulJYdmThnMJAHHiAarVomfeD6/tRgn2kfmtiNTOC6VBRN5/oWFbSroufzxFfgB7N69JAcdJ1mUT1U4n+YuHpP7z0jg87m8N+sfN2JiY36OsynaTYl15V2NExJ0TH+z4o8mxKROyRDKpvE49xhPKMNew79mnCPs41VT3ptZP6PmD5hFFo/ZlJ3oOfmAyY4KVsru9U5ZgdtoEUHh02pbxi3vhN9HzS/Zop744t/n/QLo4irmntBkYJIm1RhpSGq6kO3oDV0HlbrMG/Ru4ay7fFHznEqm/8DjX3NUsRnQrXEBKoU/ekRCWVqbn1/6bVWJP3yTn2Gcrp9fgikifZzr4tRfHCMEy1M/nA+qDuC3SUWwUxRd0wGQ6dLosVrtm//kKZhs+hU/f3oXJcrPRN7sg12/SfLuON0Ly9gadWSy3s9jIYFo8c0kh44ChIuPMnIVenNtLRPWhadRVUDD0QKXzGS8GtCPhl2VUii1RssNd6Kk3atRL1Dwp8EqRl/gUmqg101oIhbdgZWqJZIVymU/rluPnohFZ4VPD69THJ6EwbMUYwjSuvsS+GK7YH1e2WMKHu2VeJJGV9MhP4LCS2sHN68BmEbyfNJ64166jqMT9xlVjxzV1kgVWoV+FWscLmi6ebeB0AzTfIROhoFogLUJQYUJ9eWu8OlJBRiHF1+yCA7kfZFQxDAtKd3hnheo+g/JpH83ihY3B0kibT2l5WhJ8dJPuFri0wFcGqfEvrVq/C/5qFWGMwuFRFxzYCdqSnqCb+6H0I9/D5ITDSk+CgfJ75k4h9gnrUW+S28l13wjyT04EF3yuwE5A9r/DXcADEvQcZPoGNUo3ltssLCjuN8AmCIqanNNqPo2j6/rnlDHljk2UgcwWlt0LlPKENbIMIh8f34hC5qV64Tt9cw2IyEcITAEkGhi+/OjcgKfKIk84h49aOexRhAlcG91VyUSipJZTnhlm1e+GX7X0AD6TOU+WPa8bcvGjDa5Qg31jDHxDEfhYJ9ugwRTTZ5Hul2aRch/q90BnJFRzLm1RpOmMLle8h8UtwVfqN/wcHLLJBP2HMrK0qMGDcQF8nJSMvhkCkgJyGoqa1ouupj/v8Vxb9kiYv6zJt19nxBoCxVScxTmA5b8ppFaWezlETltujlUfYY9YB5QVM3QzTFeL+RlSgMRdG/BMQb/sq27i49zvyzelrz3sBdAJ2UifX9DIC31+K4iGopX5PEQHioeNFqFS2A9sU99RargkZXZgKJ/oAsJl0XfI9OIJRMjZ0pddvzjWveqxkb/R8ml8nanqpPlbmGwWATklusYttxXxH9AdA5EdKAq1RB9US9IlYAprqDtLnHFbCGoZl3gIvMxw+TWOPiIVSHHGW/g2hA05dldH3FtwfuWFnlrLX9VaDydcihav3/eWSigZy2dNMVZ0lwB7UJtvoSqZj+RcJZ/rWI6zAcF3KL7XLQ75ZvvO/dkn29C6CgHlbjs3jJkqHw/ax9ZL1kAh73h+RgvXWRrP+3AVFFWdGWLxBc4OdeQuEgeB7SlZUbAjqo2yahmOtVmysgZJZmlFyrD4u9AzqPgZCIHOfs+tX8sXBPxvZb1wfMpc0wR0CF3GdJ9soopYantotE4q9caY6JFHBGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2024-12-31\",\"labeller_notes\":\"Main crude position table is in Note 6 (as of December 31, 2024): one WTI fixed swap line. MD&A (Derivative Instruments) prints crude derivatives entered between January 1, 2025 and February 14, 2025 (WTI fixed swaps and NYMEX roll swaps); these are labelled as subsequent-event rows. Not labelled: the Item 7A fair-value sensitivity table, the derivative gain/loss tables, and the physical crude delivery commitments.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2025-01\",\"settle_end\":\"2025-02\",\"volume_as_printed\":24000,\"volume_basis\":\"per_day\",\"swap_price\":80.25,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Fixed Swaps\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"January 2025 - February 2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 6 Derivative Instruments\"],\"source_quote\":\"January 2025 - February 2025 | Fixed Swaps - WTI | 24,000 | Bbls/day | 80.25\",\"notes\":\"Note 6 states that crude oil derivative settlements are based on NYMEX WTI pricing.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2025-01\",\"settle_end\":\"2025-12\",\"volume_as_printed\":52000,\"volume_basis\":\"per_day\",\"swap_price\":70.64,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":true,\"instrument_as_printed\":\"Fixed Swaps\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"January 2025 - December 2025\",\"index_reference\":\"\",\"source_locations\":[\"Item 7 MD&A - Derivative Instruments\"],\"source_quote\":\"January 2025 - December 2025 | Fixed Swaps - WTI | 52,000 | Bbls/day | 70.64\",\"notes\":\"Entered into between January 1, 2025 and February 14, 2025. The price sits in the Fixed Swaps column.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"roll_swap\",\"index\":\"NYMEX_ROLL\",\"settle_start\":\"2025-02\",\"settle_end\":\"2025-12\",\"volume_as_printed\":51700,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":0.94,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":true,\"instrument_as_printed\":\"Roll Swaps\",\"index_as_printed\":\"NYMEX\",\"settle_as_printed\":\"February 2025 - December 2025\",\"index_reference\":\"\",\"source_locations\":[\"Item 7 MD&A - Derivative Instruments\"],\"source_quote\":\"February 2025 - December 2025 | Roll Swaps - NYMEX | 51,700 | Bbls/day | 0.94\",\"notes\":\"Entered into between January 1, 2025 and February 14, 2025. The price sits in the Roll Swaps column.\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011Ch5F5Ne5ZgpLvx7jEH1wu",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 127235,
+   "output_tokens": 1662,
+   "output_tokens_details": {
+    "thinking_tokens": 443
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 1
+}

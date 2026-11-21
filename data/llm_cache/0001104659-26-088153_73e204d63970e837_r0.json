@@ -1,0 +1,47 @@
+{
+ "accession": "0001104659-26-088153",
+ "created_utc": "2026-11-21T01:31:15Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "73e204d63970e837f5a3a71e901b757968143b1e15cface4f3e9d5aefd50cfe7",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSxQsKEAgUGAI4AUIIdGhpbmtpbmcSDGX8JZg87Y2MKKNEuRoMsKtF4yDaBAtt21JPIjBsa8Ay11Oxn4WxvrevTI789oMH7/nxB8H8+8v8dOlXmL7mT34E3df1PLXs+hlfnBEq4gpXirxU6OMGxCGcSi9TKrayc4hmJV87bvph85+VUhyGwXYaGSJ3jWw5aP3FJUJ0kJ7iA4O7RHakiwRfr0RSrVKfJ4Bclb9llU2CLSspIrInaiPlMpLlVc6S27XNItD4FNKMb2Qu0L4zAjIZCbVvl4YlEPRJEEQZTiUxOi//7zfjjcr8vLUeHF+anPU7H2Gvrv8AVtKuAyYghVaQULkWsy6y9prqlu6NIi0E6Ie3SEEO2DUI6A69hbxpU6qd0XoTzHzbi51KrqJ6PVYGl4kbOkf+KCWP2hcFgt6rn01i28eYU5x6BWpVhNjrZ6E1Sx6CmQjATv4VqSZ9aP7mnaGO9JrSR7otYkJEe323OBf/55R/3ckSzM5OfMmZdX0Tl3rPCIjAh+xkTHwfMFFy4JqRFfIEDInkCyn4cUBnMjhfJtx8751R3JthCntjgEMwOeALi6H1WfU1ldcnF+eXAyttrikKbG343OJwypjKrFOobJ8C9hUrGwrel7GZ5ZqJPeDC2ltMNiQT0lNdN6SJwe/xXrELIEeaP1U8t3FZj04bjMYvPQUEy6cdxp/47fwVfeo4wWYGlVr/pV38F0HAqHrnfEepnHmKprA815yGNWmCkERWFhr2VVjZzkz5k+zF/Nj2gemH+vUlie/ec3Nh/k+a7y+UUPGGuoyhsMGU1mW5LtO7I3B2jGtWduNsoHQMX4Pbz6MFZ2sD1ovlA93Gd35j4ykCe046qSw0KR7E+20LzZKJ3z6hAJbDajB1V7ezzYDVtYt6M12/GIcjuYoqUinGlzD1V6kXkimexYMoIrf186qNqzf7jdzKbnMqmkeskwtiKJxj4Tj8WprPQQ55GsSWAD4aOFbcycphxAL0TTBXgMZJtIizNY8/OOuq6psgJxd1LEKjVesjWYpfrhfoLfou4bf2HJStBLLM6SzY75hoFgK4DrSSUySq5mBV/vM82hPtJWtr0t+HfDlQxFZ9D3u6nDH10sxi/3Ab+aZ0inJdUy4/y7bmq9aN6+aLARfmUXCdkiwR9MCsfoCsBSeEfLwn0qU/2/nxSIDdsx8mQuSeAFSQTAYzSys5wSfVPI61+HQ4SzMkcXzcO6n1CaGsxG3/R6TAPvnBkxA23W+RJx9ly09jqrA3ngRe4YEyI81CLVnYuVCWi5n8Cug1nNF3QTNa4DzyPe/ZwrndNLrwvjD4VslL6weWqqJxmoSDSY2yUEwl+zr2VB6GPSMt1Tg4wapI+y4lddFXYcmHOMqcapFc8knlqUo1xbxnYpqXGnXew2w2v1x3aOjAncywag2O63mnN3loJZGbqZkx1VQdc4TUTBOe3m9QmWMYrso9eP3yokaJ1vax5tADCmePqEyadt1ZLBUE0Fflnbss7Z2jnN4AZLjq52nM8mr8F29fQak7CE3TkyF21Hf+5TgrjBGQBQCS69+RnldcOxxmJQRqhRHWDTv6EPchNA1BClrtwqWTz3Mu8yZcrRJwAsgOaNVYoRYQQZ6AeMQlv9LYbwpjnd4G8jUkyVrxvjZ1JwYGz6CNRJ44Opn2siQqGCBED123w1eS5ViBcD+ib4XHXjhKya6SdMwGola1fHITNwunZHE/iPbufTeruuyIXoA9Mo2Itr69ArnVWet19QJG+ZM7+NBE8Et2zhQzFXeEBu1InliMyMzJstqqM6bsjvCgcVQSOMg8Z8xHV8P/PBpqtHscrleMNjBFCTtUUQe7wN96HadZvhkR6Aas2XpgxoCg+vd4zf3Uha0JM531ZteZCUkADqeUKzaoeL2S8J27+OOD985BFHGVCpFhtOkEMCFefE70vWZvR30c/Z+eppHlgQtDDb/9uxj1QtKDGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2026-06-30\",\"labeller_notes\":\"Note 11(a) Commodity Derivative Positions, as of June 30, 2026, prints fixed price swaps, basis swaps, short calls, collars and three-way collars. Every line sits under a 'Natural Gas' heading and is priced in $/MMBtu off Henry Hub, TETCO M2, Dom South or TCO. No crude oil (or NGL) position with a volume and price appears in the notes, MD&A (Hedge Position), Item 3, or the subsequent-event disclosures; those subsequent events cover the July 2026 property acquisition and the credit facility amendment, not hedges. Oil appears only in aggregate statements: hedged-production percentages, a revenue sensitivity of $1.00/Bbl, and the statement that the Company 'periodically enters into natural gas, NGLs and oil derivative contracts'. The collar footnote describes an embedded gas put option for the VPP, which is not crude.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing never states explicitly that there are no crude oil derivative positions. It says the Company periodically enters into oil derivative contracts, yet every position table printed is natural gas only. The conclusion of no crude rows is therefore inferred from the absence of oil lines.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 11(a) position tables (Fixed Price Swaps, Basis Swaps, Short Calls, Collars, Three-Way Collars, all 'As of June 30, 2026') list only 'Natural Gas' commodity lines (Henry Hub, TETCO M2, Dom South, TCO in $/MMBtu). There is no oil heading or oil line. MD&A 'Hedge Position', Item 3 'Commodity Hedging Activities' and the subsequent-event note contain no crude volumes or prices.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFD5ibgKo9TYGg7qjU6V",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 150656,
+   "output_tokens": 941,
+   "output_tokens_details": {
+    "thinking_tokens": 298
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

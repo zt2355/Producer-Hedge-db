@@ -1,0 +1,47 @@
+{
+ "accession": "0001628280-25-051049",
+ "created_utc": "2026-11-21T01:33:37Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "79d05d34fd768f5e6320f6392001a593cad0d99ae5d15272888773c52e1287d2",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSlA0KEAgUGAI4AUIIdGhpbmtpbmcSDHWnGMXFRzEGhEF37xoMxF4kwe4WUPLeL9MWIjD3F1Tpgiy9XJwseZyFgiyX/T/dofovwpXYlVYFeUPp92ocDqTtbayUg10uO2m4OFAqsQwu6p20cBbnwGwlB16anHAxRPa7xBEZPOxkxhODDmbph/8NcTa+aRUaqWDEc3VPddaPYnHZFzUmKlRjrxvIVH5OHbeXlPBCH9tCSHzplvVZKZAftjoV3aPmXnBBpXWG/np57P8SQcKKTZUZ0g5dIUHKRxZR2054mzVLhitjd3iM3+F+St554SjaCsG3UjMDjwmW8cZ4dKWUR4o5WhAXCWwgUhJzLK1XkRRdyKuSGGMw4p29jL8wIr00lOt4gId3VozTC9xzOhm1W2AVv6aX+6vAesxD11XR+yzr0FdRfxIDlKOmQoyHSuJj8WqIQgO7oCMIVVnoEGsfu/wz2C+p9t4L2psZZgFTtlloQb9ZCIUmgNxQFlJ1yixrGujQnYDhmXPj1wRJUHq67unNlslWwinTTyGQ++RuXLv52O4mxcJz2YqDLkg5NV68MH5ghjnfhFM6yms1DSFXLlEqQmr5//MFhejM49cp0MIzTIt+FT1CmJXWDM3PdbiPfluDUErR60MV5BdibUYx9Uh+oQ2wfQvwPDETFke1ziak8UhRpohuVXU4oxl+k4/mBwec4AmPKimLVc8lVqpi0vW4m7coKJR+5wu6ddlw2GmZ9d2Vap2CgL2sEh7heN933BFE0l1qYKZXyZEjEpAoK/zcsww/jYNJ0xdJlNzt63PV29C7PzpFQP3ZmiEwd5P5BcvZo7ACgEPt6jcn0x7cVfAzT8QYB8EQht5w1OtNAvX6bHllckbr94WPZSvnbNX9/C4Mq+SxTA/y4wOxh3Ay6RxFHzTtkyIoJPuzEMxBJX1As7xy0rmxQTm7K7pFHvX4UjvSb8lKheHtdUi1kUWwwyCY6EiRvyKNK9j4Z6kr7Bb78jxu8WcYtxwumaYOrN2SyIK086Bug1gLemeW17BtEebfPG+PjnXqeRPYZfR4PWJbH8y9UqE3VeCPuInX+yvvfBKbX9+pk+BcH58AS4cf/461euLtAwFttdTYrjspnD0jk05d/RoHSJ/yFGNJZIUeVI8oFWiETkrErUjwyOGJHKRVnYdi0v8qUN5II9vcDC8tvMsai1IIttPlO0RqQZEnJ1N4W2YwdLTggm+ekipjDVK/ssZXnW9wKw2sh2z04VfOgNhxDVE7Rp4s31e4WNp+i9Rt+q1UX3st2lGC3sC0n9pdsOrsKnL/mDRlafJplt9FiI3TuuqZbafood3LhH+Yp3fXUZ/h83hsLmB28GO6FvllQeK6xXchQ9XVXZnxRXRD4nwh+oII3Cln/NAUKTWYeJNorZa30RVHvohQ24jTtkyFO/IR+YzCf8DqfToADCXinVjxptJClah7wUdTVDqYW/Kc2TajTdLE7JmfvXhIkyKL/rc9Fw9TSvqP9UG3BUPnKpzKdidUyh29F4O2pG5K70uZK74s0O4stJ2YrnKXySKLMTIB+UJXkFpLUL6eniwNJ8842PpKYKpUKvueGUIkgBu1d4WvvHpH7yR+86sy70M+TOo+HUh9Q2A/oFupLIh2xRQZaopew09Eh2eMGpznn9w8LR7z/IYpFjwhisweINnuxxInq+BEkjuNw4afWglmRMO7y9RTdY1q5k/gWBbPYahE9kHKS3WSvOb7eMTy0ZEyL7W9YdrEoqN9sb1mBWCbJ2eT9Tq7ihe2Sz1DO7k2e4SgkIcORysTJBJBqW/LAd9JfiDYOuvoiCoee8Lg6aCt0sE81hG+ZhGOLTHmZQJMOcFuBXhJ3yiD/IPZHKYAEQ4HnR4gX0xx197Gtw8McVNHjB/8vdLSwAlUhZkdW8xBThWgVxns2KFRMZbjM9ETiIevRVaKF0ho0yXm2ASrmPQT4iCh3PUKaePsea5kuO3DQXXyAyOxDycxfZ5PNZtUQEnWU2DLny/I5XOmXjVIIj23KwojvS8VryJAFODmLTIzGWUX+Q5rtMpVU1HeiOJIvkVGJRDIXvMt0iA57uyqfWZpTbxrLWvxnzp0e6UdR7WqibUxnTFoULgNCiKdBdz+FzcUUcIIFPmZpeGPksVtNH8t7rHsTMHDO1fqItXNR0jTUsFOoYkEcG83z0RUa8td81xDirWeJbPqHrr8xvpF3aWpJZGr79UR+XdHt8N4dhpPOfZ/JaXRRtwPGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-09-30\",\"labeller_notes\":\"Note 6 position tables (as of September 30, 2025) cover only natural gas (NYMEX Henry Hub swaps, collars, calls and puts), natural gas basis swaps, and NGL swaps (OPIS ethane, isobutane, normal butane, propane, natural gasoline in gallons). There are no crude oil rows. The Devon Barnett Earnout, which is linked to WTI thresholds, is contingent consideration that settled in 2024 and is not a position. Commodity derivatives assumed in the Bedrock Acquisition (closed 2025-09-29) are not broken out separately. Item 3 says the position is summarized in Note 6, and it mentions only natural gas and NGL hedging.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing has no explicit statement that there are no crude oil derivatives. The conclusion rests on Note 6 and Item 3 describing hedging of natural gas and NGL production only, and on the position tables containing only natural gas and NGL instruments.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 6: \\\"The Company may utilize derivative contracts in connection with its natural gas and NGL operations to provide an economic hedge of the Company's exposure to commodity price risk associated with anticipated future natural gas and NGL production.\\\" Item 3: \\\"we enter into financial derivative instruments for a portion of our natural gas and NGL production\\\". The volume tables in Note 6 list only natural gas commodity derivatives, natural gas basis derivatives, and NGL commodity derivatives.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFDG9tUnFdpP75FAWQRA",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 94010,
+   "output_tokens": 939,
+   "output_tokens_details": {
+    "thinking_tokens": 384
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

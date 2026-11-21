@@ -1,0 +1,47 @@
+{
+ "accession": "0001628280-26-053388",
+ "created_utc": "2026-11-20T23:47:03Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "e096350caf18cd3769711bf582be2347f91a36fb4007036dfed6087b46d3d669",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"The only crude position with a volume and a price is the crude two-way collar, given in a sentence in Note 5 (Crude Collars). There is no position table. MD&A mentions crude collar gains, losses and cash settlements but repeats no terms. The marketing derivatives in Note 5 are not labelled: they are short-duration physical and financial forward contracts of the marketing business, shown as a net volume of (52) MMbbl and a weighted-average settlement price of $82.03/bbl. They are not producer hedge positions. Item 3 refers to the 2025 Form 10-K and adds no positions. There are no subsequent-event hedge disclosures.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-03\",\"settle_end\":\"2026-12\",\"volume_as_printed\":100000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":55.0,\"sub_floor_price\":null,\"ceiling_price\":75.89,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"crude two-way collar derivative instruments\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"beginning in March for the remainder of 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 5 Derivatives - Crude Collars\"],\"source_quote\":\"In February 2026, the Company entered into crude two-way collar derivative instruments beginning in March for the remainder of 2026 to manage its near-term exposure to cash flow variability from crude oil price risk. ... The collars have a notional volume of 100 Mbbl per day, a floor WTI price of $55.00 per barrel and a weighted average ceiling WTI price of $75.89 per barrel.\",\"notes\":\"Disclosed in a sentence, not a table. The volume is printed as 100 Mbbl per day, entered as 100,000 bbl/d. The floor is a single price of $55.00. The ceiling of $75.89 is a weighted average. At the period end of 2026-06-30, the March–June months had already settled. The open remainder is 2026-07 to 2026-12.\",\"uncertain\":true,\"uncertain_reason\":\"The settlement period is printed relative to the February 2026 entry date ('beginning in March for the remainder of 2026'). I entered it literally as 2026-03 to 2026-12. Under the 'remainder of year' rule applied at the period end, it would instead be 2026-07 to 2026-12.\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF58ASoZBPLRYM2c3Fr5",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 59376,
+   "output_tokens": 2064,
+   "output_tokens_details": {
+    "thinking_tokens": 1174
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

@@ -1,0 +1,47 @@
+{
+ "accession": "0001628280-25-024150",
+ "created_utc": "2026-11-21T01:33:31Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "9589959dcbc53b9416910e22262317091ec87583abfbd4509a1891dcb2646e5a",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSkQsKEAgUGAI4AUIIdGhpbmtpbmcSDHGC06AtemB6Twq1uBoM+v2lfe1qGAL3hkEjIjBotZ43Bs9j2jKmo/KjiTTkKju4lWiP6kNWEChIrk7Wt7WFkpsoFIOMuh0NEgWf75cqrgq64WKev+kkp52pfTPOgWv7c7Sb09PtY3bkFAfsFXSY99uLb7xMfYMgSNWkVSbJi+0FGklet3z6l6qc+IeWfOyO+TgEL+2AOHmXIVSuMPlnZR7dc2AFLrMcDP8E1Bux4LDIxSAF/iWagbCAK3P38mZJ/2kPDs5mLnvbGUvD8EFUoQv3pzLwRIgsd8JuSN/EM55uYra4hH9d0kdQ/a76Mqpkhg972OHLlwSBbdu7yFnJlSs2An22vBZFM9XRTo7GE00JnUHvAV8f77Wj057l7z0MXxSsMPDli5+rZnlTtsOTK2yshTiTGURjdwsqzF6x59TvR+Ypulzu77oaCDmOeROG+zb53jxTkyLp+qd6qF3TObSiqDjlBblyemTKsg+0qlKG1jnZD4czxQ29jInYFoEHX8LPwR1p9BfZ3zcREpeYLFruq8/Fh7zetcZHz6d3BKaz/TTA6cZajukkRV3tnIhGe/3UiN2uQwKfx0LZ9VPwgicvLfxQv4eWnofhCvteD2TUC/aXSnOWRvP13h0auntWhDAAiJzdJ3Bf/4BXYHtyE8VMjSrLGgPjpzDRGCA4vah42BP4VtJHlNCsByRgCs5RmgoVyW/ZkWXX2E/pY6iffFkxXtpDoMx20fyNgwSloNfWjArG/kcyt8tC8hQDQd+O7V3vZ5quWhwm6T+koxaseol9KfgolrgU0g5sEFNc1NFPJmIgxE4vNbnVdaPRCsMgup7i7GJH0rzXAcff9SMg9kiSJdRggF0K6FFJpjXh5iNGSTWe3fwUhfhZ8IEfqz4ORBs/n34/HGgHeXvMQgfaUGKpBi9KMMAE5KM08qVFsNMrBXBqaXKZOpwtBjSa+WcSX5il69was1VxMTkYyTUsyYEhA4j3fOI7MNBpI/4XggWoY2oG1Ny1BJDxuNOQ+0u+flmUtZ5XzSWHlHK77yRnDmgVc2j5X28Zu/YX9DuIKoAZcs4ZXNrBRiJcaMcnJvvKJOK6ZbHV2tzZxaYJRSI3BQFUQ2EnUIM1DiKLwXkdohFEr8bojOj7XM7Jn3ztYKh2lWhMhG9JWkMb039lmt/h5COM9VpffrCgVaUFPoRE+DN2oDanPPVo6VZswD5o4VfkU5uKUuKx2ZdF3OPFwqM0KZSRClQ17gGzCYk4ilK5s4lMZWBcSOyQAK0k5Ik8WF4Ma9pmy2mbZk7DHbDRb1MrvDCmqbphm0K8+tc2A+zDgR8vksm03aDRa9yNc0VLvlxGpSnxc1R2f0R3SiY4e5o4C5YAmgE7eZOYmJ9rKlQ1AV4X7Cyl4A3v6VlP7UCn3eaB3SsjVzlxV+sxlHxGUI66zUKESUSQXSuWtL3Z4pJe29g/i6KzCCD8pvPJIjovsiwBOfvXwBYERSHZ2Nk484tQ8pjlF1LxlzT87GhxYYO8iCDeCdyqFkhgYidwCcz/fPTo4pPJhWCtSryA4Bi5iVgBzgAp9jn2ilGMHlME0Uu1anu1qNHsE3V60Aq9oxEsQ16auKcfO1EaiV+2vHecixZLPDnAeGcWl3crLxGz3EqtqT+wLONryhISNNQRoFNYFbAy319VXp2rPt6K4xEox77wuD/S3P87J2lgjTlGfXFVPXogzjq2mGFU9TeS0Lr42DMOAMUuDVKI+ZO8DuNQc+eYnyRi9aE4pn45+n3nqkKOzOju7RZzAlf34/3+qoYiVw7MrnbS7mWIbjCKW6qqXOz1n9GEbrqW1qcyu1MXwkX69V5fd/TwY73GhnVCKZ/ObZuW0HAc+l44QtzkJTSdWDkYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-03-31\",\"labeller_notes\":\"BKV's Note 5 position tables (as of March 31, 2025) cover only natural gas (NYMEX Henry Hub swaps, collars, call and put options), natural gas basis swaps, and NGL swaps (OPIS Mont Belvieu ethane, isobutane, normal butane, propane, natural gasoline), none of which is in scope. The Devon Barnett Earnout, which has WTI thresholds, is contingent consideration that was settled at December 31, 2024; it is not a hedge position. Item 3 refers back to Note 5 and has no separate crude table. There are no crude oil rows.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing never states explicitly that it has no crude oil derivatives. The conclusion rests on the derivative tables and text covering only natural gas and NGL hedging.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 5: \\\"The Company may utilize derivative contracts in connection with its natural gas and NGL operations to provide an economic hedge of the Company’s exposure to commodity price risk associated with anticipated future natural gas and NGL production.\\\" Item 3: \\\"we enter into financial derivative instruments for a portion of our natural gas and NGL production\\\". The volume tables list only natural gas commodity derivatives, natural gas basis derivatives and NGL commodity derivatives.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFDFuYGosyjij2qukbjT",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 64837,
+   "output_tokens": 775,
+   "output_tokens_details": {
+    "thinking_tokens": 288
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

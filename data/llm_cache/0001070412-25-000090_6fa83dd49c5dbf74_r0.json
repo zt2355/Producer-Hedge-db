@@ -1,0 +1,42 @@
+{
+ "accession": "0001070412-25-000090",
+ "created_utc": "2026-11-21T01:27:40Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "6fa83dd49c5dbf741df01f44becbf76004e2c352c31ba2a5ea62f503830825a8",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"CNX hedges natural gas (commodity and basis swaps) and NGLs only; no crude oil or condensate derivative positions are disclosed. The Item 3 table is natural gas hedging volumes as of July 8, 2025 (out of scope). NGL commodity swaps (548.0 Mbbls notional) are out of scope as NGL.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 12: \\\"CNX enters into financial derivative instruments (over-the-counter swaps) to manage its exposure to natural gas and NGL price fluctuations.\\\" Notional table lists only Natural Gas Commodity Swaps, Natural Gas Basis Swaps and NGL Commodity Swaps. Item 3: \\\"CNX uses fixed-price contracts, options and derivative commodity instruments (over-the-counter swaps) to minimize exposure to market price volatility in the sale of natural gas and NGLs.\\\"\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCoxdLZmV7NyuGNt8ij",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 97294,
+   "output_tokens": 362,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

@@ -1,0 +1,47 @@
+{
+ "accession": "0001628280-26-032065",
+ "created_utc": "2026-11-21T01:34:36Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "1d2c19d5bcc6fe1fa962f3ed3d5789217b20270317930cca136442bf05d7348c",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2026-03-31\",\"labeller_notes\":\"All crude positions come from Note 7 Derivative Contracts, which has three tables stated as of March 31, 2026: oil fixed price swaps, oil costless collars and oil basis swaps. The note says crude oil contracts are indexed to NYMEX WTI. Item 3 only refers back to Note 7 and prints no table. Volumes are printed in Mbbl as totals per period and were multiplied by 1,000. Natural gas swaps and the firm natural gas sales commitments are out of scope. No subsequent-event hedges are disclosed.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2026-04\",\"settle_end\":\"2026-12\",\"volume_as_printed\":2477000,\"volume_basis\":\"total\",\"swap_price\":65.87,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swap\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"Remaining 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"Remaining 2026 | NYMEX WTI | 2,477 | 65.87\",\"notes\":\"Volume printed as 2,477 Mbbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-12\",\"volume_as_printed\":2153000,\"volume_basis\":\"total\",\"swap_price\":63.56,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swap\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"2027 | NYMEX WTI | 2,153 | 63.56\",\"notes\":\"Volume printed as 2,153 Mbbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2028-01\",\"settle_end\":\"2028-12\",\"volume_as_printed\":395000,\"volume_basis\":\"total\",\"swap_price\":65.82,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swap\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"2028\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"2028 | NYMEX WTI | 395 | 65.82\",\"notes\":\"Volume printed as 395 Mbbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-04\",\"settle_end\":\"2026-12\",\"volume_as_printed\":459000,\"volume_basis\":\"total\",\"swap_price\":null,\"floor_price\":60.0,\"sub_floor_price\":null,\"ceiling_price\":78.24,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"costless collar\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"Remaining 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"Remaining 2026 | NYMEX WTI | 459 | 60.00 | 78.24\",\"notes\":\"Volume printed as 459 Mbbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-12\",\"volume_as_printed\":181000,\"volume_basis\":\"total\",\"swap_price\":null,\"floor_price\":62.5,\"sub_floor_price\":null,\"ceiling_price\":71.25,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"costless collar\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"2027 | NYMEX WTI | 181 | 62.50 | 71.25\",\"notes\":\"Volume printed as 181 Mbbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"basis_swap\",\"index\":\"WTI_MIDLAND\",\"settle_start\":\"2026-04\",\"settle_end\":\"2026-12\",\"volume_as_printed\":413000,\"volume_basis\":\"total\",\"swap_price\":null,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":1.25,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"basis swap\",\"index_as_printed\":\"Argus TMA\",\"settle_as_printed\":\"Remaining 2026\",\"index_reference\":\"WTI\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"Remaining 2026 | Argus TMA | 413 | 1.25 // intro paragraph: These instruments are arrangements that guarantee a fixed price differential to Argus WTI Midland TMA from a specified delivery point.\",\"notes\":\"Volume printed as 413 Mbbl. The differential is printed under a 'Weighted Average Fixed Price' column. The introductory text says the swaps fix a differential to Argus WTI Midland TMA from an unnamed delivery point.\",\"uncertain\":true,\"uncertain_reason\":\"The index is printed only as 'Argus TMA'. The paragraph describes the differential as being to Argus WTI Midland TMA from an unspecified delivery point, so the location and reference legs are ambiguous.\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFDKgYXqj5beCfJL4BaN",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 65977,
+   "output_tokens": 2780,
+   "output_tokens_details": {
+    "thinking_tokens": 646
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

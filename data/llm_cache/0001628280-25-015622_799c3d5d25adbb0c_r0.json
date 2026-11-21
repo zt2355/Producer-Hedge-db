@@ -1,0 +1,47 @@
+{
+ "accession": "0001628280-25-015622",
+ "created_utc": "2026-11-21T01:33:29Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "799c3d5d25adbb0c508cb778d735e0dec62aebe4464f4d651ed7bb8590e29b54",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2024-12-31\",\"labeller_notes\":\"BKV is a natural gas producer. Its derivative position tables (Note 7, as of December 31, 2024) list only natural gas swaps, collars and call options (NYMEX Henry Hub), natural gas basis swaps (Transco Leidy, HSC), and NGL swaps (OPIS ethane, isobutane, normal butane, propane, natural gasoline). The February 2025 put options are also natural gas (NYMEX Henry Hub). The Devon Barnett Earnout contingent consideration has WTI price thresholds, but it is an acquisition earn-out, not a hedge position. It was settled at $20.0 million, payable January 8, 2025. No crude rows were labelled.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing never states outright that there are no crude oil derivatives. The conclusion rests on the derivative tables covering only natural gas and NGLs, and on the hedging descriptions referring only to natural gas and NGL production.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Item 7A: \\\"To mitigate some of the potential negative impact on our cash flows caused by changes in commodity prices, we enter into financial derivative instruments for a portion of our natural gas and NGL production when management believes that favorable future prices can be secured.\\\" Risk factors: \\\"From time to time, we enter into derivatives contracts in connection with our natural gas and NGLs, including, for instance, swaps, producer collars, and enhanced three-way collars.\\\" Note 7 volume tables as of December 31, 2024 contain only natural gas commodity and basis derivatives and NGL (OPIS Mont Belvieu) swaps. The 2024 oil realized price is $68.81/Bbl both excluding and including derivatives.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFDFXJYfqRc1wvbNHqe9",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 256182,
+   "output_tokens": 956,
+   "output_tokens_details": {
+    "thinking_tokens": 339
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

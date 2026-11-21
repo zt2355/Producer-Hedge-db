@@ -1,0 +1,47 @@
+{
+ "accession": "0000950170-25-028223",
+ "created_utc": "2026-11-21T01:33:01Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "037e01a99ca869f578107d6384bb4df0a6bb8a56745bf220d33081b5d43bbeb9",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSwAkKEAgUGAI4AUIIdGhpbmtpbmcSDGrMW4ccV3EslIgC8BoMP3eX9r/nIdLbemvtIjBpp/PLW6H8n4R+1QPkzrYZHMp298XBRCw5Hg7yHglW47Lst3Q8MO7Aut8gYsucrjMq3Qid3/uT5kJuGouLM57h/VYF1pc6m9oT5RPF1pmxKZvF3xiuvPkBrT0iLTdsazRSSAJCP6dfNrg3/JPzAlnUnV7a/eXC+2lSALI5kre+p6DdRwM9Btq6VgowEhLc7kpIh+UAqSbxN6BPRY25AOjmygIpgOe87QXa46bxT+pDslQBy27T6Wk8pTI8kIXGBMPU64PfGXzvsG3r2x9AL0rxHCdAdbK1Xg0A7DI1JCNOWQNhFA62vOOqXz7oNJKuE4adW8fr2fQaDs3iCets7cgsenPFP1LIe4rEnYA01Bz1tIR/lZwprJDggjOvapX6VAsfpWAhbkvJbrIAsmxqxgc3Ye9IMWnmjVOsp6S2AnHG+dFjsQ6i+OOfOHABidAgAVE4FQnFCf8DTpetOgKXJcHX9JX9pj5XL8BDaOsgvo+x/cbdqDQu8ctMHP2cimUqaejT5WqAnpxuIzAKeK78ye0gxCoLsX/16HhnSXjTRV96bWiz0Z5aWMAMqWSEp55fstEvv+Y46q7JBKauiEhV1Zep6gqOy8btqqJZfpPBCf8B0WT4O7xi7arJiUQZzTe8IWhnt3H9Yb4+5FsyanSv63yAfQrh9YXWluWxV2HMEur7RwoSI81C7Ox4iuAsmGlqfCQqciAile5+mViaprSc68I32uzIj+WjmDCdyAE9kHCVzONpXGzSGh3yOXSFQlk1FY2unKrsIF/qpOP5bWJS3f4OlFg8rebrK12dmqTSoj9DmMAqRhjYzdAUgJ9s/bWUaaek518J4yN11BmfEGwsM78zWVa5xTuXsmQv7bqKxTxWFT+ODyXUVaeUqy0JpvmYjClQFCijgI3nmf6TLGiO9SSjGt8EcTCC2j/6uLXLOjcXt4KPgJQ5b4D65N83G+YB+a7eQ1AbZkqjgETl03N6rhJbTUgYKPcWK/G7IwDzo5JuDCIkGpdMQNYULOn/Hhe8NRkIok9+bYJxrPYd0C1Q95KOPnVc0KAFhKnlO3w0SPqEMNAfOr3YXq1kNJyVuqQgX4KUtne/pjMMC8Hk4rmvd2OG0PONBkiDCjnl2jgddfQPVlFMXDLMNHUI6HyCjc92pCl3P0KOdTBMabCVl9vc/FynjvtTrW1AldFMTaVVFLFX21dRG1dKRn5pinEVAk2ynrhJFa+JrhEHomLosAxNhJ/eW67XcljdnW/ppeAWPujMT4PXdpLef03SdHl+bRbc28Yf0O2rLIEtwJZ1/ADugg32x/7/vEMY5av4ZaT6eFhPY3wW7uooc6zb/rfRTrQnM6HPh8LiXjrUxrGw8Hpdc7ZOCR9FvzbtlJQ3M2WYJNBMj17+s7EEgevuWnv5UuHlLcmQKqj+Yr68/V6dvaRcDZxsXAa3Ncat3KR7VSc2uq3waxJcGhjHsHKNSw1M6ScNnHKpTbMEtjQy7zvpo7j2iOtgfu3va3QEqsnAuPjkD+CREU68Ix4FETzmbfJkelk2Ci3Q0CWZae5IYLo5Ll/O8ICwGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2024-12-31\",\"labeller_notes\":\"Crude positions come from the Note 6 (Financial Instruments) table of contracted average daily volumes and weighted average prices as of December 31, 2024. Item 7A gives only an aggregate of 11,642 MBbls of crude oil hedged, which is consistent with the table; it is not labelled as a separate position. Natural gas swaps are out of scope. No subsequent-event hedge disclosures were found.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2025-01\",\"settle_end\":\"2025-12\",\"volume_as_printed\":25951,\"volume_basis\":\"per_day\",\"swap_price\":72.66,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Swap Contracts\",\"index_as_printed\":\"NYMEX WTI CMA\",\"settle_as_printed\":\"January 2025 – December 2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 6 Financial Instruments\"],\"source_quote\":\"Swap Contracts | Crude oil: | January 2025 – December 2025 | NYMEX WTI CMA | 25,951 | 72.66\",\"notes\":\"Table states contracted average daily volumes (Bbls).\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2026-01\",\"settle_end\":\"2026-06\",\"volume_as_printed\":10497,\"volume_basis\":\"per_day\",\"swap_price\":65.98,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Swap Contracts\",\"index_as_printed\":\"NYMEX WTI CMA\",\"settle_as_printed\":\"January 2026 – June 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 6 Financial Instruments\"],\"source_quote\":\"Swap Contracts | Crude oil: | January 2026 – June 2026 | NYMEX WTI CMA | 10,497 | 65.98\",\"notes\":\"Table states contracted average daily volumes (Bbls).\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2025-01\",\"settle_end\":\"2025-03\",\"volume_as_printed\":3000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":65.0,\"sub_floor_price\":null,\"ceiling_price\":84.35,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Two-Way Collar Contracts\",\"index_as_printed\":\"NYMEX WTI CMA\",\"settle_as_printed\":\"January 2025 – March 2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 6 Financial Instruments\"],\"source_quote\":\"Two-Way Collar Contracts | Crude oil: | January 2025 – March 2025 | NYMEX WTI CMA | 3,000 | 65.00 | 84.35\",\"notes\":\"Costless collars per Note 6 text; contracted average daily volumes.\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFDDMwvz8MtWkco21w5z",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 221859,
+   "output_tokens": 1493,
+   "output_tokens_details": {
+    "thinking_tokens": 311
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

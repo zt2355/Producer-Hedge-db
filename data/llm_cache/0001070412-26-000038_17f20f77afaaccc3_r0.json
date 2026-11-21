@@ -1,0 +1,47 @@
+{
+ "accession": "0001070412-26-000038",
+ "created_utc": "2026-11-21T01:27:49Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "17f20f77afaaccc301646d4c3715230870f678f8d29387fb82d44dc49d0bc1e9",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"CNX is an Appalachian natural gas producer. Its commodity derivatives are natural gas commodity swaps, natural gas basis swaps and NGL commodity swaps (180.0 Mbbls of NGL swaps at 2025-12-31, settling through 2026). All of these are out of scope. The Item 7A hedging table (as of January 8, 2026) covers natural gas only. No crude oil or condensate derivative position with a volume and price is disclosed anywhere in the filing.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing never says outright that it holds no crude oil derivatives. The no-crude conclusion is inferred from Note 19, whose notional and fair value tables list only natural gas commodity swaps, natural gas basis swaps and NGL commodity swaps, and from Item 7A, which describes hedging of natural gas and NGLs only.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 19: \\\"CNX enters into financial derivative instruments (over-the-counter swaps) to manage its exposure to natural gas and NGL price fluctuations.\\\" The notional table lists only \\\"Natural Gas Commodity Swaps (Bcf) 929.8\\\", \\\"Natural Gas Basis Swaps (Bcf) 585.5\\\" and \\\"NGL Commodity Swaps (Mbbls) 180.0\\\". Item 7A: \\\"CNX uses fixed-price contracts, options and derivative commodity instruments (over-the-counter swaps) to minimize exposure to market price volatility in the sale of natural gas and NGLs.\\\"\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCpX3jTbF3sqbgUz6QV",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 186070,
+   "output_tokens": 1025,
+   "output_tokens_details": {
+    "thinking_tokens": 465
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

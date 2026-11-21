@@ -1,0 +1,47 @@
+{
+ "accession": "0001520006-25-000122",
+ "created_utc": "2026-11-20T23:56:55Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "4f6b6f47a23c325ea70ba826792d6e4d577a28594e1143140cc80617749f3e6b",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS5QkKEAgUGAI4AUIIdGhpbmtpbmcSDFke5uaakfDNcIwwTRoMXeH1Us3RALPJyYStIjDOyRs2wIrUBQzJHxtvJriQYsTvlDPx6p/+oUcvIPpdraXc687Uruj4i9FlOPHaRK8qgglqxHFCbHO4w570wbMh4FwUQfFbk4JSuk0pV2m9lvaztrJmKBjFhVIKpM/gMQ0t6hRcUR4E/UvZopPJP/gy5EZdFgNcD8bARkZon26UMT+b+KajpYFhx3GkL+J23nIh588mhEa+XjMnVl0pcG5D1Hau7Skvn0fZI3A4aWwIQUzTHKHI4rSf5melW93moKyJWdvmKxN6emHz+VDrceG7mwKaQoMrL5NLxiyV6+EyUs4UucG6W0vGNnfWZc2SGx299U9mWA0m9+kWmrAedLZsqtr8Q/xvVhNkWLQU3jOzkWwYCKdp6bo6y8bdbgXPxd8y5fy/rBOROFStZ42Iwny/HT3YuoAsyVyXpQEFvqaE4HmmJl00Xzn6A45VVlj6pUbTlc9jx18Q6GxydvTXBXpggLEn1Zw9jsWzI1ZYbUKxd2gvKPKzl21m1vU7oVXI+y+MyruVuEFSmTJmLdSaQ6dN8bhZEEmx5uJaIf7ol3rF08g/8QLVQ9deqMd3Uk99/H/tuEfBr2Keq54EyeI1ordpMasOwEUtRqt4L+aAEOdRsUL5Aw7BoWYycdY+plZJOyotgX1yXJVjOqO+6JzjK5x/N8GSsKRuEwozqAgnJhAETqNZzN8KkA0FsXwcbcaBo+vsopgsuLoAw4QC/OBKYwrmBU7TdXphMkookgeW/H6nHup+D8Ecs4quhPlH0hABksI3FN8kRBGCPxVk2uFGb72XfQO5TDSrMTXqhOyf/CZKytHds3XfVgNEzAltuCCom3xTjjNXDMSG+HXcJCks5HSntAFxaF6rZrgTCDWLKilWzJo1kOWo6bHgOavJuiLv6od+eBqD7hUHt0LZHCpdEZ7sqPwns8s2jCP/6cZQtrv008PL7vyyCPZdmvyxqQnmPT1G7HVVYnHnnlnjouW5qvNlNWACc+BYLsc9Hg/7DNSa7Ah6emwTcAnift/2P0xwmCsSY0Z64+SwBGn2F3ZJPHJe0rTSXp7lubpCdBKd0VPk7XhthtmTKPa6nbFlq5a6cajvBZN0OC1BXOeT0qWK7JJfomb5+HmMigR1Hv3dA7mI7xe7DZ3sysJj5hL4oD23lGY3CfDKAWtwm8S7TREevDPQmhJw2ezoxFTa92oftj4clVPmg96XY/knerDjqYi1zsWg3frA2UusDzo/+CtF4inPZv0glljt3gMKhmTMr0PLwrAMCaQ9houKKFfOQGMoylBIUG8Igx9SuRKc+DS9ItFvAgUrzQrZ32QHtyshaRh2OMsmfggei/cqJSJPi+qno3RT5k/piNoDO85i0joNogEq8fklEq5fnMaeACcuUp72eLH2wVs7ouEmw8DkvD2YuTURJps0WyAOjfARTfVgY0EAI5QImhnnZRIZ5AFCzHqKYyvxwxvOi7ecYWgAb7IIriAROYQDRL3SpGI22NL+LnFgCYzsLulse0lWxf/LFTmXYXe2VHKagyw+/r9Muhy/ScRcKj3phy9UpTZ3S/h7OhcDVfGBY27C0Icr3T1rwQ7lsEgrgm4kotWI/VFygaZWgildGlat0RgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-03-31\",\"labeller_notes\":\"Two oil costless collar lines in Note 8, stated as of March 31, 2025. The natural gas collar and natural gas basis differential swaps are out of scope. Item 3 incorporates Note 8 by reference and does not reprint the table. No subsequent-event hedges are disclosed. The oil hedge index is not named; MD&A says that at April 23, 2025 there were no Midland-Cushing differential hedges, and WTI is the benchmark it discusses, so WTI was entered and both rows are flagged.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2025-04\",\"settle_end\":\"2025-06\",\"volume_as_printed\":4095000,\"volume_basis\":\"total\",\"swap_price\":null,\"floor_price\":60.0,\"sub_floor_price\":null,\"ceiling_price\":86.26,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"costless collar\",\"index_as_printed\":\"\",\"settle_as_printed\":\"04/01/2025 - 6/30/2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 8 Derivative Financial Instruments\"],\"source_quote\":\"Oil | 04/01/2025 - 6/30/2025 | 4,095,000 | 60.00 | 86.26 | 564\",\"notes\":\"Notional quantity printed in Bbl (total). Fair value $564 thousand.\",\"uncertain\":true,\"uncertain_reason\":\"The filing never names the pricing index for the oil collars; WTI is assumed as the most plausible value.\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2025-07\",\"settle_end\":\"2025-12\",\"volume_as_printed\":12880000,\"volume_basis\":\"total\",\"swap_price\":null,\"floor_price\":52.0,\"sub_floor_price\":null,\"ceiling_price\":77.2,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"costless collar\",\"index_as_printed\":\"\",\"settle_as_printed\":\"07/01/2025 - 12/31/2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 8 Derivative Financial Instruments\"],\"source_quote\":\"Oil | 07/01/2025 - 12/31/2025 | 12,880,000 | 52.00 | 77.20 | (13,030)\",\"notes\":\"Notional quantity printed in Bbl (total). Fair value $(13,030) thousand.\",\"uncertain\":true,\"uncertain_reason\":\"The filing never names the pricing index for the oil collars; WTI is assumed as the most plausible value.\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF5tTaRR6N8Ke2s3UMPW",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 63008,
+   "output_tokens": 1255,
+   "output_tokens_details": {
+    "thinking_tokens": 302
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

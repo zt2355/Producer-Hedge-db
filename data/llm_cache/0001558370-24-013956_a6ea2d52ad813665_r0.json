@@ -1,0 +1,47 @@
+{
+ "accession": "0001558370-24-013956",
+ "created_utc": "2026-11-21T01:30:44Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "a6ea2d52ad8136653b4581528ef35950ebcfe2470fe9974d6c2c46bfafd99354",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS+gsKEAgUGAI4AUIIdGhpbmtpbmcSDHR+uqionH72YdgicBoMVuaRyPVkHivLEWfqIjCliMIwQTxpAa6rSZQfEpz3b5NzSj7pCSHL/kl4N1SRjdaCP2JRxGnxim7C8/DgN4cqlwvSNHanBARWflNJd5tlasLSaCq2bFiev0wCjkgE5wo5ECDruHfTaVykOytpkxV+FdAI7GZHxg6SSLYMYZIV97x2H3IpUHe30Sy/zaIpxXYbfA7FYiA6bO5/7c/1ieRxxbC515oVOWkVVHWhDvAx8dt4/bNKNi6fLrTQ54d08maiui3TeD5OeDIeRemyJQtbZt3H21LiBomVtmufbFYRQ/5QO2OtdJQI20YPGZD+1+QxYMoFOQAaTLRLExmvxy9B104czBjbkpS/+EO+JqfFQJqnZNkQvr9QJPAQlWU2nYuAFg2mSVpxbntsDnaKphd7iQ0HGUkn59Pg371yF9JRNb0UH3/vLmmXsJP5XSASmtQq6nTqs7lP+Z59zcQS25WJ1tqIj8mvVFbk2eHuEZ8BeKgwRQZSmJZavsRm3aQA46GOcirLZYnd5gU8ofYVVKOpf5p2fgUHpO530OBi2VPHekpItjwL1C0wWTCOUK5/Ii7pxHVTLGDdQSksensSVUvfii4wa/EntWr0SU8JnDfRiHxm9JMrTAtYwahMJwRJ5k/D0WvElhPcjC9KPz+ot0O+eaVG0zRu2d89qNL6vtdODXmCaA0/Ocxzqe2ZnzBMas6E81hE7ptiTRjLYA7GCM2CkdZC/kk3kkyL6Wz/GSpVelmRiwl1Q//SJFTrl/tWVfsb4ZleJVE11yAnn0iVCsmC7syP1srGyrySbtC7x/Xyktbp1iZiW4gOochK87XJOZZpY4XzBk4Zs9wb69fxvSEP/h4iDJGLFTdEQK+GvzDQlttA7SVaA2yyY5BH1Uqs22ObtTE8BvjJJuSV7qlDdo1J6ijm6ze/I2gkCLIVZPB3wgVU+kp9h9lXUOJdDSdXjueH3chd+avtZzpPA6G1pIdw+JDfIGV3HlEMejrJyvrmsyzCEZKwzklQNRURGOjlF+oVZfkZM+w3m241kq+Pls8DS03eVj7ckVEzF6ykw3MvGAMIaOHuVDR8L5dnwqjJFGyPvbRbgow9SYYF93S45AxLKng6/RBOkVjgXMOGfxvOYc57yLYbPoTujWMGwm8jW7ltUZUZh6mYgoeH9Y8I15KhclcBSMCccIn2NhrGChdtS/Usj96yf5VZ98QCPY6GbfabQjUkcPVjlTrU91orciKbQZx8RQepah7lyk6+zdP76C46IW1vDNQaiNSnEq1QxHW7X4haWoXrD31MrU6xHSpUUjjLoQvNytWXaQRU1h6Rcu031a8rAAEq+Q1WHdk52t4PSQAVjOgW21UgQHvHnFKt9S8ZW1Mb676wmT0tSGdSdjN96dQPwpdgOFvsoOgvNAo9jorg8irU9Y31ETSuTWrB5o5WNKMnMnfEDDjZ4B59mOPGu/P9FKiQmb03FJRlp0/ToqXTMaC2Ci8FDt50a66B+quAm8YdBJEPWpqJUVGByVldI/e58WWg9OEkcGQp1PSoHGe44z7vmggQRrt412pImjphi+hmJG2SlW10MyjUSE1gko2NHEGKyhpUiQMKPQSHZtqFIbxMgyqq5WyiT3pZ/Qz3PMv0idiYpf/azGThMYe1imHOW2hx8l7cnM7X+lMsXuiayRlNgb8WfOANSwIJ9WCiZB9tlNbFCxg3JHyT3XihoWRwansbtDTqlC6XknAn6SrXfTD3b6o8H9viYjTGiXHRNfv0kVYj/Ij5ITHEEkxliOBIxVUkjgwcC9H2m45OAMefBqSwQUcr0bpnd4alTMmdoFOLCco41K6zRxlnmXcYso70rqkWYyQlkRiiuZ5TKGGBjL6NgSaKtNpd+4tzMDIKOmh3A+rYhQLQa9qNWZ/i0A7OAhWnJor3ssGIBaeJsXijVuK0lqm87mdA5S7SN6f8Ng809s6TDCDwK4RDfd6UY0ltz0IaEbIU8CRCBj5ZmT4f/byF0WUYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2024-09-30\",\"labeller_notes\":\"The only crude positions are WTI fixed-price swaps held by Martica, Antero's consolidated VIE. They are printed in Note 11(a) with daily volumes (Bbl/day) and in the MD&A Hedge Position section with total volumes (MBbl); each pair is labelled as one row using the notes' daily volume. MD&A also prints a combined total line (7 MBbl at $44.54), which is skipped as a total. All other tables cover propane (an NGL), natural gas, or gas basis swaps and are out of scope. There are no subsequent-event or later-dated position tables.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2024-10\",\"settle_end\":\"2024-12\",\"volume_as_printed\":38,\"volume_basis\":\"per_day\",\"swap_price\":44.02,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swap positions for Martica\",\"index_as_printed\":\"West Texas Intermediate\",\"settle_as_printed\":\"October-December 2024\",\"index_reference\":\"\",\"source_locations\":[\"Note 11 Derivative Instruments\",\"Item 2 MD&A - Hedge Position (Martica)\"],\"source_quote\":\"Oil | October-December 2024 | West Texas Intermediate | 38 | Bbl/day | 44.02 | /Bbl\",\"notes\":\"Held by Martica, the consolidated VIE; gains and losses are attributable to the noncontrolling interests. MD&A prints the same position as a total of 3 MBbl at $44.02/Bbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2025-01\",\"settle_end\":\"2025-03\",\"volume_as_printed\":39,\"volume_basis\":\"per_day\",\"swap_price\":45.06,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swap positions for Martica\",\"index_as_printed\":\"West Texas Intermediate\",\"settle_as_printed\":\"January-March 2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 11 Derivative Instruments\",\"Item 2 MD&A - Hedge Position (Martica)\"],\"source_quote\":\"Oil | January-March 2025 | West Texas Intermediate | 39 | Bbl/day | 45.06 | /Bbl\",\"notes\":\"Held by Martica, the consolidated VIE; gains and losses are attributable to the noncontrolling interests. MD&A prints the same position as a total of 4 MBbl at $45.06/Bbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFD3Anvn1mcSBQvDm56d",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 141388,
+   "output_tokens": 1453,
+   "output_tokens_details": {
+    "thinking_tokens": 424
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

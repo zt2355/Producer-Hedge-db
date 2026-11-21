@@ -1,0 +1,47 @@
+{
+ "accession": "0000821189-26-000054",
+ "created_utc": "2026-11-15T19:14:59Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "3b5ffdfe36fb2f176a6da325b6ad8c88581c524ca4f30462bf9ffb6aa21a5fd4",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS4g0KEAgTGAI4AUIIdGhpbmtpbmcSDPfgbdOT1fC3cIgX7RoMxXvX0UX4yPKPQPesIjDNigvAcD7WGL4K+MlNuar3LcmHMSn8WtJFMiWgZNJT8GSbxCiJTLB9t9CW7e2k4nIq/wxmWXtpLCy0fzlWRWI2jeIfutu9jGJS9XqM/cHCbhbeiwv7GqDjuDM10OpoE3f+Ew3FiHseAaYG0nQUxvf3ogSGNdiflMexYO+QM9gmFKoqxfv47L1//QOoyFxC5NRN7WDLhh2g4bP7M23QxweI5Is35awtkxL4l9YMcKx098xIAjMh9hg7/ReudK3Qb7YJ5sxPbZOBGOeUWnG848VbY0CtyaQcLO7vOuvXMETouz9wrx0pcN/uoZfbpQ8YApvag1jfFCOCRY+n6eE2ONDFN8cnSEKICiOxtR57kJo+SUT+aegZLM0OP0dN/4MsET7CVq1vY5im5OfkpKXG+ipx37BSTfpSzAYzCQE7CocpAaxcXHNfi2po1HJFAVeCfc331Kh0/fKtjjK8q0kNfK+HU0rF0tZdqCNallTdd89kPWLjSg6OeCKNj955NKdCJ+af/T0V68obnxiOvDoSDXnM0NMF1Da3+E2wQmm4Z1oYPNPOfawD/zN/Q6hwLTi1wUt7BfgeZeNrBK58OrznmPF9GQp9+kdd6OPAyaGXQt0fND3QjZRf/UqgVhavyvIs2hMjzWSJVVczQExXPNSn/Jb8L8MaFntRyLSe0J5+wnHXaRsGi+WVNWr5C6fRkUTqDAlUISPGPlMPzEQXRXLEXVhUo3k5vgHOentkB/ESCSB7hvFZbL6xPZpArjCOywCjK9JjucOYchfe+Gka+cVnWYdhJXPCMY3aQ1EwHnU78qu5pEKMBXmog1Bx0D3Z2L5xGVjeYMjMK+YLTQ78kEwxmmNvlvgGnyznqq16hdsSB2zOu9/p/QEDXs5HW4oSVRe432RQ2ZcK1CSCRtLzE2TerintwhSERJOyW1/MHSULx/ozYsn3I7QUcl3fskLcggIwJ3mARjth/+QPlNy9PXKXuqNO+/RIkxI6LGkYfIn84MdkpN6RziIIDlIa9F+66QA5OLn0RrfkjikyBv593A8eX9vub8oCmZKOpvPfecEBF1T0A/TiuZ482Ij+rebXxKd/3i6vqE93Hq/D2vEP2JSF4jh/4bWqRba6nH5cwFSGSmC1joo5sGUi7A4hhhEmcOylJk7DUs5SkzTRTKLFdsMDJhT6twrVjQrCaDKUuSlySICD0raXJnq38L5lnmXBA7YKrhd0Uo5tgnm3zcKfodHDMDNkJqIcwNlueb2biwXY+gfJPthq446sF4oDxZjzorvhaj8RL5ybK05ZHJ9e/r/SqsRoyB7a3ZlxXp2DpCJ/QbsNst65bIsS3110XPHLKFHyid07+F5C2CWKqQZQQyKSDrHug8kLWzISb1SZRLW2d3WQgm/mMaUIVZa5VD+RU5DsjTiuVnv6vgD5j4kN0VLknHh4szc+kHlA6Jt+84S8TC8rxFChuc7KXUzC5il9QsU+ZsxKZRZv0K9/jXXInCS3CpgKWFWOLh/ix7YiEDV45ijj4wxpfBivtIy9F+NrULwI4SOUnEpndGgK3hLV/xihPrVsK15RyT1v4zmWtws0yyl3LkaZ7U9fBKdIzlc62GSoU8TzZ9TlgBImjSKkepUDMocdH1lkjz5NvJiuf4m9tRQSXn/pnfiDTYLXfubS7ueBqAPihxx52waVK3YdZwGz3ddSAZnEJty9w1JGhlqL3ZkvNidYGEfSeuH+B8xOOwGMPcpKZ1CMozIkwNfXm6Tcwao1yIn3wgWj5acDuUTh44SRieKaIr/Rp0OIvPayxuLqAvqFuPmCDTn6/4UQkhqw4N02mTXwxYnQQnrfmiMKaD4Lvp06OQNaI8xhGPhoxFcdOXV0PbFOqwtsPXtyYOpIOGCg6TUNSPWznurw3q1k3W2rQbeRrqOm+Kb23EMHGq3F22BLonPl15pVqbqF6MxwDaRIAfYOy35ROW4/cVAstkKJvAnHNI7AKw9Tbwylhks7nxUWcEc/Rk21OS/ObjxmpD40jNRCXchWanaENG41IKQwmFCqK1dxovlDSiQEp5TDEAmjOcnNEAZXPxqwHFQ4KlswA51UHynRTpB8qt+nzi7YeRo9WTP6WIgBjtVc7ATGQSLNjMzyQFi1kWq9Y0bQZleJrMxpxebT+EAdxnqgwM1dH7UkKoy/zgOfyxu1rVX1G23Q5OcjwokDsbP9HjwkM+kVRsse+t9OuKs7ESYnNpKE+qlzb9I8NqFCzRMV+HtxJWieW6PTw58N/LulcX0BT9dTV1bt1ZwPyExtj+wJMO2sv5xNGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-12-31\",\"labeller_notes\":\"EOG's Note 12 position table, a 'comprehensive summary' as of 2025-12-31, lists only natural gas price swaps, a natural gas basis swap, natural gas collars, and ethane, butane and propane swaps. It has no crude oil lines. The MD&A prints a later-dated version of the same table as of February 18, 2026; it was not labelled, and it also has no crude lines. The Brent-linked gas sales contract (180,000 MMBtud from 2027) is a natural gas sales contract priced off Brent, so under the rulings it is not crude. The NGL swaps (ethane, butane, propane) are out of scope. The fixed-quantity crude delivery commitments (24/11/4 MMBbls) are physical sales contracts with no prices, so they are not positions.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing never states explicitly that there are no crude oil derivatives. The no-crude conclusion is inferred from the 'comprehensive summary' table and the fair-value table, which contain only natural gas, NGL and Brent-linked gas sales contract items.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 12: \\\"Presented below is a comprehensive summary of EOG's financial commodity derivative contracts settled during the year ended December 31, 2025 (closed) and remaining for 2026 and thereafter, as of December 31, 2025 (inclusive of the contracts assumed via novation, from Encino).\\\" The tables that follow cover only Natural Gas Financial Price Swap, Natural Gas Basis Swap, Natural Gas Collar, Ethane, Butane and Propane contracts. MD&A: \\\"During 2025, EOG recognized net gains on the mark-to-market of financial commodity and other derivative contracts of $13 million, which included net cash paid for settlements of NGLs and natural gas financial commodity derivative contracts of $56 million and losses of $79 million related to the Brent crude oil (Brent) linked gas sales contract.\\\"\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011Ch5FLs23aJVncYsZfPQDJ",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 171359,
+   "output_tokens": 1139,
+   "output_tokens_details": {
+    "thinking_tokens": 433
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

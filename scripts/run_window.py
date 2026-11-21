@@ -61,7 +61,7 @@ def main(which, unsealed):
             print(f"{f['company'][:26]:26} {f['form']:6} {f['period_end']} 约 {t:>9,.0f} token")
         print(f"{len(fs)} 份，输入约 {tok:,.0f} token，约 ${tok * 4 / 1e6:.0f}（未扣除已缓存的）")
         return
-    cl = llm.client()
+    cl = None                 # 全部命中缓存时不需要密钥；缺缓存时 llm.raw_response 才会建客户端
     workers = int(sys.argv[sys.argv.index("--workers") + 1]) if "--workers" in sys.argv else 3
 
     def one(f):

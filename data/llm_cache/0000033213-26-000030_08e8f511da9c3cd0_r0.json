@@ -1,0 +1,47 @@
+{
+ "accession": "0000033213-26-000030",
+ "created_utc": "2026-11-21T01:26:15Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "08e8f511da9c3cd056fa948da5dfadab8acd1b0b27d65ca063d13076ce22afdc",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"EQT is a natural gas producer. Its only position table is a NYMEX natural gas table in MD&A 'Commodity Risk Management', stated as of April 14, 2026 (short calls, long puts and short puts in MMDth). It is out of scope. Note 4 says the derivatives hedge natural gas and NGLs only (850 Bcf of gas and 4,710 Mbbl of NGLs). The filing prints no crude oil derivative volumes or prices anywhere.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing never states explicitly that there are no crude oil derivatives. The conclusion rests on Note 4 and Item 3 describing hedges of natural gas and NGLs only, and on the absence of any crude position table.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 4: \\\"The Company uses derivative commodity instruments to hedge its cash flows from sales of produced natural gas and NGLs.\\\" and \\\"the Company hedged portions of its expected sales of production and portions of its basis exposure covering approximately 850 billion cubic feet (Bcf) of natural gas and 4,710 thousand barrels (Mbbl) of NGLs as of March 31, 2026\\\". Item 3: \\\"We use derivative commodity instruments to hedge our cash flows from sales of produced natural gas and NGLs.\\\" The only position table (MD&A, as of April 14, 2026) covers NYMEX natural gas.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFChirgcYBg6f5Hx77xm",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 61927,
+   "output_tokens": 847,
+   "output_tokens_details": {
+    "thinking_tokens": 334
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

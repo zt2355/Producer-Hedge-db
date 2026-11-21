@@ -1,0 +1,47 @@
+{
+ "accession": "0001628280-25-038877",
+ "created_utc": "2026-11-21T01:34:14Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "a5683d5d6548c4b9bc98b280121dcfa2b9c73243b15240455ac6bb3f45e24284",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSkgoKEAgUGAI4AUIIdGhpbmtpbmcSDE2egUsdBwbXO5ACuRoMOdmFInf89TmFak1zIjCle6O9NDAmT/Nf0pFuHaoevsL5F84JIvk7BX3M33m15T4udzxNfKx2ENhMIzHq1RgqrwnehVH0cRX5tA6F9CjIuNi6is8j2aQT/8YOHX0YeQqW1n0xBnb+Vj14CS/XaevnXkqF5u1NKGGi+UdERzj5d1B/wfdVdT0nlZigTm3ohMeqgLseQwRzVNCifk10NwSAz1WCO9A3Npzv/YezfXF1ZpDtfE/dXvZNNce1kPzR4//40PVs/K8FG9nLkQuTBju1Dy+ByDP2UYRxXncHgi++URMfa+ic86Lcmx7KxpCQ8oyLV4i74QFUqI7czWo1mkp4hnX4KkzG+2f2+7bNG0qlsyV1ySFI6GbZR8MrjaJKlwEYEQin502QJVuIOppTQCUozBcWEOD2N9zVn2pOPBmtYLE01n8GAhJfJ7tXwDhtED/s2cXnB0jIQO8zMVa69lMm/gZXyjXctH0PwsRZ8yq1eMf0zpjJsJ1y5LZCqdSE9PDedVBArFUdX2P7UqekfCU29q2XSYrghMuFqHYkrhH0W3v563FG5wPDn4+JT6aC6SgmPoaMgDxGAB3DAc4d/kuHNZGpmkAGqh4Tt1W6v/mGl5RMa2Wg3lKYam/KFMSj1evZYUp3zzDnzcg6+Vyo7TShZKDt2XH2iVhqQv3hnJGyH2mj/NcQui3/bvssW5r5asu/rY50mn4Fb8WiRcQMEAlHW+hwepasYrJLhO3x7FZ95T/O5IXr0laHfIWHNeLVwhEJcdhze5rn/31up7pYnad8tT+rhLtEtR1dfv/+4r7LkAYXM5SMJrnYbzGdQbTdx1LtR4zJFxvulAkbaok8biYcRvC2LF5lJvgXUQIlBVe0UFGRzFBzp5Lr6TJXQq4cssTb/uLW778c2oL3Ipl5muIcnEVG9Q+kEC1imCRKRRdfxfK665fMmGpK/85PvMui/9nOWSFY/NxB9zkiwXaOeSonsdpwP7ubN9Av1BzJ2CKDKl0w/wfZ1uzFpLWY10Wj2TdA46jASEGEi8FiS7r+NuF8CbD/vGb494Oprv6inqmG6PBV5qCPnfjP2fvyx9N0hrMhhmpk6hq8PkU2RJN88mVurl+npQZqIFzFRIPAeXJnyDOM/3o+rvXdaebjVrIYO9HharWwW1ptPW35irv1n9Cf4swvwINVFPCvjvljI1RdgqmZybo0xBB6A6j9hRElvaqcHycfYR/i2feQjfF/lzHlq4wN0DrX58QQzNGJVhvng82+aaOoyuES56PIu9tW2DneFwdBSAPp8Mc9eNgLy4FAFIwkfAN32MYhJa7q1NL2M7od4nDeuzBLE7kmK2aMg9cE9Bo/LppU/pVDWG12buDVFU0M70+yCo7RbB58L5O4rBTZ8prWpH2ja8BpnD7Xmj8BOvuEvOrEDdittWkpH3WoWhxcvkIlGE7tczJe9NEGu/qOb7IrzVEPFn/I+DRlLjTAFJOXytMJY9MUiFIA+0noIcupNAlGi6mUi1+U3fLCChyPAqXogcXkzf8xXVNs+r7zX70HnZg37aJZrVDMWICywFZvOFN7bEsQAeEY1OOG3QG9QAXlBqAlnjozKZo0bfNNqvxns48HGkaTEFOTMF5CyI1869vOw869fZOt+orcxq3dNgTSO10ZeEL49UvECfwadHLgo6kGNIp4Dfo+rvPq/hgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-06-30\",\"labeller_notes\":\"Single crude oil position table in Note 7 (Derivative Contracts), stated as of June 30, 2025, giving quarterly total volumes (MBbl, multiplied by 1,000) and weighted average fixed prices. The instrument is taken from the note text ('These transactions are in the form of fixed price swaps'). The index is taken from the note text ('Crude oil derivative contracts are indexed and settled based on NYMEX West Texas Intermediate (\\\"WTI\\\") pricing'). Item 3 refers back to Note 7 without reprinting the positions. No subsequent-event hedge disclosures. The natural gas swap table is out of scope.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2025-07\",\"settle_end\":\"2025-09\",\"volume_as_printed\":705000,\"volume_basis\":\"total\",\"swap_price\":68.41,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swaps\",\"index_as_printed\":\"NYMEX West Texas Intermediate (\\\"WTI\\\")\",\"settle_as_printed\":\"Q3 2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"Q3 2025 | 705 | 68.41\",\"notes\":\"Volume printed as 705 Mbbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2025-10\",\"settle_end\":\"2025-12\",\"volume_as_printed\":646000,\"volume_basis\":\"total\",\"swap_price\":68.09,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swaps\",\"index_as_printed\":\"NYMEX West Texas Intermediate (\\\"WTI\\\")\",\"settle_as_printed\":\"Q4 2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"Q4 2025 | 646 | 68.09\",\"notes\":\"Volume printed as 646 Mbbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2026-01\",\"settle_end\":\"2026-03\",\"volume_as_printed\":600000,\"volume_basis\":\"total\",\"swap_price\":67.35,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swaps\",\"index_as_printed\":\"NYMEX West Texas Intermediate (\\\"WTI\\\")\",\"settle_as_printed\":\"Q1 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"Q1 2026 | 600 | 67.35\",\"notes\":\"Volume printed as 600 Mbbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2026-04\",\"settle_end\":\"2026-06\",\"volume_as_printed\":563000,\"volume_basis\":\"total\",\"swap_price\":69.5,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swaps\",\"index_as_printed\":\"NYMEX West Texas Intermediate (\\\"WTI\\\")\",\"settle_as_printed\":\"Q2 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"Q2 2026 | 563 | 69.50\",\"notes\":\"Volume printed as 563 Mbbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2026-07\",\"settle_end\":\"2026-09\",\"volume_as_printed\":266000,\"volume_basis\":\"total\",\"swap_price\":66.2,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swaps\",\"index_as_printed\":\"NYMEX West Texas Intermediate (\\\"WTI\\\")\",\"settle_as_printed\":\"Q3 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"Q3 2026 | 266 | 66.20\",\"notes\":\"Volume printed as 266 Mbbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2026-10\",\"settle_end\":\"2026-12\",\"volume_as_printed\":253000,\"volume_basis\":\"total\",\"swap_price\":65.37,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swaps\",\"index_as_printed\":\"NYMEX West Texas Intermediate (\\\"WTI\\\")\",\"settle_as_printed\":\"Q4 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"Q4 2026 | 253 | 65.37\",\"notes\":\"Volume printed as 253 Mbbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-03\",\"volume_as_printed\":241000,\"volume_basis\":\"total\",\"swap_price\":65.0,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swaps\",\"index_as_printed\":\"NYMEX West Texas Intermediate (\\\"WTI\\\")\",\"settle_as_printed\":\"Q1 2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"Q1 2027 | 241 | 65.00\",\"notes\":\"Volume printed as 241 Mbbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2027-04\",\"settle_end\":\"2027-06\",\"volume_as_printed\":230000,\"volume_basis\":\"total\",\"swap_price\":66.16,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swaps\",\"index_as_printed\":\"NYMEX West Texas Intermediate (\\\"WTI\\\")\",\"settle_as_printed\":\"Q2 2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"Q2 2027 | 230 | 66.16\",\"notes\":\"Volume printed as 230 Mbbl.\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFDJ786BMxVr9siRHsMc",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 69932,
+   "output_tokens": 2940,
+   "output_tokens_details": {
+    "thinking_tokens": 370
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

@@ -1,0 +1,42 @@
+{
+ "accession": "0000717423-25-000031",
+ "created_utc": "2026-11-21T01:26:41Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "e2621ebc013acf24a2870187b528a2fb677df29db74231855b41c8a8fabbe57a",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "text": "{\"table_as_of\":\"2025-06-30\",\"labeller_notes\":\"The only derivative position table (Note L, as of June 30, 2025) covers NYMEX Henry Hub natural gas fixed-price swaps, which are out of scope. MD&A Outlook prints a table as of August 4, 2025 of Canadian natural gas fixed-price forward sales and U.S. natural gas swaps. It has no crude rows. Item 3 mentions only U.S. natural gas derivative contracts. Note L states the Company did not have any crude oil derivative contracts during the first six months of 2025. No crude positions are disclosed anywhere in the filing.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":true,\"no_position_evidence\":\"During first six months ended June 30, 2025, the Company did not have any crude oil derivative contracts. (Note L) / There were commodity-based derivative contracts in place as of June 30, 2025, covering certain future U.S. natural gas sales volumes in 2025. (Item 3)\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCjwyn3umJpN7BgwWT7",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 73510,
+   "output_tokens": 358,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

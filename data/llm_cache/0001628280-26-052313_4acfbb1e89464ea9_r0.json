@@ -1,0 +1,47 @@
+{
+ "accession": "0001628280-26-052313",
+ "created_utc": "2026-11-21T01:27:16Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "4acfbb1e89464ea965f8ab67ca881b030800721ddb08c42a1505d745264cdb78",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS1goKEAgUGAI4AUIIdGhpbmtpbmcSDK5QifCLtlx1OodG1RoMKKjNM5Jvr3FsLtvWIjDxcJrZnzsyateiOy0ZV5XYEhIQbbbKoryqBBbNGp070xYW3uEyzlQElxhMNFp22mMq8wlJVexxbTDfrD2iJGY6KoNFGu2T8AWgGeT7Qui7bwPX1/zoXZ2cA3sNVJAFKfW3DlQ82AWuLcfqwq+1JR3GEm/jPhIjuNob6RSXRDh/mjoXr/7PCwprdvznfc6hFepmNAlED8HhpEer0LYr8DIuImMnuPAHnxO3kNGpInziwrE8deLjkaVZzITEPSxBpbWdIBX6hSSJd1iqEW6A8K9Bq2x14iVnoRDB4VCsQkip/excr0Xihw2SgVLYm5Gp6rFUU+8SN1z1TJHDvK3OWs4pseTIlmnn6yixSZ+SXmYw8XuWBuZHqaYdHeMph23FFsa4oDfxMsNviSnvGbpkR956p7HEpkXz8fXQogCZ/xNo9IcfwFvcfLP8Chn/d9c+jZ10fHiQPAh5Wq/BRn8d6m7BeZpidFeO8LZ90x7s92vrBfDUGWBObOAG2h4iRboxptsZYSD01tLo1hCiO4muprurjv00s6WwvOPxIQo3LwvnAsgMpijjJVBNv3M6AQE4oaAsXNs5resaw9UyEf1H2k5RqhEMrl5jE23tu04o5tdzcoAgV1wYgz/xmhzKR/oNVLHiNgibEQTJUKupQDn6VLPT6AjaH//H2TFD+8RDqMm767QA7hXgmpWRpMdXRKt+69Aod/+o8io4kjaBIrGfuQQw3MKflsWD3IlhSctDtL5n6dZl8LQmkI3iMt4nuTTUVv6Z0jGG07iLrksIkMhHgE63bi4S343WIzha4uK6kOXLWZzpipyR9YhVWa7G/nOeLGvEu8+AnG1LqoG9j3qhzF107Jx6HBn791gjMNJFH6oA/HPdgezagOmxyLYSjuicdSjHDgjg9BA8epQdtJklqId0CarsQ2bIABj8q8JPQrBnum6xm3/ZwcZDmOABM+jrCZEoqLQWJYlcOeTBa79qmaQvUBBl0yxV2D2nuAB3U7CwELq3anR1jCRmDqpGuYjXlcRDB17KYtjF0dtfoWyXN+43cAnBT/sXx6qA9lNEkhxzuGJYDLAFuTclV9S7SVsklW9wL4NriCz/8CRvrsFt/tD7ZCGLCdyu4ftU0WdrkUm7PsUdxNjB3amIMuf+xZiF4HqtyQ+euv69o/CSlvkn/IIJEruUVfLPKcayjxVGOewus/kZYElOpZuESdznP9ejhNQbcjTigk+IXHScJU8p9aIiguHZOS68HK5sQfuTgXqzsYvsjqu9bg5uanzjHCVECVgo3knazc6Ud6f8KIJnyoT+q6OiW7cW69J4Gnlx3Noo16rQsyBo0RLZsCg5HL5F9hy/yzFla4JEjtt8qDuCobOVS5sF73t1725zOheh1FSLfNo1hq0dkNXY7KY/S5w9ZmoHtpCMjbOE3DQJevyDZgBzBgeRELhzhNDiAI6aiEpYsms5hDK9EPppgz8Sykgfnx1I6Qw1IhLqN1w+ykMcuJYp4tsmRaDEVjsSCFu6MqY8r8QTthFyLk8QooIk4aziWdHieMT7MDaAJpCaV+/niA0EWyKiFlqu9J+trPy+G22xT7ovIa8UzoguKcH8WkChxZAErfK0YS5QAWzlN9Ucb2NYgJpjXUMsnzR9VrIjqibHZUV7SfxUHUngxZAmspnooWpoVEFEkmhn+Yjd3PkyBI3fVK8HjDly+N0z9LBG7KfEDio8omZpKxyWq73JaHX/w7NTZ7Qf4FpU9q4OWGxy6M657euLFVYaGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2026-06-30\",\"labeller_notes\":\"Crude positions come from the Note 10 fixed price swap and costless collar tables, both stated as of 2026-06-30, and from a Note 16 subsequent-events table of contracts entered after June 30, 2026 through July 28, 2026. That table has one oil line: a NYMEX WTI costless collar for the remainder of 2026. MD&A and Item 3 refer to Note 10 and print no position tables. The NGL (Mont Belvieu C3) and natural gas swaps, collars and basis swaps are out of scope.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2026-07\",\"settle_end\":\"2026-12\",\"volume_as_printed\":2000,\"volume_basis\":\"per_day\",\"swap_price\":72.19,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swap\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"Remaining 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 10 Derivative Instruments\"],\"source_quote\":\"Oil | (Bbl/d) | ($/Bbl) | Remaining 2026 | NYMEX WTI | 2,000 | 72.19\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-12\",\"volume_as_printed\":2250,\"volume_basis\":\"per_day\",\"swap_price\":68.92,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swap\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 10 Derivative Instruments\"],\"source_quote\":\"Oil | (Bbl/d) | ($/Bbl) | 2027 | NYMEX WTI | 2,250 | 68.92\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2028-01\",\"settle_end\":\"2028-12\",\"volume_as_printed\":750,\"volume_basis\":\"per_day\",\"swap_price\":71.43,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swap\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"2028\",\"index_reference\":\"\",\"source_locations\":[\"Note 10 Derivative Instruments\"],\"source_quote\":\"Oil | (Bbl/d) | ($/Bbl) | 2028 | NYMEX WTI | 750 | 71.43\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-07\",\"settle_end\":\"2026-12\",\"volume_as_printed\":1250,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":55.0,\"sub_floor_price\":null,\"ceiling_price\":71.24,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"costless collar\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"Remaining 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 10 Derivative Instruments\"],\"source_quote\":\"Oil | (Bbl/d) | ($/Bbl) | ($/Bbl) | Remaining 2026 | NYMEX WTI | 1,250 | 55.00 | 71.24\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-12\",\"volume_as_printed\":300,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":55.0,\"sub_floor_price\":null,\"ceiling_price\":68.0,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"costless collar\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 10 Derivative Instruments\"],\"source_quote\":\"Oil | (Bbl/d) | ($/Bbl) | ($/Bbl) | 2027 | NYMEX WTI | 300 | 55.00 | 68.00\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-07\",\"settle_end\":\"2026-12\",\"volume_as_printed\":832,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":76.25,\"sub_floor_price\":null,\"ceiling_price\":85.6,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":true,\"instrument_as_printed\":\"Costless Collars\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"Remaining 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 16 Subsequent Events\"],\"source_quote\":\"Oil | (Bbl/d) | ($/Bbl) | Remaining 2026 | Costless Collars | NYMEX WTI | 832 | $76.25 / $85.60\",\"notes\":\"Entered subsequent to June 30, 2026, as of July 28, 2026. The price cell prints floor / ceiling as $76.25 / $85.60.\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCmUh1Kfy1CHNfF7FPu",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 67136,
+   "output_tokens": 2516,
+   "output_tokens_details": {
+    "thinking_tokens": 443
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

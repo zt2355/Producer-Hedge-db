@@ -1,0 +1,47 @@
+{
+ "accession": "0000033213-25-000033",
+ "created_utc": "2026-11-21T01:26:08Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "fb6f7191506c386949171ff5861d6993a55ca9d92319c6fea5bf8bdec7ee2248",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSpwsKEAgUGAI4AUIIdGhpbmtpbmcSDGJn70KcTM5K+5WY2hoMTHphrxn0eMb5S6QZIjDWOoquLDEXVJVbS/yMnPcDPbsJgk26aPjFqaZ5qUxevgCCPhKox9DyVccFBaUeKWMqxAoSoQ8NR1CFn4kooKRAyqPJU7I8Z3evFDY4ShFHz2ZFuLigf6lAgiAakQj0BfZAbcH6nv+tgekvvU0MMulrCyJtQRDC0vf17qAjdgkPDRgR1yk0NU8dKhdz1x9L7+LuUAiUtm0FpsxmsRGew3Gnz5k1PUYmdWlMhCSP71chR+jRWZ3cMR4SSOuurABS3ho7YXrh3EJs02K4p89TkIRaW1Wb9D1E/A/mmVuTlfOKC1MsGbpndaPPjF1g5oim+9PowytJe99loqifWptN6Vub7i2HHcRKdxtsyjhb3RTEv4gyVzzwxRkAoiJ8xpcTd8ZQ13N26MI8XtMn/An+gmILgI5FmZCcgFe3KwFsvd13ZzVg1Tbl7SYMJRyU4TrDrFuro1iKZaZHs1AadOW4Cvd9oFueLCUAOo6Ed/NjpfMKPHe2qMnbPVEqMFYIdNtIjuoIXOFKj+4B0WoZZl3ac2VIKe7dnNouZKbPFg2HvkwBJYp1AY7TwKQS7nxoo5ZAmaH86aYC/ebWnzvlcSpOSpfvvdsarCqg8LnBoF5n0Iv3pShECFG6O7SIf92ldN43bYtQ942fczVHYzkzuAHqvjUWBnVmBFmnIN33LBt4MeZrTTCCqHd2ziHBKuPJ+Rs7bfePAPTuINW9bUlP8P37OASQRCoy23CBun+de1HWolpcTm5nr8Wcw3KmfKMRT8aaL/JWp9KfwO1VYrcyCiSW1Kfn7VA9cA71sraGkmb1sBYndDFU41pbgvrNttG0FvfTauyBfPVpLyynbUbw7P2UBCV05K4HXVwt/tB/dxrfFYch8m1XTXqM/00YWXC0Y+DXoitKIj+CHxmxd4VhRvbIwIpzmsG9wgUy5q2397WGhYKZytxXRfuXLAVnVRk+zO7Bd145Te4u6HW5v1L1tHKfIKWr20eqwuUk7DceDx2x3vSTn8CZAwjkpr2vHy69p9yh9EcjitKm32aDvSyZO4LNDfz41obEm3E9bcgxOG7OtZ6c7obtoYwpJQa4qE9FPx+jgcRvEgdsi96YHQe6vrHnv8u3Y86lFND6y7jHGDLhF1m8zXe8/5MpJEiKQDfKq4Fn8/AvRWN1QFcbHqFDBVzZNBDtN99WPVch2ROOWm4VUasryaCHnPOx7UZJGIN6IQdNljI6tBVQgEAywbPOnJzWolsCvMoBBwzMdae03/GM+51Gvs0D2IuNpgPdbK/YzZisdPCWrPpKmeV7t33llYG67lWRdBU5lxKxRB97RDwzRwYTfd8RUmxxchLeuoHEuavpmDiQ7TNN0hQXR442005Ceicvn66VGVMBG21A7oihGlPbqfc5R47sQz+B9mDN+J8vn4bVjix5qZAB/9eTPwTtjCvDo5t3pJx2OeS1eh9a6rMLOguusmzgpg39taLty6Y5BmP+qpgSD2wzhB9q502G9PtfU0AbCSFxT9VpbHc6UZ2Xwurrf6RyEmOO3xp8NeZha83okqt65jw+UsSJFLNNQm+vDgKt1pU/fFVv3+x6rH20A/VxT4/B1VfDy9QRQrdcP0EGshGg7uimMBnsAv5gmBLhVktkc7RRpS8TJtC260PfqsTuCKqUnkxYTezdlhr+IZSWYLXs2b9MyHLBClJ2IdOkAgaXi74CAKuncnncwxcOw1xT0kYO6YJQOf928LLH4y37VTN6BeMx3CqL0PRygX6kGYIvf6flSNcEMNiPb9cubTUSVEbZ48OwJmQoo+2URd0JbWDUjZ7l6HQF1PkaNAhymd42EKNkRrRIItYNkPZBWSXAmKmwQbByVe0C7b076ZrBqCLKHRZpGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"EQT hedges natural gas and NGLs only. The only position table, in MD&A 'Commodity Risk Management', covers NYMEX natural gas swaps, calls and puts in MMDth as of July 15, 2025, so it is out of scope. Note 4 gives only aggregate hedged volumes (natural gas Bcf and NGL Mbbl), with no crude oil volumes or prices. Oil appears only in sales and realized-price tables.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing has no explicit statement that there are no crude oil derivatives. The no-positions conclusion is inferred from the description of the hedge program (natural gas and NGLs only) and the absence of any crude volume-and-price disclosure.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 4: \\\"The Company uses derivative commodity instruments to hedge its cash flows from sales of produced natural gas and NGLs.\\\" ... \\\"the Company hedged portions of its expected sales of production and portions of its basis exposure covering approximately 1,042 billion cubic feet (Bcf) of natural gas and 6,218 thousand barrels (Mbbl) of NGLs as of June 30, 2025\\\". Searched Note 4, MD&A Commodity Risk Management and Item 3; the only position table covers NYMEX natural gas.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCh72QZ7Cz4a9FJDhjq",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 87952,
+   "output_tokens": 789,
+   "output_tokens_details": {
+    "thinking_tokens": 310
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

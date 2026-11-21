@@ -1,0 +1,47 @@
+{
+ "accession": "0000950170-24-116305",
+ "created_utc": "2026-11-21T01:26:19Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "acdf172018d946dcad83b1c492eb1f2ea7b119ab2b9962742eab6626f85e3156",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSqwsKEAgUGAI4AUIIdGhpbmtpbmcSDPQ8wdNj3xiwly+GGhoMtHKz16H00un8zlqCIjDQvLnRKJTdBlmZ3Fhd8wCx31CsM3ZgkFqNMGhMZEBPPSv52t2V9xsAyUVbNGEy+ZQqyAo3Sje2MgcjriOBvi2PpasZTJ6o+WDWH6w5CZeFSFTV0Akaj9Fd0R95ebqLUmsmYyImdlhsLwt4lQZwqFmZJo55L9WLrf4ZdNpA6kVk2uqhf1a6yBv18zKDJNDzy7J5vCSk3ou4NnqP9x5LqCKxouvka3/TTvqmmLzXsuk/YjTXYpWSRXDwVQ35xgm1uxrr+F3hhAUbVor+1qnqd1t9aRgKF5Yy91HaSh/CvaUSq/UnmfVve4IfN8YaAtoLWSMt50HsCUhl/CE8QFziVqv3GxCkAjCJFFRjckHrZrYbHHfXpq0y7LrtUfi4xmwMXe+5kBce9OjPZ5Ov0CoiaVM2ltRYeCrmJddbX3gP0WxPbWf9wSh6DiW3JNKDcivHTXffAwsUp67HVyo9mdpQfzJRoOlT936nodB4bscyaZGCVdB1GyRWl1PDNThQSDhCMFv6z7UVCZYX3kbucEYTquRhWTb207uodvsMMcg+A1NFVb1xLZ1neOyaeHhSe2kdceVIp2XgR5ozFRZiPoy6ytwbFFgNL0h7/ctQYHt0kOUuoalrFA6WJ13UPdzS4M+rtjofscG3KcXhyBWtInqGNmm5hFQbKLIfin9zDba+Z+RSJcnbiY4vcUwPClxhzb2tI/NRldMO5c6aG7dLrIIUNsuB0l3JPw16naYoK+pdymXlaE+rJQLQgOfnrDFXL+5Rb22vSaE1P57TBzJfHJ6Yjwv1PGRgzF5xit0gG6VgWYW0X9cCi/zwKxfFdCMzbuKBKmlFuITyg+xfwOATK/5W05YVXNmnPMTB0ErstdeLRXDnONKM3PrIrrpXYTus2K8eXZvabTqqqVguiOsWDCldNyrMMcBlnum4gem/FOHEF3uLbC9VfgLM3mcjkJBI9TkxSfl0rXxLVC8u21rn72CkkW0d1xSy9acc1otl/LEryBzBfEUrqf/ifgubJfY+I6VzQGEgVkPnZVXy898USdLVEdrfDxHHDbcaOqDaa44mAXGmB7FUcu7ZGVqpog8HG7eSl0NfllL01wFUjU4qGLKJuKvG15GBIOeEl3IlpWq+5nPOpl5pZiW1J1g8hrWthI62ivzJGajkph32rvyMfPhZbqvDYrUjQhsn3kgw1dDisG1/pdY9bJEIDrfQie2Eb2XH8fT07vnG+qIpOqvjZNWEJpMX6iZxZdBR/ixXaN4YjvrOzU4AUHSlEZGstH4+2EQgDqd3oiFA6lagnAO2UGq9XFdxtqiGC/gtfeZ77I/6u7v/pFEwZCue/zSjin7yeuBw9ySbLlWK8P0eW9faWpLByEND5CvJY3p9xNjegNaBo9UoZl9sgf1vAjB707cNASnA5+kuCMX5RZ+amQ/iES6UzbcSxZlKqV2A2gu8JZomvKOhsexB+IG5nCS163zJk9Co/QVFzxGRkHzikPm/EMbNs5g7MCTfReeF5BSAmDOmLiS0XwIF67VFAVWPwgp6pcngBoTh9uhbP7tgrF1cCxoKgURMaWhu42xCkj0pnME35NWJY4+dRNbWjvLA6dTaqrdPKeEreeEa5wH0/RdvoZKVtfkfXAPuIAGed9Uad3CpeuowKnvuoXRUdVgTkDxpAmFvHu8dGSWqQ64F0/Qm63Xz0RPiOZ+Bkui+9D9OQGQzK6JZVEhe9cBExq33kGNBTHVFwEOmZxySdHMYxM4jItfAC9Z3TVHFyPrNFJktfOhhYsr0udEfsZb5NfTk3d7bImFQ/YuCFAIGZ6fpj9DtzRQXeWidrtIEpUKQ3ZY3SAPbErsOmikn+90fTNBedviWtiJ2aMCBBdUHtVxCCla8TxgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2024-09-30\",\"labeller_notes\":\"Single crude (oil, predominately condensate) position: a 2024 oil swap printed identically in Note 10 and in Item 3, which also shows a fair value of $6,195 thousand. Natural gas swaps, collars, three-way collars, swaptions and basis swaps and NGL (propane) swaps are out of scope. No subsequent-event crude disclosures.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2024-10\",\"settle_end\":\"2024-12\",\"volume_as_printed\":5000,\"volume_basis\":\"per_day\",\"swap_price\":81.35,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Swaps\",\"index_as_printed\":\"NYMEX\",\"settle_as_printed\":\"2024\",\"index_reference\":\"\",\"source_locations\":[\"Note 10 Derivative Activities\",\"Item 3 Quantitative and Qualitative Disclosures about Market Risk\"],\"source_quote\":\"Oil | 2024 | Swaps | 5,000 bbls/day | 81.35\",\"notes\":\"Index taken from the text introducing the table: the reference price is 'generally the New York Mercantile Exchange (NYMEX) for natural gas and oil', read as NYMEX WTI. The filing's 'oil' is predominately condensate, which the filing groups with oil. The bare year 2024 in a 2024-09-30 filing means the rest of the year, Oct–Dec 2024.\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFChw9cKzurXuJFsPNh5",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 65996,
+   "output_tokens": 989,
+   "output_tokens_details": {
+    "thinking_tokens": 378
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

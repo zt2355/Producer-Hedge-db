@@ -1,0 +1,47 @@
+{
+ "accession": "0001628280-26-017249",
+ "created_utc": "2026-11-21T01:34:33Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "3a084182404e18f220cf8e4d52563c2402a5c460d92a9c07bf782f9e4b10056b",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-12-31\",\"labeller_notes\":\"Crude positions are in Note 7 Derivative Contracts: oil fixed price swaps, two-way costless collars and oil basis swaps, all stated as of December 31, 2025. Volumes are totals in Mbbl, multiplied by 1,000. Item 7A only cross-references Note 7. There is no subsequent-event hedge disclosure. Natural gas swaps (NYMEX HH and EP SJ) are out of scope.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2026-01\",\"settle_end\":\"2026-12\",\"volume_as_printed\":3436000,\"volume_basis\":\"total\",\"swap_price\":66.13,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swap\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"2026 | NYMEX WTI | 3,436 | 66.13\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-12\",\"volume_as_printed\":1858000,\"volume_basis\":\"total\",\"swap_price\":63.2,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swap\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"2027 | NYMEX WTI | 1,858 | 63.20\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-01\",\"settle_end\":\"2026-12\",\"volume_as_printed\":549000,\"volume_basis\":\"total\",\"swap_price\":null,\"floor_price\":60.0,\"sub_floor_price\":null,\"ceiling_price\":78.05,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"costless collar\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"2026 | NYMEX WTI | 549 | 60.00 | 78.05\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-12\",\"volume_as_printed\":181000,\"volume_basis\":\"total\",\"swap_price\":null,\"floor_price\":62.5,\"sub_floor_price\":null,\"ceiling_price\":71.25,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"costless collar\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"2027 | NYMEX WTI | 181 | 62.50 | 71.25\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"basis_swap\",\"index\":\"WTI_MIDLAND\",\"settle_start\":\"2026-01\",\"settle_end\":\"2026-12\",\"volume_as_printed\":548000,\"volume_basis\":\"total\",\"swap_price\":null,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":1.25,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"oil basis swap\",\"index_as_printed\":\"Argus TMA\",\"settle_as_printed\":\"2026\",\"index_reference\":\"WTI\",\"source_locations\":[\"Note 7 Derivative Contracts\"],\"source_quote\":\"2026 | Argus TMA | 548 | 1.25\",\"notes\":\"The text describes these as guaranteeing a fixed price differential to Argus WTI Midland TMA from a specified delivery point; the delivery point is not named. The column header is 'Weighted Average Fixed Price'.\",\"uncertain\":true,\"uncertain_reason\":\"The location and reference legs are not clearly stated: the text names Argus WTI Midland TMA as the price the differential is measured to, from an unnamed delivery point. Entered index as WTI_MIDLAND with WTI as the reference leg as the most plausible reading.\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFDKLYkftBjFBxFDEiUF",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 212347,
+   "output_tokens": 2364,
+   "output_tokens_details": {
+    "thinking_tokens": 672
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

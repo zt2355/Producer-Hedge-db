@@ -1,0 +1,47 @@
+{
+ "accession": "0001922446-26-000039",
+ "created_utc": "2026-11-21T01:33:52Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "041a670399f06048e2d06361414ae8d9c84b641cfb03e1956025c8abd5cd553e",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"The filing discusses crude oil derivatives only in aggregate. Note 6 has a fair-value table as of March 31, 2026 that lists oil volumes in MBbls by instrument type (Swaps 24,418; Three-way collars 3,473; Sold calls 1,454; Total oil 29,345) with fair values but no swap prices or strike prices. Fair-value tables are out of scope, and no per-position volume-and-price table appears anywhere: not in Note 6, MD&A, Item 3, or Note 14 Subsequent Events. MD&A gives only a summary percentage (about 82% of production fixed over the next twelve months), and Item 3 gives sensitivity figures; neither yields rows. The Sheridan acquisition closed in April 2026 and the Camino acquisition was announced in May 2026, but neither discloses hedge positions.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 6 prints only an aggregate fair-value table: \\\"Oil (MBbls) | Swaps | 24,418 | $(186,496)\\\"; \\\"Three-way collars | 3,473 | (18,906)\\\"; \\\"Sold calls | 1,454 | (17,024)\\\". It gives no prices, strikes or settlement periods. Note 6, MD&A (Commodity Derivatives), Item 3 and Note 14 Subsequent Events were searched; none contains a crude position table or sentence with volume and price.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFDHNPpjMgKeeMXxDuQF",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 61457,
+   "output_tokens": 866,
+   "output_tokens_details": {
+    "thinking_tokens": 342
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

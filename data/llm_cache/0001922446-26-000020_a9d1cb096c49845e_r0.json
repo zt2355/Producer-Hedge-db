@@ -1,0 +1,47 @@
+{
+ "accession": "0001922446-26-000020",
+ "created_utc": "2026-11-21T01:33:48Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "a9d1cb096c49845e1b67e578a3f3fa6b36bd5cda4e7a04c90fa468d99ddcd8a1",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSowkKEAgUGAI4AUIIdGhpbmtpbmcSDK1JDbV5swcM+rtYgRoMN4OEZj9IeC3kYcuyIjDoIcXN7ZGwDlbVjE01IV2n3wT56Y/HxExLgGwYjXSy2svbCiPcc8LXCaPiCKFpPfoqwAgvFzHjtJOxtcsEqx6rly5pdS6v+fxEll9KqMtm5zm+pDi7OFXBgXS+1LV1yqdUx+xCPZktjAoG+4DN6ImabkZNwB0gxORzFScUoUy+d4lD9VILD1UNMwLkiLfroX4eUEAlZiVvzGUpo7gJGPebrRNEKLGVx+iW/BZs/9Qz/DlWpZD1Vb82ftTz3PMcbEEM6u7DIGIdbY0paZWSYU6d3+egZsXzsl3JGULjJTfOaRjNxgIyTEANIMrufjGKGbEIc+HOtOnikqls5FkK+og3cdVO8c4H3WrRwsnGi8dsq977Wq50dRJZcEXFAAcGEW+xlNirhBoRRAMMoLBAOwxVd/RXkas4DVmLuuEgxtcueZWaSfAuS+zZC2UHo1M+DZcri4PbnHpYtWvffrYrpzJ+stBxD5UP+IyqTiB+s506SsFqZ1pCIqLIb2oyIopgalioGpEUJLwiuD87RqELFj0CD5nhAnFR1Qnd8OGPYIIscBGvOXSRIF4tF6ZTkg/SvzDcjNZf2XAEVZqqyR5DCK65RjdsCzK1P/07ma75ccQFY/9hnxeIKvBBzXf9T+iPv5EggTtZeBFw1FMpmfQ8V1kYmzha0y6s1TZUQv9Inn4NvsYzRCB6yIas5wGHlExKJIrlocCUn6KvImQ/PzYpJPA4/p8IgcAakcqbfMkVQeo/JJL2iQd74ErpUubkSZA3ebGsArG4JlBLnAJX9c21apynCqBEjZ8G3NdadW07GtiiQy1O2/RhRduY3O12NVcjNvaEx+5cFo5CfO4OnWaVuPNHAfdY9kuwT1X4sxsFL9PUCEED2o10N4jcshd2Zkp4rs/mDeMq+WE8G/qS0lDj5p5vHeLFYOhe2oYfrYEUBg4ZDs5LoAMjdqz3nHRL9pm5yN5PowbmBodg4Anas9mtAK9MUWNupk3YZHE/uhMcGK4FtZpQIebWjWPCcKpKr9xpP9E3aLTnoo9LlCBIckNfBPV7QEegC1006ifdCDazuXig7k0XcCGQedeIUctFTmnk4nvGkORgdXL4Matg8TERiOwe0vr08qTeMhxb9MtJ+ZOnk0HhjhZJTmg2ADdpErm7CGw3lj1FjIgPryE7m5JnxkxYKMA+n18Z4rKHYMD2EeA9OX0FsAtBrq1TZnfK9NpP0gq473EB6jPf7AON0s59gIhPfgr9JPOuwOxXCF5QcFyiuXFLgY0gRO1FpMUng8BS9HRUQdAmQ1zfkSW3pLD1X47Q/IpIwbttGnYumykTbpifkTvcjJdMa6Piv4xOt6snNEdL+D7rcMGbRRt0VKY6lbAE1/myh9XkdggV8rhn2T9Tcak81aF5/gtQXUBbqZdHZCTTcTP6jo62D0Lqk//GX/lmuKW8cBqUGu5vtuoEnwSNogGSekjZiFYbqAPQRmSry5zlsUseyNm+Br8s9xR3gZ6DML4vyFsiQyge16bhxbgK9XruPRgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"The filing has crude oil derivatives but discloses them only in aggregate. Note 8 has a fair-value table as of December 31, 2025 listing Oil (MBbls) Swaps 16,961 / $101,759K, Three-way collars 730 / $4,017K, Sold calls 1,571 / $(6,613)K and Total oil 19,262 / $99,163K. That table gives total volumes and fair values only, with no swap prices, strikes or settlement periods. Item 7A gives only aggregate oil derivative fair value ($99 million net asset) and a 10% price sensitivity. Under the protocol these are fair-value tables and sensitivity analyses, not position tables, so no rows are labelled. No subsequent-event hedge disclosures were found.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":true,\"no_position_evidence\":\"No per-position volume-and-price disclosure for crude oil anywhere in the filing. Note 8 prints only a fair-value table: \\\"Oil (MBbls) | Swaps | 16,961 | $101,759 | Three-way collars | 730 | 4,017 | Sold calls | 1,571 | (6,613) | Total oil | 19,262 | $99,163\\\". Item 7A states only: \\\"As of December 31, 2025 ... our oil derivatives were in a net asset position of $99 million.\\\" MD&A, Item 7A and Note 22 Subsequent Events were also searched and give no hedge prices.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFDH7KDPZ56aUA5MZAgF",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 176209,
+   "output_tokens": 730,
+   "output_tokens_details": {
+    "thinking_tokens": 205
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

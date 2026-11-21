@@ -1,0 +1,47 @@
+{
+ "accession": "0000950170-25-024783",
+ "created_utc": "2026-11-21T01:25:53Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "55d0c4f11fc0a779edbfe417a7005b5d6f6472b7f5ddb9d914a2e527bd5ce468",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSxg0KEAgUGAI4AUIIdGhpbmtpbmcSDFExb03GluXoGTcocRoMvmHVDLtMgRymdQblIjB04rKWMkt1cSOhNOsxRNdrx59dPBI7ARUCRbgCwaz4UCazHKQyqG/DF+iKZvwnADAq4wzG5KgGMrgSDGnP6FckqS/5f5cGL6kWaCrg9851U1CkGCCdDCOLKy6mASLXNY3ELu6I9MXpNvGAlHWjHo6VNpOKDM/BynEA4ihaLIXSUmi0a8tFtmajnjyOtDCOFKfNoiAoxwJ2P2X2IQ7keDubhxrljSUBwOc7Ics0GcTVi4sux++hF0avmqLluH6qOjf1dPLjDS/71UVz0ZatGaiNY1iYwnW8YMafBMArVcdAx7zN0GfbvmYwZ1legDAuda1P27+ZSaXNjMIr/6A3B8OH0Bw/rgTa/HBX8RfJQli+k9Xh61uEgnRcbAlaq9PNLiSZk17pMWXdlrT+bgzmw1P3KLcjLT7lWQ17jM8j2SdTVr2pk5aaQzkrbhb1FTklCkbJNg5S0Z7ItsOJ5TpVlBO4KbAGkWZ7m+J/VTDfXl8aaOG2U/ez5BzWhzhhrhSAjEGrMKQEw2/x4zNZ7BzMNlhSvGZfLlu4weEeAmvIvujqK+9OYZKychF3DQZvV5P00qZAOX3Iakto2iDbKd7xzStB6pUreLdXaG/qkAXavkQV3gYQRpJ7ulrNNz7BO1nUNWqsZf1/FkUHRZIk8wYi3OkJe9rA9Stzj2u9MBgnMQ/eA86xFSumSrivBCj8lReqCo9d0BVk3y3RqSwxMNk80XTDB0WHZhpNgTAbM5HZ3OGIbRMluS+O5kPgJmuht/hjbIIKWPkOXoKOcata5/kjQSwNAvzPOu12ogxuYY4o9HGctTE7mM9vNxiyzlvLI0vq+NPxpAlT7oCQiCUbwlKzhFll0aB4BNMdebC8r+n/Gx3BRJ83A9NbkYjoU2P3r5yKQI7ZmRFPP7ThAfR+MhcPPjkUgOUjbhfSpaHKa8DFpiDPdvB7rPIirM52kUToKfZ3YkwPtCVDzYwg5c95c7AWttRVkco20c/NSfeSlOjArPYzMfkC+AVzZPKmkgNSYRC2Kg2u3xf3Ma4Cg1ISjXi3inYSOstJvmolRl+SEg8v24QOdZYjX6p/AfJMvlIA52xu++ueh7gpqFeB9wNPC9AFiD5yvOlJ3U99QxAMkkGeMw5Yz/scyjAOQpuYfSWTxQxKMz64/4il9uRlQb2vaJktLZ+uMxTL8ix7zbi0xzBdsqNJFYukcSv5bDFItL15qJo9ptW+Sq1khQ9+nkOa06rGiS37I5fY1xKdFEf1HYyaAFWvpbeHifHiDyPWTGVtrpfOhFLgdgYB3P58aT8vfOXEtfw+HLl/qKXT0uW97enXdW1IpTiyAGb9/Vht+CY3cPTCalDEK5bz4CJvu3AlceWy2p5g+4AIp1t5/ORysWkgCty/fg6SSa4pfxJ/2ZA1UEbdh1L4M1RWZ4TdsKZ5mprzGG+F3nszECBfDJO4b6IthKQgzDD0/238t1VOJLWjxykbIqjZ8AeQcF7ZnJGE0QiA2X53X9/PXTo+J6rlEdZ7s6OVTJKESHb2POW3tihVLEOmxcHOLXQ1BzewQMd0DNqnLbeK8GStBr6X3CieYSlMgBGEaBj6SFgoo2kK+YB4z5ss0m/Q4yZhIJzPwYuQ/ZXV2DmKjqcelT8AfLyoHHDjadBJhDyb4RhKxuT2RWVZ/JLmEt5V9WfmL96ltqde1L305mc539U2wrB/JMf/7BglDBze/oVxR2GvIrUSHHQrmW6wvLB3aEz3ipodLFE5O11ZldI0Oc8+BFWGB5U/k5oIO2G22UYp3CKoIKfaWNDX7dbpuMuB/alYshB8I6oCWiwizExdqQUq45T8zQWN9FoC/UxxYxrC3JQMTwwAV6sLgBXnb8vVCTEAcZdHrparuri1Mqku83z9mt3e6TVq8l5y4Wuuhs6HBErCgiQ2dA5sZcAA/SItWoFmXAJx2k/PQ15QQYmdoCcCkcKYW/5nHm2fpaAJUldePcp4eJkp6EUd1x8S75QGPC0hlJji54OEp0KqvKc7/CBMwYfejf9AeEkNz+8N719e+UYAuYiJ5kq6oedKa4HfiYMXElhpJNC6dv4OwtJKL2SJbwzd6YVRG0Vup3jg3NIuZDy9ih9m38JS3TEE4iftByvDZMFHI6Cye7nPmtjKfHnXd0vmlaV6VCt9AaUldepKLtiOnBzDCBfjMK+fhP6FpK/OwEJ1nPFUtHc3MD8q1u93a4Gn0DE4yNa/h6hDSJhs5k+5lcvEPNSW3ytpvgZiuUVzNmoYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"Comstock is a Haynesville natural gas producer. The only derivative position table (Note 10, as of December 31, 2024) covers natural gas price swaps and collars tied to Henry Hub-NYMEX. Item 7A and Note 10 also describe a natural gas collar subsequent event (47.5 Bcf of 2026 production). Both are out of scope. No crude oil derivative positions with volume and price are printed anywhere in the filing.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing has no explicit statement that there are no crude oil derivatives. Note 10 says the Company 'generally uses commodity price swaps, basis swaps and collars to hedge natural gas and oil prices', but every position, fair value and gain/loss table shows natural gas only. The no-crude conclusion therefore rests on inference.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 10: 'The Company had the following outstanding natural gas price derivative financial instruments at December 31, 2024' (natural gas swaps and collars only). The fair value table lists only 'Natural gas price derivatives', and the gain/loss table shows only 'Natural gas price derivatives'. Item 7A: 'As of December 31, 2024, we had natural gas price swap agreements to hedge approximately 315.7 Bcf ... We have also entered into natural gas collars ...' Risk factors: 'we have entered into and may continue to enter into hedging transactions for certain of our expected natural gas production.' No oil derivative is disclosed.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCg5AGZ9E6wkr7ivWtL",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 108053,
+   "output_tokens": 926,
+   "output_tokens_details": {
+    "thinking_tokens": 387
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

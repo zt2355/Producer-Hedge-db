@@ -1,0 +1,47 @@
+{
+ "accession": "0001558370-25-006004",
+ "created_utc": "2026-11-21T01:30:53Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "15fb4fb3215e103b08472c882c4d7bf071793b49a68bc341d05985aef96c1655",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSqwsKEAgUGAI4AUIIdGhpbmtpbmcSDCug6VJZT5yHGtK/LxoMP+TnSQ3RrpocbNYhIjCxFvAdCQfdr97ve/Osh9iiVQSndI2EKpaeuoVYOpoSU6rZxaf14QdHsqh82STC1nYqyAq2VjzfE0NLfP5M7YHYR6zMpu/KtewJvyjmUADppFRqAi18wQbVNtwBYBonpDRu980F0b3pkqsdtqlYp9jabdv3vaMyP4f7Oxs3175rMJndbSXy+NRA6Yw1PfpQtmUjFSCwVc7OsVR3qx56SbXGTxCBZcqGwZNRavUW2a0zNs8537dJAzmgBxtviDYgFH1MgtlFUEc0Kv81Ie5JJENBpkdqkaGvpDWGt+TuMydGQSom2ZHc0bsetV49yqp3OcZ7u8eBvCrVy7CgAc19Yc3guHFDYah1bdT88UzcsgqOAH62yE1dwVkfy2s8nUGwCoxxFZDk7ULaqr//5bvNU6CBKDWCiMFdsxybxtCljJYYrt7FbnThOVaKYjan83FTfBAcYFEyNGvZ9VT8ktsi7iRYNXauY9gSNcsHFIgJYLlguQGTTa7sR8YmELg2ufzg3qhUWmqCgTNz8U0HfSGjDRmQnCU11BTdwDuhBdGAbs9O2z1U/qyBS3NlvL6+rL2OfSUoGyafjNmjvzp4E/N9UwSJgYfQVeD4AkyQT53FrcUjaqQOABb+v8HjwOmXygeQd8X17l2qESAJniSbmXkgHdkh9Ft/OjGzYCBgZkVSeui6j2LzPQApf55mnW22nJIzd5zLadeHUd9dO8jvdKHmnXpiyw9t0OeB3jPVBHowsjesx6kyEwBaYgTRfcKaqtVhJHv+ixfHck6i12msqAs1sAJGvFr4GSpdZHcGI0LothDCBx6QkvOEbm8lHK7CFiEQ861HG4d3//Y+OMtk1DliTOh237m5V3vGYbGDyCOweVmPG3T2WN0UJrjyhYdrs4zuGDafic+q02U0FknmnB76fpAIaF2slhy/Ugoa0uSdNbU+HAoBw40x98KicSLXZUC8uWJu4+UD2e9XjOqrU901fO/gXkXDWX+mmo0KtP1TaErAPspnJNOPI3BVuYsAjlVfqC4oasmS88A5oGC/+YwE7JgRp8CPGJHfjl2lqaphlKvvWsGOQgC055uqZD8IlmXB0o4XvFOR/1pd1/vH4mVdx3vV7H20rr9+spVuYVu8fx63bmfR9K6VLa7bsPZFpf4/tj5dqdihF2Wu805gXQDUEO9elks/5iICKj825R0P4dV2M7PmSHqBJaDxTgWrxnUluivlkfjkDzRUgPEvX5fgb3x/RkrjGbEaOBqbPcdP//gOAzOI7sLjV8ydnXVNirJzjWvcaXMbucrt1n1qNokagkaeFbNNLruQNhwPd1MOe0AfC7AxcSrNz+jH6ImQPTTrrKImWaALcGt/k4qX5nQO9f/jTM/+pQgrr6oKRB2mFaj8pBEVmy1tANUmyRKsOLejNzF0CMbZGdsCLmRzQk0/Wd9+WY3+5XBhjswGlU5rd8kQBajhuLVzxf6WkysF25aB9L821ilBvxRrR/DbSbWKyTRwv7aNuztt6BVoU93MHiHzmHUTJIHWlZDKPcLCcOi5aa2IRLBzcB9k+iJTMUs5A7JpE9VlO9H8XZxZM8c9mX+jRtWD4sBnefOto+lfxkjTNLQ9zyLGpx9mEJnGPHSKv91YyDNmURtM61hafhqCN4qAbSiZL1TpRJh+WzJpq/JhFKSXXgq9u+5/dTNl+kCkKaZuuEP6P6y3TQUm3BzFpHaz+PZFmNwC5qVpELpjTNVjOQ3CWz/j5ECoa99B4wESdr7vomT1fdLit0tQx1iYSavJEB8/lN8SkA0UssdDlLLkS3Te1GJ0P89lI9g9aG/qYyt0GL7SfL/zouyLennsdwcQ1gyyy8xqrFauzMZ8Wd4+qa+FCMnTCNaNSi+SKxgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-03-31\",\"labeller_notes\":\"Note 11 position tables (fixed price swaps, collars, call option and embedded put option) as of March 31, 2025 list only Natural Gas (Henry Hub, MMBtu/day). Martica's natural gas, NGLs and oil swaps all expired during Q1 2025. MD&A and Item 3 refer back to Note 11 and add no crude positions. No subsequent-event or later-dated hedge tables were found.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing never states outright that the Company itself holds no crude oil derivatives. The no-crude conclusion rests on the Note 11 position tables listing only Natural Gas, plus the statement that Martica's contracts (including oil) all expired.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 11 position tables as of March 31, 2025 list only 'Natural Gas' rows: Henry Hub fixed price swaps (April-December 2025, 100,000 MMBtu/day), collars (January-December 2026, 320,000 MMBtu/day), and the call option / embedded put option. Note 11 also states: \\\"During the three months ended March 31, 2025, all of Martica's derivative contracts expired, and as of March 31, 2025, Martica had no derivative instruments.\\\"\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFD49u8a9os8umzi36J7",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 102025,
+   "output_tokens": 763,
+   "output_tokens_details": {
+    "thinking_tokens": 305
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

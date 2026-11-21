@@ -1,0 +1,47 @@
+{
+ "accession": "0001558370-25-000864",
+ "created_utc": "2026-11-21T01:30:45Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "06d67a075229a4eb6bfc74359da4a33fbdb9c0c23f4203b75bfacbcaa480972c",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS8AkKEAgUGAI4AUIIdGhpbmtpbmcSDPU5AN4cywrezgY6EBoM6M0L3vl2ezXoaIFCIjC9/SGC7aZzfDrL9pg/RXQhz71RSzoZsLrOLOWO1DdZSYLbNlVcr4l3xl8xnytAeUUqjQlF90QmLMJzDJ4pKl1zc1DRDwg6bOOzdkdKgYGvHQmFWUDB3JQcihWUjXdh6zDQLK+vsBjookyLFVktcrW+PgD++ycSkEQD+nw/vgZy8KM1Ns963sbG/C8AEATEF4o/g1aahqmtweOetceOHCSlXUTH9pH1r6xHiz524vEdRCjgTZogyjuP2CE5aztHXD/K/0AjVBlSMC5HoIKTl4OBWghptlG2CfYynKMcOSR7D/93Lum5aVpe71b69qnOKn9W4mFlK3LXmc5sDo16CnIsbwGCevuqlosh/4Tybmx4mKXXIMbUh8I7XVjV59Rtynjy794sGoc40+vBWRg3FG9pBMl7cReHWByxYq6miOpe3aaLIxxLvwRGDTuHMJHeBuWY6GdeYRnauyLb2nfOs9Ef+sB7u652ugceDG3v0yfmyXb6bwwMODbb+sBJB/4eCBUqUqGr0sgUhopYwkTWyeXJWnNCr4hJ/heHXLpdx6n5/v7EMyUD5PMTfiMZiLUf+zr5hMmSnp+aihh3Is4SkwvDLyZmiS/D+AI3SUCJH16aE6rhMWi6A5LEEEAT52/fWBp8wx12O8XlvLUTODR3MBbcSTQk1NIM/72aAdP8clxz5ZWj0/Ei8KOLhZHCj1+iaua+/pEhQes8+OhpDqHz2hGM5jcmJrW7tIQb7MOF15jlnJU62WCnYa4hI3L974JhYEIQTmqMlM9oPwAcCor2EFNMXb5420wSYVIWUWdKs25zg+M1gss7jn4rYRjvn12OFH54tTgbQPJQN9fEglw/WlUYehY+Ss85wAaT6BlE7xTLcu6+yU0Vvso4XcLysvPpfkMJdW4klmnXiEmHiV+oTAFJNx81oQn2xrzpM5g/E/0XZohD9OmdCGMXidSYQUZEHRXKNap3f4bLoYxzHOnlwHc4oU6wKGxfdhmWFNBB3aXfFrZnPM4csH2sFneRtxUSMY7gTnF1JJu72gty/ImrwlC/q2jxMF4YYlO1B1ngwzUezaR0HkeHINwkujC4WSCSAAXjv/CAtCnz/aHNQVvNCOM8dasZTX7LSYCsHGz2oKA4Nb5h7W8KCKbKuFX8AYhOjisJPO6/XBeLGYqyr/FUkJo5+DhRX18rnyAU7uzHXMIxfaj8R/zTooBYUlgRk2CXNKCCIASpCvneqIiN1DQUpRwM9KRCPEEUwL3EJpJBrcbgNgduyEcN9WvyjGNlKCPDuxh/tz9fKAU99QY+486zSj591YVIFg1KW4482dLrsVmEGfKOztfQQL26EDchN64npXrQQfeyc6+4vCafCjDwKtjHgTs8e/JX/XDmMhONH87D4mnJW4/f+nfl4Sv3O1akRu4E3w+L60ZL3j2SO3RbRIOxoOfeh0JdN78ljqg7EgIDLIre+K2QwcDITsenLaPnKFIaT8OyJ5N4MEtT0psl58XX4eeqHjR18Ld6OOnrkSXhgvlUGxq+tEZA35RBuR4hqMCStJLAAW6LQsCUG82K8SOzn7MSRxTyx2C5BfyXMZnLrBJIPjcwIMrh/qoV8sy+OZvUW50YNU1tZZEb1OBvvXpAGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2024-12-31\",\"labeller_notes\":\"The only crude position is a fixed price oil swap held by Martica, Antero's consolidated VIE. It sits in Note 11, in the table of Martica fixed price swap positions as of December 31, 2024. Gains and losses on Martica's derivatives are fully attributable to the noncontrolling interests in Martica. Antero's own (non-Martica) positions are all natural gas: Henry Hub swaps, collars and call/embedded put options. MD&A and Item 7A discuss hedges only in aggregate (fair values and percent of production hedged), with no per-position crude tables.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2025-01\",\"settle_end\":\"2025-03\",\"volume_as_printed\":39,\"volume_basis\":\"per_day\",\"swap_price\":45.06,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"fixed price swap positions\",\"index_as_printed\":\"West Texas Intermediate\",\"settle_as_printed\":\"January-March 2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 11 Derivative Instruments\"],\"source_quote\":\"Oil | January-March 2025 | West Texas Intermediate | 39 | Bbl/day | 45.06 | /Bbl\",\"notes\":\"Position of Martica, the consolidated VIE; gains and losses are attributable to the noncontrolling interests in Martica. The caption reads: \\\"As of December 31, 2024, the Company's fixed price swap positions for Martica, the Company's consolidated VIE, were as follows\\\".\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFD3CRQY6uPJEQe6L7mH",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 259345,
+   "output_tokens": 931,
+   "output_tokens_details": {
+    "thinking_tokens": 285
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

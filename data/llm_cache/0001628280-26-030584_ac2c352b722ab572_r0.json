@@ -1,0 +1,47 @@
+{
+ "accession": "0001628280-26-030584",
+ "created_utc": "2026-11-20T23:54:58Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "ac2c352b722ab57204d5df24c79e82110e17d687b6a9f052bdcdc8f86c7cacd5",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"Only crude position is the two-way collar described in a sentence in Note 5 (Crude Collars): 100 Mbbl/d, WTI floor $55.00, weighted average ceiling $75.89, beginning in March for the remainder of 2026. There is no position table, so table_as_of is empty. Note 5 also discloses marketing derivatives (short-duration physical and financial forwards, net short 54 MMbbl oil at a weighted-average $85.51/bbl as of March 31, 2026). These were not labelled: they are marketing/trading contracts with no settlement period, not producer hedges. Item 3 refers to the 2025 Form 10-K and prints no positions. MD&A gives only crude derivative losses ($339 million), no terms.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-03\",\"settle_end\":\"2026-12\",\"volume_as_printed\":100000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":55.0,\"sub_floor_price\":null,\"ceiling_price\":75.89,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"crude two-way collar\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"beginning in March for the remainder of 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 5 Derivatives - Crude Collars\"],\"source_quote\":\"In February 2026, the Company entered into crude two-way collar derivative instruments beginning in March for the remainder of 2026 to manage its near-term exposure to cash flow variability from crude oil price risk. ... The collars have a notional volume of 100 Mbbl per day, a floor WTI price of $55.00 per barrel and a weighted average ceiling WTI price of $75.89 per barrel.\",\"notes\":\"Disclosed in a sentence, not a table. 100 Mbbl per day was converted to 100,000 bbl/d. The ceiling is a weighted average. The settlement period is read as printed, March to December 2026.\",\"uncertain\":true,\"uncertain_reason\":\"The printed period starts in March 2026, which had already settled by the 2026-03-31 period end. The remaining open period would be 2026-04 to 2026-12, but it is entered as printed.\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF5jV3xqJnkreS5HY273",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 52679,
+   "output_tokens": 1711,
+   "output_tokens_details": {
+    "thinking_tokens": 879
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

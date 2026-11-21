@@ -1,0 +1,47 @@
+{
+ "accession": "0000717423-25-000014",
+ "created_utc": "2026-11-21T01:26:45Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "2e4cadefa0c880c019288805338d0bb90ba72812deabb3ad79b8d0dc371d8b10",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"The only commodity derivatives are NYMEX Henry Hub natural gas fixed price swaps (Note L table as of March 31, 2025, repeated in MD&A Outlook as of May 5, 2025). Canadian fixed price forward gas sales are normal sales contracts. No crude oil derivative position with a volume and price is printed anywhere in the filing.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"No sentence explicitly states that there were no crude oil derivatives at March 31, 2025. The conclusion rests on the Note L table and Item 3 listing only natural gas swaps.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note L: \\\"During the three months ended March 31, 2025, the Company entered into natural gas swap contracts... At March 31, 2025, volumes per day associated with outstanding natural gas derivative contracts and the weighted average prices for these contracts are as follows\\\" (table lists only NYMEX Henry Hub natural gas swaps). Item 3: \\\"There were commodity transactions in place as of March 31, 2025, covering certain future U.S. natural gas sales volumes in 2025.\\\"\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCjwhuenrUBdT19H49j",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 59432,
+   "output_tokens": 798,
+   "output_tokens_details": {
+    "thinking_tokens": 387
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

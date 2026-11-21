@@ -1,0 +1,47 @@
+{
+ "accession": "0001193125-26-067292",
+ "created_utc": "2026-11-21T01:26:37Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "e24030123a83fcc9a461e0a105cd5451acf7d748349e82a7d9d9599a55474800",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-12-31\",\"labeller_notes\":\"The only derivative position table (Note 8, as of December 31, 2025) lists natural gas positions only: swaps, collars and three-way collars, plus gas call swaptions in a footnote. Natural gas basis swaps are described separately. No crude oil or condensate position with a volume and price is printed in Note 8, Item 7A or elsewhere. Oil derivatives appear only in aggregate: 2025 cash settlements of $2,713 thousand and 2025 derivative fair value income of $2,713 thousand. The 2025 non-cash fair value line for oil derivatives is '—', which suggests no open oil contracts at year end. The NGL derivative lines are also out of scope. No subsequent-event hedge disclosures were found.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing has no explicit statement that there are no open crude oil derivatives at December 31, 2025. The conclusion is inferred from the Note 8 position table, which lists natural gas only, and from the oil non-cash fair value line being '—' for 2025.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 8: 'The following table sets forth the derivative volumes and fair values by expiration year as of December 31, 2025, excluding our basis swaps' — the table contains only a 'Natural Gas (a)' section. MD&A non-cash fair value loss table: 'Oil derivatives | — (2025)'. Item 7A: 'At December 31, 2025, our derivatives program includes swaps, collars, three-way-collars and swaptions. These contracts expire monthly through December 2028.' Searched Note 8, Item 7 and Item 7A, and found no subsequent-event hedge disclosures.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCj7HMGZBx7goeAkXpm",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 148300,
+   "output_tokens": 936,
+   "output_tokens_details": {
+    "thinking_tokens": 337
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

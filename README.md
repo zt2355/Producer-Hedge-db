@@ -144,8 +144,9 @@ volume).
    labelling rules, and comes back as schema-constrained JSON. Volumes and prices are
    transcribed as printed; conversion to bbl/d is done in code.
 3. Rows are validated, then reconciled against the filing's XBRL facts.
-4. Raw responses are cached; evaluation reads only the cache. The model takes no temperature
-   setting, so repeatability was measured instead: three independent runs on dev were identical.
+4. Raw responses are cached in `data/llm_cache/` (254 files, in this repository); evaluation
+   reads only the cache. The model takes no temperature setting, so repeatability was measured
+   instead: three independent runs on dev were identical.
 
 The prompt was not tuned: the first version scored 112/112 on dev and was frozen.
 
@@ -155,8 +156,13 @@ The prompt was not tuned: the first version scored 112/112 on dev and was frozen
 pip install anthropic matplotlib pytest
 python3 -m pytest tests -q                      # includes a check that test labels match their seal
 python3 scripts/evaluate.py rule                # rule baseline on dev (needs SEC_USER_AGENT)
-python3 scripts/run_window.py dev --list        # filings and token estimate, no model calls
+python3 scripts/evaluate.py llm                 # LLM extraction on dev, from the cached responses
+python3 scripts/run_window.py dev               # rebuild output/*_dev.csv from the cache (also: pool; test --unsealed)
+python3 scripts/build_database.py && python3 scripts/make_figures.py
 ```
+
+With the cache in place none of these calls the model or needs an API key; they do download
+the filings from EDGAR. The outputs in `output/` are reproduced byte for byte.
 
 Set `SEC_USER_AGENT="Your Name your@email"` (SEC rejects requests without a contact) and, for
 extraction, `ANTHROPIC_API_KEY`, as environment variables or in `.env.local`. Extraction costs

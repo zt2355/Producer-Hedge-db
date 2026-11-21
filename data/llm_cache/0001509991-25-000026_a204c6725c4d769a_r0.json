@@ -1,0 +1,47 @@
+{
+ "accession": "0001509991-25-000026",
+ "created_utc": "2026-11-21T01:31:31Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "a204c6725c4d769ad2879bef7b1750372f9c522b94402daefb2535870b9a11a2",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2024-12-31\",\"labeller_notes\":\"Main crude position table is in Note 9 (Derivative Financial Instruments), repeated in Item 7A with an added fair value column; the values are identical. All positions are Dated Brent and net of offsetting contracts. A January 2025 three-way collar disclosed in both places is labelled as a subsequent event. Item 1 says 'As of January 31, 2025, we have hedged positions covering approximately 7.0 million barrels of oil production in 2025'; this is a summary volume without prices and is not labelled. Interest rate swaps are out of scope.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"two_way_collar\",\"index\":\"BRENT\",\"settle_start\":\"2025-01\",\"settle_end\":\"2025-06\",\"volume_as_printed\":2000000,\"volume_basis\":\"total\",\"swap_price\":null,\"floor_price\":70.0,\"sub_floor_price\":null,\"ceiling_price\":85.0,\"differential\":null,\"deferred_premium\":0.5,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Two-way collars\",\"index_as_printed\":\"Dated Brent\",\"settle_as_printed\":\"2025: Jan - Jun\",\"index_reference\":\"\",\"source_locations\":[\"Note 9 Derivative Financial Instruments\",\"Item 7A\"],\"source_quote\":\"2025: | Jan - Jun | Two-way collars | Dated Brent | 2,000 | 0.50 | — | — | — | 70.00 | 85.00\",\"notes\":\"2,000 MBbl total. Net deferred premium payable of $0.50/bbl.\",\"uncertain\":true,\"uncertain_reason\":\"The collar is printed as 'Two-way collars' but carries a deferred premium, so premium_collar is a possible alternative classification.\"},{\"instrument\":\"swap\",\"index\":\"BRENT\",\"settle_start\":\"2025-01\",\"settle_end\":\"2025-06\",\"volume_as_printed\":2000000,\"volume_basis\":\"total\",\"swap_price\":75.48,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Swaps\",\"index_as_printed\":\"Dated Brent\",\"settle_as_printed\":\"2025: Jan - Jun\",\"index_reference\":\"\",\"source_locations\":[\"Note 9 Derivative Financial Instruments\",\"Item 7A\"],\"source_quote\":\"2025: | Jan - Jun | Swaps | Dated Brent | 2,000 | — | 75.48 | — | — | —\",\"notes\":\"2,000 MBbl total.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"BRENT\",\"settle_start\":\"2025-01\",\"settle_end\":\"2025-12\",\"volume_as_printed\":2000000,\"volume_basis\":\"total\",\"swap_price\":null,\"floor_price\":70.0,\"sub_floor_price\":null,\"ceiling_price\":85.0,\"differential\":null,\"deferred_premium\":1.0,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Two-way collars\",\"index_as_printed\":\"Dated Brent\",\"settle_as_printed\":\"2025: Jan - Dec\",\"index_reference\":\"\",\"source_locations\":[\"Note 9 Derivative Financial Instruments\",\"Item 7A\"],\"source_quote\":\"2025: | Jan - Dec | Two-way collars | Dated Brent | 2,000 | 1.00 | — | — | 70.00 | 85.00\",\"notes\":\"2,000 MBbl total. Net deferred premium payable of $1.00/bbl.\",\"uncertain\":true,\"uncertain_reason\":\"The collar is printed as 'Two-way collars' but carries a deferred premium, so premium_collar is a possible alternative classification.\"},{\"instrument\":\"three_way_collar\",\"index\":\"BRENT\",\"settle_start\":\"2025-01\",\"settle_end\":\"2025-12\",\"volume_as_printed\":2000000,\"volume_basis\":\"total\",\"swap_price\":null,\"floor_price\":70.0,\"sub_floor_price\":55.0,\"ceiling_price\":85.0,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":true,\"instrument_as_printed\":\"three-way collar contracts\",\"index_as_printed\":\"Dated Brent\",\"settle_as_printed\":\"from January 2025 through December 2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 9 Derivative Financial Instruments\",\"Item 7A\"],\"source_quote\":\"In January 2025, we entered into Dated Brent three-way collar contracts for 2.0 MMBbl from January 2025 through December 2025 with a sold put price of $55.00 per barrel, a floor price of $70.00 per barrel and a ceiling price of $85.00 per barrel.\",\"notes\":\"2.0 MMBbl total. Entered into in January 2025, after period end.\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFD67seT13RFeNgbBS9s",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 209252,
+   "output_tokens": 2577,
+   "output_tokens_details": {
+    "thinking_tokens": 866
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

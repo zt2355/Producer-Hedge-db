@@ -1,0 +1,47 @@
+{
+ "accession": "0002040266-24-000003",
+ "created_utc": "2026-11-20T23:59:02Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "b1837174484ac94d75b0064770ab683812eedddb324dcf6608c6edff29209aa8",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2024-09-30\",\"labeller_notes\":\"Note 4 prints position tables as of September 30, 2024 for natural gas collars (NYMEX Henry Hub), natural gas basis swaps (Waha, HSC) and NGL fixed swaps (OPIS IsoButane and NButane Mt Belvieu). All are out of scope: the butane swaps are NGL, not crude. The Callon-assumed earn-out obligation and contingent consideration linked to WTI prices are embedded derivatives / contingent consideration, not positions. Item 3 lists only open natural gas and NGL derivatives. No crude oil position with a volume and a price is printed anywhere in the filing.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing has no explicit statement that there are no crude oil derivatives. The conclusion rests on the absence of any crude position table: Note 4 and Item 3 list only natural gas and NGL positions plus WTI-linked earn-out and contingent consideration.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 4 lists only 'open natural gas financial collar contracts', 'open natural gas financial basis swap contracts' and 'open NGL fixed swap contracts' as of September 30, 2024. Item 3 states: 'As of September 30, 2024, the Company had open natural gas derivatives not designated as cash flow hedges in an asset position with a fair value of $1 million... As of September 30, 2024, the Company had open NGL derivatives not designated as cash flow hedges in a liability position with a fair value of $1 million.' No crude oil derivative positions are disclosed; WTI-linked items are a Callon earn-out obligation and contingent consideration (embedded derivatives), which are excluded.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF63smCxJQu4mZ9yTKs2",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 81474,
+   "output_tokens": 995,
+   "output_tokens_details": {
+    "thinking_tokens": 393
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

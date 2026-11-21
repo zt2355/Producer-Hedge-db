@@ -1,0 +1,47 @@
+{
+ "accession": "0000033213-26-000018",
+ "created_utc": "2026-11-21T01:26:14Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "0632e939e3d0521a3c159708fee3be5235fc51bc41391e6aac2a8a688f2d5e40",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS7wsKEAgUGAI4AUIIdGhpbmtpbmcSDKGMQGJIfXmuqHMarRoMbBPgQyLvknDCwxRFIjB2X8Bdr156fXC1IdDJ5lstpUU1m2Li1ZEHAlxxi/+Y3J7H7OLzd+TMHU0hO5fQx+0qjAuoB4OBca/4sjubdyvQ1q6F+D3+C0OGcMuPxU6J5M3h5M9J7nyXwZv3HtTSiVAjvcmyF9vLwCiySSJZ/qo5UG2wCDTp9/atPVEC4uQvMsu56n185GdknQgclIRuUXAquap9lgunGOf0DiYVRHsDsWFkehslCfPLU/GN1JvtZIF4KlJuwTY4C1x35Cdo4brvU+o/jrlJyp1rLwM7mrBGPJMHO/In2Skj0BxTAVLEdcVwpbjvYVRhPD1t/dfGm4AdzenfwW92/C3VTfgURkDloZOijxrAFMq2eCVjSlUmOZuLiFVDM2JEuKR/ge6XmqNdfgzrhhr5JhnyzhIiHLD5Y+yxgFmnWyTpyjF7vGFdL19UfmFfOXTv+2GmNC/VAr9nFYnskY+U5vCjj9CnejdgeDVLD0KdQ07Mcc/3LXah28QPqsAyE1542d+8/ZySlZp2akq+PTMlVGg3sFxqRn5YdzNAouE4NW2KrLh18xwhUd8Kp3UeMiVQsZBPiGE+vkZqBq1/MQiTArzht3x27rRNyQjv3QA39+7aH3pmBijGSUzDFSfBFO1+Z7hZgC7T9+Bw7cu7ZPvPBHTIsecp9fj3XQV0uDitaDC4km70x+gxBos2x2ysGr3yEeeJkCxJnwXHWrXzMBfIw55k8A0TmGpD1ypNiWUPrveSFGwSKalANSWLgJx+DWIRQU5aPxVt9vhWNl/jMwFjZQlXBwQHRYKWB3NM1UVFrJvccXyXETkvMgWTtrHQblvJc/MovY08zqRpxmptIDbLvwg3IUAFq3XlZeMVIs7P2axtH7F/M6SujFb7Bl0kKMKVIyFmDEAX/B/M+EHpVyo2fWKhJB+PWR67ihFfwc1w9yddvKZabGe2FxLi8mZojGqeuybhtmYorCdcwKHSzSegMi28jXKNrwhTdD/rvNTyv+drC10ZZaLjMn0INpI6eeCdEM9cUlxU7z9FM5vXOrygQSHqeMrChY6YH3PPPMJPa2sPf9C44UagrH6YApOIFRqMapBRRwcaw1KCKae0garpX75Mrevo6XPJ7GOw4JUIkhrbp68F8g6894boquAR1ySW7GrscKUj7nZFWReC86pUFF1ivjGrFhvq9GFFGA3v7/9CKHz1aXrq6QyVTWieJdc0L45qO8StvHD01hCOYis7BCN4Cn/+SWuroJoyC3krStL5wwvSuNDlBKdXjp9CD8UzpVnOpYWMvAQDdCGP6JWiALnoVw1v8H8W3HU2urlc20+dxeY1GTY1uu7pvIeDGmebfOZKQyULsryYctakYLHVbjUxZKiE3rzpDzd8Cj71MBi+6XjIXP6M7KntYCiyE2HOpbonZObEgKzA6WPCIpzY/nmf/o7kaTHqlt5P7hqOJWZkbB9KmJWCoBbPPHq5Ru+S3irM9S6rBFRwTqFTryDfw/7CDpDxrc7uyfq9mebVt5+MPxCGSj/kUHXmIulf7HwGivRhRdi55SnqGg0BzYQ4UzES9ZOPTs+xc0I5/6QrA3Eoh8h37L5sX7AG1pae5w+mAw24T0Xy3S+j22wvbhxFGu0oZydmF/+IN7oQV2s/qeHzf3XPYWZ+k5rxt6kD4dFGYfqP/QZ9sjqsQq0UVerjalpy/Bo086VSZIIJKhbeRClJgsXOsxQ4O+M8Klz838OBUfvPjnyfngR0HlRIiUx9HHbD/3n+L2xWWpKHYKlqDWCRuOGbXzjn/6uCx18BLwcPeAKRYy7rpM4BfCH/l1yymGh1bMsuKO5WRC/kmY3WqTWi5yjRSTP9SOPYScqcF8hBw+14pbueedRR1JVO8sPwoA9RsfMaOZx/IbI/V7EGUK1NkYVLhvP6dvb0XjJ6rtYYTQTZxPO9SB0qkEcSSbwb0BggHVyGnfOswnWzVcCBmqFMUIrVGfhSGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"EQT is a natural gas producer. The only position table is the MD&A 'Commodity Risk Management' table of NYMEX natural gas calls and puts, stated as of February 11, 2026. It is out of scope. Note 4 gives aggregate hedged volumes for natural gas (945 Bcf) and NGLs (4,022 Mbbl) only, with no per-position volume and price for crude oil. References to 'basis and liquids hedge positions' and 'liquids swaps' are aggregate fair-value and settlement amounts, not crude positions. Oil appears only in sales volumes, reserves and pricing, with no crude derivatives table.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing never states outright that it has no crude oil derivatives. The no-positions conclusion rests on Note 4 listing only natural gas and NGL hedged volumes and on the absence of any oil position table. 'Liquids' hedges are mentioned only in aggregate.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 4: \\\"The Company uses derivative commodity instruments to hedge its cash flows from sales of produced natural gas and NGLs... the Company hedged portions of its expected sales of production and portions of its basis exposure covering approximately 945 billion cubic feet (Bcf) of natural gas and 4,022 thousand barrels (Mbbl) of NGLs as of December 31, 2025.\\\" The MD&A Commodity Risk Management table covers NYMEX natural gas hedge positions only. No crude oil position table appears in Note 4, MD&A, Item 7A, or subsequent events.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFChV9Bv3PhHKMhfZhSC",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 227470,
+   "output_tokens": 925,
+   "output_tokens_details": {
+    "thinking_tokens": 354
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

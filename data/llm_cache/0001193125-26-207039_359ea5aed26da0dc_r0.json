@@ -1,0 +1,47 @@
+{
+ "accession": "0001193125-26-207039",
+ "created_utc": "2026-11-21T01:33:25Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "359ea5aed26da0dcbc0889d50c64b4512e3fd98bbd4603cd74bb2024a4b415f3",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSpQkKEAgUGAI4AUIIdGhpbmtpbmcSDLS2r/3eOKq43gT7LhoMrBJE7GwCRtmm6Kt6IjDhjKALQ9aylS0hzUaop4lNLrgW7dLM+W2fGb47VZxPBbw96kSV1DtIddeQpvt+yK4qwgjvDY+w+Uzyab9/ZBCmQ7tEQzGcaMYAf6wpHwuyvUDwtbaiWz8sJc/AEJ4qP+OziTSfOn0wYwlyDRfaLW6WRVtMQpnqTlyplNh8lK6BH6JbBDkP92vIi30rsUrRI2jT63INrk7jMFrJzVTCcGEq1xU+n3BJr+TgVBDzaqm3GAvweTFO9qDsn89rr9xsqreN5FibPtKgkzkns4FMnN1Eq/gtRJqpIarcWmeIloIVdVeOs1KnVVRgWYy+XF2DcHncMl8AQYnBnm2HaBXFl3gL+onDssksq/5bszABXAngiPlmDmQPPYoDZvb+INwo1Mk1o14fylFuf6EeUTZxScsiBJUzsIlFp6UKhHtq0hdWF5j9sMFqhIqwaWaoItKstF4jkBqKPnwLNAAKxLEq0/MppcBC57Ns2FTddG2EI88UHaFxjxwWLBY0ysndLiMDMTR1VfXF8y1VXeXnF5wxnlkO3SzvmqKaQkhg+0iYyQaBjgv5B8nLD58reht+DHxf5B6NV+AsvKlDqaX+tW8hfoZrrN9LHDz+OdrXrGpGwnawSv1BGe9xlhtKZScBC99u5y/bqptLG6zn+eBOd1pp8ssLbqMHimO0TxRhZ8T6Lm9B9HBc3Dn3WpyC94AwJksqVOV9S6iZosE+p4628D0qKHeHhoDx5SJ/qsxFlpj1kpn4hrYYuL2V/0EQeKOGt1NiLjtPjB+eKob4ayzzziVUO0RvemUD9U5MiwtVqU3WrwzfYn3YKoX/iEljkHokrsM4OAMjoaI6fpVy4R9am2ECbGnjIvOgujBLh/DRk4iB1+Vw31z0R+iTeI6AhluNJgJfXU8WohRgyhi19zseNtbywK2/g7xU3dSD9/uIsz6GPu93K4VOz2JjxPrC7VIcsg8yXNTwuODopK3x4Yg5hnhQlDEXOQukftUFAAD//Kdkf0z3662K2SXKm8BUYQ1G7NNdA8ax6GQxCjhvBJKa1x8/rEjoEw/AIewIGAN+pQzKr1JkrkAoUxWbl7jGkLXzQV4OISepmO4hOBrUQ/8a5VyfVZPihtuaBUUKL1Iaj0vkxjXDsHJl35t32mo4odeMiCf9URkf3N95rIMkjDjDjP8WMjfD5otBPJjiW5N6AAEXJ96lXbXvM0/uYM9f5K5jtFvmjXkqaUD6OoBDKCXQAY3xIpMGglf1T1roLS8rxtc/CmNnItPxozsFQhGCYhWlW8aAKt0qUD6Jj1ImH3d4c3X3yuy/xZEJUEGDNr09xsv/cJnyQi8DCqVlqM7AlpllEVaGr/dA77/AczLZM2Lo7IoSUFOzGtu8YgtBUOBRBqlmBzDPZ/5ukOcsgdX1evn2Hsv0bzgXK6Tw4NjrEzyK2qnvRAUz57klADwxwIdVfz4PzXDrqPImu3oUu9oHQKB4rkCSxiffzJlK7Zy3VjpbZ9+14J23q6wK2Pst6tWhcmuPR4LVzMAhI2RMGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2026-03-31\",\"labeller_notes\":\"Crude positions are printed only in Note 5 — Financial Instruments, in tables of contracted average daily volumes and weighted average prices as of March 31, 2026. Item 3 refers to the 2025 Annual Report and prints no positions. There is no subsequent-event or later-dated table. The natural gas swap line (NYMEX Henry Hub) is out of scope and was not labelled. The index is printed as 'NYMEX WTI CMA', mapped to WTI.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2026-04\",\"settle_end\":\"2026-12\",\"volume_as_printed\":8858,\"volume_basis\":\"per_day\",\"swap_price\":66.35,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Swap Contracts\",\"index_as_printed\":\"NYMEX WTI CMA\",\"settle_as_printed\":\"April 2026 – December 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 5 Financial Instruments\"],\"source_quote\":\"Swap Contracts | Crude oil: | April 2026 – December 2026 | NYMEX WTI CMA | 8,858 | 66.35\",\"notes\":\"Table states contracted average daily volumes (Bbls).\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-06\",\"volume_as_printed\":4000,\"volume_basis\":\"per_day\",\"swap_price\":73.75,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Swap Contracts\",\"index_as_printed\":\"NYMEX WTI CMA\",\"settle_as_printed\":\"January 2027 – June 2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 5 Financial Instruments\"],\"source_quote\":\"Swap Contracts | Crude oil: | January 2027 – June 2027 | NYMEX WTI CMA | 4,000 | 73.75\",\"notes\":\"Table states contracted average daily volumes (Bbls).\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-04\",\"settle_end\":\"2026-12\",\"volume_as_printed\":19887,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":61.37,\"sub_floor_price\":null,\"ceiling_price\":74.29,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Two-Way Collar Contracts\",\"index_as_printed\":\"NYMEX WTI CMA\",\"settle_as_printed\":\"April 2026 – December 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 5 Financial Instruments\"],\"source_quote\":\"Two-Way Collar Contracts | Crude oil: | April 2026 – December 2026 | NYMEX WTI CMA | 19,887 | 61.37 | 74.29\",\"notes\":\"Costless collars per the note text. Table states contracted average daily volumes (Bbls).\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-06\",\"volume_as_printed\":9972,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":60.01,\"sub_floor_price\":null,\"ceiling_price\":75.39,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Two-Way Collar Contracts\",\"index_as_printed\":\"NYMEX WTI CMA\",\"settle_as_printed\":\"January 2027 – June 2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 5 Financial Instruments\"],\"source_quote\":\"Two-Way Collar Contracts | Crude oil: | January 2027 – June 2027 | NYMEX WTI CMA | 9,972 | 60.01 | 75.39\",\"notes\":\"Costless collars per the note text. Table states contracted average daily volumes (Bbls).\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFDEzVQPLoLq3ihEYhbT",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 57151,
+   "output_tokens": 1844,
+   "output_tokens_details": {
+    "thinking_tokens": 288
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

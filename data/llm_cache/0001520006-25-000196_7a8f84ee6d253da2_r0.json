@@ -1,0 +1,47 @@
+{
+ "accession": "0001520006-25-000196",
+ "created_utc": "2026-11-20T23:56:58Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "7a8f84ee6d253da244ab6fd0b0e464255537fd9c293bf54535111bb02d10acd2",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS0AgKEAgUGAI4AUIIdGhpbmtpbmcSDMTeixjWPHqlG25hihoMNkt2gRnZJtSxvr0FIjCYyu+Xoho7+2jaW3JeneWMjYN1TH/WdHCiCiBKXrfhWEpmK3z067yFvt+HI0VK5M4q7QehKq5ndS4ETFqIDgIEeIpHCoRbERwZbHJXcjfe92vOMH1eXFvZP2axGmULgES/FBxuZCG3bzQGFIfwiLCnrGOvU/7K7WDtmFZiodqfpOqHGaDG1WfEVZRkk+uAZpkOxQXDD7DnPSHdjGnxvX1+jWOgk2+Am56Xp9JRxFYp1ddBRc6HVtI+v7CrabSUIh2//hb9AjzRsjK12/GURn289NijVRo84AsB0Vqh0nb7HLoqWQ1b3ntQzFLezb9EyT9v4D1DtFb7OaZ/qAOz8e5VINPn6OE3KgNXmS4O2ItxFL7f8XvIQvAjRBiU7Kzm3nlC1EOKKMJoz+9N0fepv6h1i/NYsk40VsUTDQNiF3K4cSldnTAI9qoKKyg/+eRxhI6VuIF71pqLYi3w2NWY/pl+UvNbvdBXZGdapONRX7bh4Kp2CnYaPkOQjllDfWOf4Uc/+ChbG/psXr84ZPV1cJMOgShYLjGXlDnB4jnBK4v+LjJOdOe+3VYUooib0yp/PYIPDeczf9pIxvg0i0h0eWQcfsjLmh9AKi2bO4d2rIF6Ks8KSEhyfdHQcr7z0n4nNH7o5KwRxpdngIrHxuC7jjc7pj2OL3nkUP2YsuBNtiAlazfUlmnUm23RlVlsG/k15ej8+54slYnhZdq7s+9+Nzpr4K1ldLFQWxLlnEd7Zh0pFNGWj8cHs2vtUcgq0E373ZAx/6jpolPWPrbkWU7MveaO5m2+x8FCwjSNOq5hUwSQHoh0amRydIePze5eMaV6WOxgbpK8O+SqyQEnnLfekT5VRQiId1jwVFW4SWPyVbSya91svBcMXTsR3Y3DsD5FgO2SemdhAg6EjptWpAvHHFzJO0PXHwpKTB2OTgyiQDFFTcvhIaNPDG425j/4zbjQQSfY2troRUPx4sJ156W+Q05kvekwvD0KWuSeO5LhrCt/eST9MlKOiMJdQHFiebd0CF/2gyOTw0Az5D1p001RpxgQIxWx81vobsL/QjcN786V9u87WvKdGQHuT1++KKktIJD3TIt1Wruboa+ax+R5Ax/d04ZL2O63C8oQgF5DphhaVssOPjyd1k9jm59V2Jja0NVMYsnO2JVaWNJBq+1qXBnH9sDWaAk7J6BOA22xOTKD6Pl7HxGqvaDWn57vvfbv10bO5kKBmOX2vGYqwcj/CrOtjJzT0rNwdbrvv42x75+zRUlohc9NWGlB7fdWscsanxhQSWJANbhzbT6hzHYkXfM5I1Bh0ZbafUTzW19ylVCksG87BraLyaNUAGjMSvd1NAUZYMGuBuOJEpRGYUnmqvgmsRCvV4mYYZiF7IBM5xgEivFfUJBBJ2/1AkClnILTkL0YAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-06-30\",\"labeller_notes\":\"One crude position: an oil costless collar in the Note 8 table of open costless collar contracts at June 30, 2025. All other derivatives in the filing are natural gas (collars and basis differential swaps) and are out of scope. Item 3 and MD&A refer to Note 8 and do not reprint the table. The filing states there were no open NGL contracts.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2025-07\",\"settle_end\":\"2025-12\",\"volume_as_printed\":12880000,\"volume_basis\":\"total\",\"swap_price\":null,\"floor_price\":52.0,\"sub_floor_price\":null,\"ceiling_price\":77.2,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"costless collar contracts\",\"index_as_printed\":\"Oil\",\"settle_as_printed\":\"07/01/2025 - 12/31/2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 8 Derivative Financial Instruments\"],\"source_quote\":\"Oil | 07/01/2025 - 12/31/2025 | 12,880,000 | 52.00 | 77.20 | 5,258\",\"notes\":\"Notional quantity is printed in Bbl as a total for the calculation period. Fair value is $5,258 thousand. The filing describes these as costless collars, each with a price floor and a ceiling.\",\"uncertain\":true,\"uncertain_reason\":\"The filing never names the pricing index for the oil collar. WTI is entered as the most plausible value; the MD&A discusses WTI benchmark pricing, while production is sold at Midland-based prices.\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF5tot4FxGVRDRTC21vW",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 75059,
+   "output_tokens": 851,
+   "output_tokens_details": {
+    "thinking_tokens": 234
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

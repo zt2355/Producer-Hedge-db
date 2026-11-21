@@ -1,0 +1,47 @@
+{
+ "accession": "0000950170-25-101245",
+ "created_utc": "2026-11-15T19:11:49Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "57c121c44756c8bb7e3128ee949e394d73706350cc52dee52f4407695b421487",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSgQoKEAgTGAI4AUIIdGhpbmtpbmcSDHwAEJiZB89Ob1fBpRoMdlLH+KprXy5TCNaCIjACue6sFsqoLDEbW4pMHRz08A/mq2/hRQko+XD2H1VUL7732tgFxUryXLvIgUmlIMYqngkLcl3P8OxS4syCq1IIiC5VBgwqMXcctNnXSlBkqFHLHZcoLVYN5HbCa6Ezt/IZk+8QRaKJwOjkP2VtvS5XtBj5o6TpQwSOF4F5vM9KYYYNB139XquNgLtUNaGjrSQ6fhCHpX08zzMuKGMZympvg9ctry+EyvgdCcG4sKx9kcZg2gg+EksIB6y30zw+lx/C6lxluznjWWwcMWzi6YdPug4plW1livZBxd+exZG0RhSq6FiGrB/teX05Me9ioVpk3voCZ/96w3ajVjgjcFggNAPQmEKqMg5fHIxw9yJKQdfnPECMUQvVvwaDNOyqjF7ws+VTnHe+jKeVQqgETO7bsRC4rmet97E7KPHHRKmCWkBGLCl/GV33wpn1SBc1tCW1FKwKt8BbJLVfCAh7ifeIwnzUSm6FJUA0vJ0p4F6dxel1pozaI/ItDu21lTxJB6cnXvFWPbbBLoF//H6r5Ws5LgTysxb1i7o/iuUrhV5WOJEYJhEd/x1zK46QNIx3EM9klouvjUcgPZMs+clKVRs/Tw1N9h8QuJiRsvap1yfXCtlYg0QmQTXVyDhNrS0BTeMqT7+Jtd4VyNZYwTGWGe/iMabJNqYQmKkmiXly6JIOrVv3SswuQLb2rIGbLuy2mQb2syy7ZZljYeaUnPsih+mglJ4v1h24ySNRFq4wH4XDxc035NDygfgmhCJxCzJ8IdNDhcQqe5ePg/vi7uBkHuSJi9LcaNh0jhuUF8QioH9XGyA5Mpi7yWwR4eoyfbdPzJnxxp8xa1W2dKWY4x0j+dVkJ2RiqcLUniY8zJljcDdreZsm9U6qtsBSOwGaAVi+nj/V4f3ugQnNg2kLUvefP/dft42AjKznx2pcWJH/WBBv6ezOBDe646TUBreCg1ML6oQ/sGUK0jjGE1km7o5Mrf054J4+xflxxDamdT8XUVxNJiY05gjkcy/y/dyBkN+R2haTqKmTUE4vu9nMDUm6tVZ5u+87mwz76jckrILC9WlHwGRyX0EEW9RlR9piE/0qs5j6b8QfvBogNL3Kamn48+lmxFEOUeOVeZkW3ggb6pnCQRNHSZ1hc9Ah32KykkBd8TosP2I9Es4lkPSAkj1KWqKrSUSw2BfszkIWln1NQxBKjPeTfbpIbOgl4He931Rf/KXcHyzUsCrJ43oma7TbrPTXac9f+FIXxCqoz/OHfCE4npT2c8XRQx+QstWyQXwJDeEvMhP6pYDwwYi2FPhko593Rh+erQORi7t3T2r230PgYJFjtbdUFf4jrEp4zbFx/ak7JUvLRY5cGebOBnGnYzAvMzjN2g6TKoE361A4Qdvt83Fcu2SgAyiuOhlRFyXk6ogL78dmHfQuyy1bNtuMbBJB6LAjkfzd716jaEnfDrSVuS2dQkqgympWk8R6meAymH8HLNMWMoQ2gt4E5TqRVauAyrz86N6NnxsRr6xVEPPfhZATxwt71aNNZ1gJtxSE1c7fjI5y4HOGbZXzJhD1nDNPEjvPFJ2RcodHwTw4SQG3zQs5R/UbTtS+svRcTOsi+P4qNRhw/h8UMvLvO3QKgI/G59B3ZcX8V4uvtzVSKSJNy9wYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-06-30\",\"labeller_notes\":\"Crude positions come from the single period-end table in Note 5. Derivative Instruments (\\\"At June 30, 2025\\\"). Item 3 gives only aggregate fair values and a +/-10% sensitivity, so it adds no rows. There are no subsequent-event hedge disclosures; Note 10 covers only tax legislation. The natural gas table (Henry Hub swaps and collars) is out of scope. Note 5 states that crude derivative settlements are based on NYMEX WTI pricing.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2025-07\",\"settle_end\":\"2025-12\",\"volume_as_printed\":59000,\"volume_basis\":\"per_day\",\"swap_price\":70.63,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Fixed Swaps\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"July 2025 - December 2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 5. Derivative Instruments\"],\"source_quote\":\"July 2025 - December 2025 | Fixed Swaps - WTI | 59,000 | Bbls/day | 70.63\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2025-07\",\"settle_end\":\"2025-12\",\"volume_as_printed\":55000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":60.0,\"sub_floor_price\":null,\"ceiling_price\":68.27,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Collars\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"July 2025 - December 2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 5. Derivative Instruments\"],\"source_quote\":\"July 2025 - December 2025 | Collars - WTI | 55,000 | Bbls/day | 60.00 | 68.27\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"roll_swap\",\"index\":\"NYMEX_ROLL\",\"settle_start\":\"2025-07\",\"settle_end\":\"2025-12\",\"volume_as_printed\":53000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":0.95,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Roll Swaps\",\"index_as_printed\":\"NYMEX\",\"settle_as_printed\":\"July 2025 - December 2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 5. Derivative Instruments\"],\"source_quote\":\"July 2025 - December 2025 | Roll Swaps - NYMEX | 53,000 | Bbls/day | 0.95\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2026-01\",\"settle_end\":\"2026-12\",\"volume_as_printed\":55000,\"volume_basis\":\"per_day\",\"swap_price\":62.17,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Fixed Swaps\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"January 2026 - December 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 5. Derivative Instruments\"],\"source_quote\":\"January 2026 - December 2026 | Fixed Swaps - WTI | 55,000 | Bbls/day | 62.17\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-01\",\"settle_end\":\"2026-12\",\"volume_as_printed\":33000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":60.0,\"sub_floor_price\":null,\"ceiling_price\":69.38,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Collars\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"January 2026 - December 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 5. Derivative Instruments\"],\"source_quote\":\"January 2026 - December 2026 | Collars - WTI | 33,000 | Bbls/day | 60.00 | 69.38\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-12\",\"volume_as_printed\":19000,\"volume_basis\":\"per_day\",\"swap_price\":64.52,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Fixed Swaps\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"January 2027 - December 2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 5. Derivative Instruments\"],\"source_quote\":\"January 2027 - December 2027 | Fixed Swaps - WTI | 19,000 | Bbls/day | 64.52\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011Ch5F6PoJ2i2rBwv5CLpD5",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 47144,
+   "output_tokens": 2348,
+   "output_tokens_details": {
+    "thinking_tokens": 388
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 1
+}

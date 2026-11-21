@@ -1,0 +1,47 @@
+{
+ "accession": "0001841666-26-000053",
+ "created_utc": "2026-11-20T23:49:59Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "579afd0faa5583b5fe1c9240c5a23b070fc19340f1e506910959ec19da7fe968",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2026-06-30\",\"labeller_notes\":\"No crude oil positions. Note 4 prints one position table as of June 30, 2026, and it covers only natural gas basis swaps (NYMEX Henry Hub/IF Waha, July–December 2026, 45,080 thousand MMBtu at $(1.96)). It also discloses GBP/USD foreign currency costless collars. Both are out of scope. Item 3 refers only to open natural gas derivatives. Crude oil appears elsewhere only in aggregate: realized and unrealized commodity derivative gains and losses, fair values, and price sensitivity. The 'Contingent consideration arrangements' line in the derivative gain/loss table is not a position. table_as_of is the date of the natural gas position table; there is no crude table.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing never states explicitly that it has no crude oil derivatives. The conclusion rests on Note 4 listing only natural gas basis swaps and FX collars, and on Item 3 describing open derivatives as natural gas only.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 4: \\\"As of June 30, 2026, the Company had the following open natural gas financial basis swap contracts\\\" (no crude table). Item 3: \\\"As of June 30, 2026, the Company had open natural gas derivatives not designated as cash flow hedges in a liability position with a fair value of $6 million.\\\"\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF5Mut6NR5m3XWVNxhHV",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 63902,
+   "output_tokens": 945,
+   "output_tokens_details": {
+    "thinking_tokens": 448
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

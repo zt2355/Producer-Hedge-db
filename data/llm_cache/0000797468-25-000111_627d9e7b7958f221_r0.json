@@ -1,0 +1,47 @@
+{
+ "accession": "0000797468-25-000111",
+ "created_utc": "2026-11-20T23:54:47Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "627d9e7b7958f2218000fdd4e6d7ae9a882debb459682e0172ad7b6bdd90e073",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"The only crude derivative disclosure is in Note 6 under Marketing Derivatives. It covers short-duration physical and financial forward contracts of the midstream and marketing segment, not production hedges. It gives one aggregate weighted-average settlement price ($65.38 per barrel) and one aggregate net short volume ((54) MMbbl) as of June 30, 2025, with no instrument breakdown and no settlement periods. I treated this as an aggregate disclosure, partly of physical contracts, and labelled no rows. Item 3 says there were no material changes from the 2024 Form 10-K. The filing has no production hedge position table and no subsequent-event hedge disclosure.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"There is no explicit statement that Occidental has no crude hedges. The no-row conclusion rests on reading the marketing derivatives (aggregate net short volume with one weighted-average price, no settlement period) as out of scope.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 6: \\\"Occidental's marketing derivative instruments are short-duration physical and financial forward contracts. As of June 30, 2025, the weighted-average settlement price of these forward contracts was $65.38 per barrel and $2.45 per Mcf for crude oil and natural gas, respectively.\\\" Net short volumes table: \\\"Oil commodity contracts | Volume (MMbbl) | (54)\\\". No per-position crude hedge table (swaps, collars, puts) appears in the notes, MD&A, or Item 3.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF5jB2kuJxYLz5eRqzuH",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 55045,
+   "output_tokens": 859,
+   "output_tokens_details": {
+    "thinking_tokens": 317
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

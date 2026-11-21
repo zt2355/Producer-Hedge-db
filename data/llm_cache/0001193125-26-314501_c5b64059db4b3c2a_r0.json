@@ -1,0 +1,47 @@
+{
+ "accession": "0001193125-26-314501",
+ "created_utc": "2026-11-20T23:49:28Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "c5b64059db4b3c2a83eadc84c48cad73a217329ca0e8aa3252e9f71c22ba9bbd",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2026-06-30\",\"labeller_notes\":\"Crude positions are taken from the Note 20 table 'Risk Management Positions as at June 30, 2026', section 'Oil and NGL Contracts'. Oil 'Basis Contracts (1)' (oil differential swaps on Canadian condensate and WTI, 2026) are printed with fair value only, with no volume or price, so they have no rows. 'Other Financial Positions' are also not labelled. The MD&A statement that about 51.0 Mbbls/d of oil and condensate is hedged for the rest of 2026 is a summary sentence; it matches 4.0 + 46.0 + 1.0 Mbbls/d. The Item 3 sensitivity table is out of scope. There is no subsequent-event or later-dated hedge table.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2026-07\",\"settle_end\":\"2026-12\",\"volume_as_printed\":4000,\"volume_basis\":\"per_day\",\"swap_price\":61.8,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Fixed Price Contracts - WTI Fixed Price\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 20 Financial Instruments and Risk Management\"],\"source_quote\":\"Oil and NGL Contracts | Fixed Price Contracts | WTI Fixed Price | 4.0 Mbbls/d | 2026 | 61.80 | (5)\",\"notes\":\"The bare year 2026 in a 2026-06-30 filing is read as the remainder of the year. Volume is 4.0 Mbbls/d.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"three_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-07\",\"settle_end\":\"2026-12\",\"volume_as_printed\":46000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":58.35,\"sub_floor_price\":50.09,\"ceiling_price\":70.57,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"WTI Three-Way Options - Sold call / bought put / sold put\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 20 Financial Instruments and Risk Management\"],\"source_quote\":\"WTI Three-Way Options | Sold call / bought put / sold put | 46.0 Mbbls/d | 2026 | 70.57 / 58.35 / 50.09 | (27)\",\"notes\":\"Prices are printed in the order sold call / bought put / sold put. The bare year 2026 is read as the remainder of the year.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"three_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-12\",\"volume_as_printed\":12400,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":59.47,\"sub_floor_price\":50.0,\"ceiling_price\":91.0,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"WTI Three-Way Options - Sold call / bought put / sold put\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 20 Financial Instruments and Risk Management\"],\"source_quote\":\"WTI Three-Way Options | Sold call / bought put / sold put | 12.4 Mbbls/d | 2027 | 91.00 / 59.47 / 50.00 | (4)\",\"notes\":\"Prices are printed in the order sold call / bought put / sold put.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-07\",\"settle_end\":\"2026-12\",\"volume_as_printed\":1000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":56.32,\"sub_floor_price\":null,\"ceiling_price\":67.79,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"WTI Costless Collars - Sold call / bought put\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 20 Financial Instruments and Risk Management\"],\"source_quote\":\"WTI Costless Collars | Sold call / bought put | 1.0 Mbbls/d | 2026 | 67.79 / 56.32 | (1)\",\"notes\":\"Prices are printed in the order sold call / bought put. The bare year 2026 is read as the remainder of the year.\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF5Jw7vUSJGLLaqho1at",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 88908,
+   "output_tokens": 2379,
+   "output_tokens_details": {
+    "thinking_tokens": 642
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

@@ -1,0 +1,47 @@
+{
+ "accession": "0001193125-26-167076",
+ "created_utc": "2026-11-21T01:26:36Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "ae6a650e8d8d9af0c98d3b086205409aa575f8c4a372a44f9ee2bc814e755c60",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2026-03-31\",\"labeller_notes\":\"Range is mainly a gas/NGL producer; its 'oil' is mostly condensate. The Note 7 commodity derivative table as of March 31, 2026 has one oil line, a three-way collar for Apr - Sep 2026. Item 3 refers back to Note 7 and adds only the fair-value sensitivity analysis, which is not labelled. The C3 and C5 swaps are NGL positions and the swaptions and basis swaps are natural gas, so all are out of scope.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"three_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-04\",\"settle_end\":\"2026-09\",\"volume_as_printed\":5331,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":62.42,\"sub_floor_price\":52.36,\"ceiling_price\":75.18,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Three-way Collars\",\"index_as_printed\":\"\",\"settle_as_printed\":\"Apr - Sep 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 7 Derivative Activities\"],\"source_quote\":\"Oil | Apr - Sep 2026 | Three-way Collars | 5,331 bbls/day | 52.36 | 62.42 | 75.18 | (13,519)\",\"notes\":\"Strikes assigned by column: 52.36 under Sold Put, 62.42 under Floor, 75.18 under Ceiling. The table does not name the index. Item 3 says the reference price is 'generally NYMEX for natural gas and oil', so WTI (NYMEX) was entered.\",\"uncertain\":true,\"uncertain_reason\":\"The index is not printed for this row; WTI is inferred from Item 3's statement that the reference price is generally NYMEX for oil.\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCj9wakwwGLUZvdc8MJ",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 49493,
+   "output_tokens": 1136,
+   "output_tokens_details": {
+    "thinking_tokens": 460
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

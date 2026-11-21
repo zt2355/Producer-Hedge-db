@@ -1,0 +1,47 @@
+{
+ "accession": "0001070412-26-000058",
+ "created_utc": "2026-11-21T01:27:48Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "87db7a3d731d87e108949fdfd2f475b34ba07d524072e142d53f0cb320b7fefc",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"CNX is a natural gas producer. Its only derivative-position disclosures cover natural gas and NGLs, which are out of scope. These are the Note 12 notional table (Natural Gas Commodity Swaps, Natural Gas Basis Swaps, NGL Commodity Swaps), the MD&A hedging update, and the Item 3 natural gas hedged-volume table as of July 8, 2026. No crude oil or condensate derivative is printed with a volume and price. Oil/condensate appears only in revenue and sales-volume tables.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing never states explicitly that there are no crude oil derivatives. The absence is inferred because the derivative note describes hedging only of natural gas and NGL prices, and the notional and fair-value tables list only natural gas and NGL instruments.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 12: \\\"CNX enters into financial derivative instruments (over-the-counter swaps) to manage its exposure to natural gas and NGL price fluctuations.\\\" The notional table lists only Natural Gas Commodity Swaps (Bcf), Natural Gas Basis Swaps (Bcf) and NGL Commodity Swaps (Mbbls). Item 3: \\\"CNX uses fixed-price contracts, options and derivative commodity instruments (over-the-counter swaps) to minimize exposure to market price volatility in the sale of natural gas and NGLs.\\\" MD&A, Item 3 and subsequent-event disclosures were searched, and no crude oil or condensate position was found.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCpdFHcsabgaD8hveXR",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 92729,
+   "output_tokens": 872,
+   "output_tokens_details": {
+    "thinking_tokens": 311
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

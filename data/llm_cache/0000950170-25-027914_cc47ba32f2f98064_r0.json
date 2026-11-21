@@ -1,0 +1,47 @@
+{
+ "accession": "0000950170-25-027914",
+ "created_utc": "2026-11-20T23:58:52Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "cc47ba32f2f9806450c7158257d243dca1825ffa5032642cbf29f60df23c4c2b",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSqA8KEAgUGAI4AUIIdGhpbmtpbmcSDBWD58XIAJ85TXjehxoMjizEpDK5qEXYrN6aIjAjqQoB0IXGhSRRptGuvw/7Q74MsjYrIqq2XPkBEnw9sSaaGSXmfkCHI3gLiFoDglwqxQ755zaLooYCi8uE25a8x99B4/Q80z/B/bGnvhPnO+djVX+BQnc26dTEvxLPS0yamODsGa1Wrjh9BPbNnr535ApRKssGDqXe5wEbpAEI8Q2JLXZXCkVeRd9lnJIycJCo2Jpf+lX7UDkoatQFRPMNVO7kg5rvErLAJwdMX4FmfKdQjoD9uT5ww89PnQQ+uEdalCpJo/obhpxM3dnFocXiiJCddk7f+TXaK6Ft25jUYtYAFsx94+l3dhQjFykF/emfiakFfw5heHrVt+danRV2OsVnTETcpYI+1cJXWM7nzoPh/qk8pqI9RX8pK3DQIHzI9qUDnxBc1+qLpQGaoZDmtUyhWzCTCtyghChHDSM8CKpFs2HPiHPXk8fTciv+oz4Ce6ha2iebwNovYnW6m0+VF/8D6zFm/9XweThdqaa1ifHdxlr6Qj/u0Z0r7Yko0u8lyryJ4UO+5Kv2kgLBtIB06R001gvHykoG3hbO9ZZWASNpLoNcv/e6CRxdwUb8xmpEjqzRkkWVJUZXe1A/a2ttP6SxzNijfLGCl336em9pbolHf9Ml+KyrJc34ZKWWl/FWPFbPgK6AWCkcCKOCrUps/iWbsOExbJKLyMS8Y4yax56KB8t5l9llBt672cXCO7OE4hQbT19okAr1mZyF2Hnu5dBQKKnWbHkoU6xMnrSFVjv6pZE0tU4o6jAjaeVs5BWgnw4/alK0fZS/DEr6V8vdCB2qV4gqqHzKsRBJWCPazk0/jiG8c/6cZ5KexzMLmP69p91VlRDxswuOzA9i1u7N6AgCdPDDPWc/F25LmeKJ8AfDgFTRJwJdVuxWLWVa6bEAZ3e/bbDS6vDXquRnrkKj6wrbZJZWpp6ynRSlP1bbUCCKea3JOr+iujhVIYcdMWKBoFFhkzZ15EQkFgTZN2tG6V+0jIoM/96EtGjdSmuFvT7hj4M/uU8DLY99SIkl8hDP7eMgVD+7dNFmqCkgmCrCYKmgQvOLBoXPBzTBW+ODRLiXvyDdWtPJoWJQV7wFsXpSRtgFMVZ8HuAv0KMXRhausaFMie4/5l3pIcyyJeJslSK9HvYCsqvqrmH2lOs2sgDoyIgf2dEjWGsyFCCreZ0gGWuQQTZtHNN2gf6RrU95vGxekh25kqSziqASwc9bGlNm0f/IByqVaNuGzbVUKwffd0AlAmIiy99fKII7OJjK6Fhw7PaPpsgA1usVtKkLYFNmQPF4nEUv1EqqCyUoQRRh4Uie4BIA7+0o42hiYNS21HX/9Nsr5Aoa0CMFXrRTDJuXvTBFUlJhT6mWH5RQsTOVxNZ5okZYRPaJFClzUk8L0zhLZBObpfWrP9nhq5RfYuWtpPbHHbnAVN9IFY9kfBYaZi3NRJy8TXalBE/0j95YrO6TUrnX/Z0lKHPlh4EdmdOQRWj33X/el7ud3tp8LaYivJ42wzaIRaSLIQU7RIQjam0AdiwjurNZ8J+8iv6ROw/F9dEtNNlYRyEBJrupe6rvXTqpea+sDHmT48xaDmG3g13vejU/RtMKFu9yAaJkuF8p/GwHOu/vImq+VslFBWYSo17lrkORGs9Pl3Ri8jKVq25YsDle1cZndRyerfvwZEF7CgkFN8+sTEkcDII4MskXNZrcDKCpb090EsAa1jm9pPll1RZL9uXkG3QqE/zUXAYrv4VyY4aqCCjyebEltj7EyvU68+gTbJsD7mt7arRWoAiM7VrsIhD0TXi+w1VnP8jQxal2MAJIxgIDXPurR8JlqFOnuaAoWSoDgILquXFWjk9zFh4CcWIpPo0wcWRbW7ndZr5oE+DjeGugbU1i3ktnzJajVzffaHYMs9MV9/nfwpD5PRDt3XWVrT1Vv5ZwkASzP1NAXcu0Dh9WVGCT1uU7eZz9IJPqnn2sH85/Dzd4XmduRWr6pywc6rMA+M70/U3v0mI6y+fuJYmdO0zA15ovunnb9pRomssGbR1PObHuy1kPLZRoNgtoHCqPVeU1/C1hlfpladWOz3qOYPkehJ9z1WiwfSrkKlLwhsGiOA1/WV+5nc+W1Kr1xHbkM2mv4YAsIUMDiyMCveBcc/+PKww/7hw7ONDnKomN4CZecGfBz08XQNqC9ZbfLmLpd9DAEc3pRG0XDwQWOUl3KVH77mpOMVZzoljKvAAAhMw3H5FgfY0qg9UXz6Grz9Wn0sDXcsyrir+zQqGLS1dIoclbSs0h/D/vmB6KAml4I3OGaa2YqI1UwX3U8Zkp9AvkSbRzQhVGE+FRn4Qm1Muzyi/09WvVpY4vOm8x2vlp0RhVpAZnhxROJd813tMIhEpxVSLN3SMOkX7z5KJonHXHYgPIGwjf9CrHudCRk71jVuiYHVhuwj1b7+Y9tfQoKjSLTWvN1cSkg0B8HlXNCDJ0N5MGjmUjTJiXWzFB3Zb6o2pM8SensofZMjh3dqH17WF8aAwydWp8ObYJago5Rjc0HtqJTNgGXK7jHdFCN01dtOfQIlhFFelVwZpyTc0wGAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2024-12-31\",\"labeller_notes\":\"Single crude position table in Note 25 (Risk Management Positions as at December 31, 2024), under 'Oil and NGL Contracts'. Three of the four lines are WTI fixed price swaps (2025-2027). Footnote (1) says they were executed on behalf of the purchaser of the Uinta assets and were novated to that purchaser on January 22, 2025 (Note 28). They are labelled open because they were held at period end. MD&A says that as at February 14, 2025 about 50.0 Mbbls/d of oil and condensate was hedged for the rest of the year; that sentence gives no prices, so no row was labelled from it. The Item 7A oil price sensitivity (10% change) is a sensitivity analysis and was not labelled.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2025-01\",\"settle_end\":\"2025-12\",\"volume_as_printed\":15600,\"volume_basis\":\"per_day\",\"swap_price\":66.61,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Fixed Price Contracts / WTI Fixed Price\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 25 Financial Instruments and Risk Management\"],\"source_quote\":\"Oil and NGL Contracts | Fixed Price Contracts | WTI Fixed Price (1) | 15.6 Mbbls/d | 2025 | 66.61 | (17) // footnote: The WTI and NYMEX fixed price contracts at December 31, 2024, were executed on behalf of the purchaser for the Company's previously announced Uinta divestiture and were novated to the purchaser upon close of the transaction on January 22, 2025 (see Note 28).\",\"notes\":\"Executed on behalf of the Uinta purchaser; novated to the purchaser on 2025-01-22. Printed volume is 15.6 Mbbls/d.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2026-01\",\"settle_end\":\"2026-12\",\"volume_as_printed\":17600,\"volume_basis\":\"per_day\",\"swap_price\":64.55,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Fixed Price Contracts / WTI Fixed Price\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 25 Financial Instruments and Risk Management\"],\"source_quote\":\"Oil and NGL Contracts | Fixed Price Contracts | WTI Fixed Price (1) | 17.6 Mbbls/d | 2026 | 64.55 | (11) // footnote: The WTI and NYMEX fixed price contracts at December 31, 2024, were executed on behalf of the purchaser for the Company's previously announced Uinta divestiture and were novated to the purchaser upon close of the transaction on January 22, 2025 (see Note 28).\",\"notes\":\"Executed on behalf of the Uinta purchaser; novated to the purchaser on 2025-01-22. Printed volume is 17.6 Mbbls/d.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-12\",\"volume_as_printed\":11600,\"volume_basis\":\"per_day\",\"swap_price\":63.45,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Fixed Price Contracts / WTI Fixed Price\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 25 Financial Instruments and Risk Management\"],\"source_quote\":\"Oil and NGL Contracts | Fixed Price Contracts | WTI Fixed Price (1) | 11.6 Mbbls/d | 2027 | 63.45 | (5) // footnote: The WTI and NYMEX fixed price contracts at December 31, 2024, were executed on behalf of the purchaser for the Company's previously announced Uinta divestiture and were novated to the purchaser upon close of the transaction on January 22, 2025 (see Note 28).\",\"notes\":\"Executed on behalf of the Uinta purchaser; novated to the purchaser on 2025-01-22. Printed volume is 11.6 Mbbls/d.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"three_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2025-01\",\"settle_end\":\"2025-12\",\"volume_as_printed\":48200,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":65.0,\"sub_floor_price\":50.0,\"ceiling_price\":82.31,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"WTI Three-Way Options (Sold call / bought put / sold put)\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 25 Financial Instruments and Risk Management\"],\"source_quote\":\"Oil and NGL Contracts | WTI Three-Way Options | Sold call / bought put / sold put | 48.2 Mbbls/d | 2025 | 82.31 / 65.00 / 50.00 | 12\",\"notes\":\"Prices printed in the order sold call / bought put / sold put: ceiling 82.31, floor 65.00, sub-floor 50.00. Printed volume is 48.2 Mbbls/d.\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF623qtMJ9eD5KEMCnvA",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 206844,
+   "output_tokens": 2761,
+   "output_tokens_details": {
+    "thinking_tokens": 649
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

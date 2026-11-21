@@ -1,0 +1,42 @@
+{
+ "accession": "0001163165-26-000009",
+ "created_utc": "2026-11-20T23:49:33Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "04d7929162942a9834467a728ae893bb9a946197305e7093c5440552f73605f0",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"ConocoPhillips states it is unhedged. Note 10 gives commodity derivatives only in aggregate: gross fair values, gains/losses, and a net open position table covering natural gas and power only (fixed price (15) BCF equivalent, basis (17) BCF equivalent). Item 7A gives a VaR discussion with no per-position volumes or prices. No crude oil position is printed with a volume and a price. The Surmont contingent consideration linked to WCS is an earn-out, not a hedge position.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":true,\"no_position_evidence\":\"MD&A Overview: \\\"As such, we are unhedged, remain committed to our disciplined investment framework and continually monitor market fundamentals...\\\" Note 10 net open position table lists only \\\"Natural gas and power (BCF equivalent)\\\" with fixed price (15) and basis (17). No crude oil derivative volumes or prices are disclosed.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF5LLHUZtwDZxukXJ5sv",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 220037,
+   "output_tokens": 352,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

@@ -1,0 +1,47 @@
+{
+ "accession": "0001193125-26-208143",
+ "created_utc": "2026-11-15T19:16:45Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "2f56df81056cf040247cc8e1a234b6b90ae90a462286f1a0a7c8b0f300459bb1",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSig0KEAgTGAI4AUIIdGhpbmtpbmcSDFLNee5tZy7xlee/2xoMCQwvm9JtZHrMtxDlIjDWYz6swzCOarvt9+buM/RrsPcg7fGjVzWrgoDu5DJSdlIDFRSZ15NH+zmz6tiQXckqpwx8wlKPxXuC9h6fTy5purJ3uSqnhhtCrupVehxi4P/wa5FeHl257MwCSi0TaNve6EPDS8YxSP0Tfpzj5nl9UwyxiX5zrzoyo6gxGIqTQ1TqJHbPqOfUVxCux85JPM+6/w/n0jr5L42/CFR42dvpsW2cEKB6KZ8zYn2NxK/auSk94OOs+BgBbOp/3oZ1Lo6cH8tzG4bBBmyoHY5Nryqir/nTirKFlrB6emXSqtKCc7cqs/+rxA6zw7BFauz+hlifvQZ6HifP+174G9JxaQ804spmaxo7fJGbIqdw5sYDQD0hmvLlbyCIgXON4hBDMiiavkZWAQfRUfRIxoDrUgH1xHwGmeZdGvLpzXS7tYOxJLSTc8UWUYsTcIq9H4usOR4uTJkDr6H2xELDiwHceqMmsreD0xoLtdBhVfbefriw8uwWZBWbpYvIb339gpiTHuvZsyWnD5LbW/x2vEIRin6wnxxVrV88nw/OsULyXy9JrWrSbJpBYVMD+GWMPlajvfJ509UT6L2R902Fe0xMdSlb59RB4BiUYzmbIuAt4pHA8nbK3HeSwMso37HJHh6JyTX8J/ecrrMEzdEFPIIyNcVCd5z/FY6+LVyEgWiGK/vd2rd+idoAHNayc7h6KxCfA96+HZAWRvltstRZoxSHNn6pVKP8Gob2dWpSC1o94LIFF+ZFSpLry3ZL3Yi0YyXXl/WZfnI4UdxprfX1299SDpG9fOml6pz2EwfFUwZGNzq9p7fC3TBuyehCmM/ibK+pZTul+f/fIvRWpAVmkdf3v+fhWjKoDiwMoR7sHVHbn2EV26Jwt2aW3wyl4Pia3Ee5wcAP2mWBTU5VrHLhBhpad3jjvniKANG8Wky/K96lcfmLc+riz/SBxTTTKPB+CwqW1/OhAIxuxf0aCdkLlNHOfIr6inqAcZmjOb4dow36XafFjhClTmDTPjbIxAR4acj4So4RIGiv26fgWZ8Cl9xlV/uWa678DCY5XA2U4d9c48yb9Ir/xaaKt2Z6I+AwZ4EhxRpsuesbXQYVTNk5b79X/QBJdEUKIvwrR5vVQ5uuhLBGMOBqLaQwqgoexu7fWbgAjihQlk1ff72GULaEHuubaZUizzqi6ZI4L2mK6dtnSKRmRuNkNpAH5jb+4G+OsFTO3RZTgypL/Md2QRky8AgNGQsApOU7DEwPwWElNgR7TBzMiC6k/2cUYSWArjs703vI9DPqxxDkvMhrU72sPR3cimmuJirucxcM8AvIol80BYfAEinjuZakNb9ffHzQ1UCwHn7tqmfirEge/hk8qB64+TITywaIqGHAWgDvbwKd4Nq1aa57zMRdXnaB+Mn4X8PBP3vYlZEA7FCTv8/wJTWjuUJ/U4B33rRv8Pshs3ovx180PrGxZhjQSx0RUUa8/pgcXz2SOci34V137DR5W7RVOeXdr5OzZ5nPO0zHY54L3dCZtAvcYK7uOHnQncbV0m69ncv7uMLhkK0Kk4y0fGJSySHL1DaToxssA5qeZUCqp7UG57B2BZQNNjJ1CkawNXy4M7sUlodr3EnljI8ATCp77eRIkpCoRy0r5VRBq2ZnbyQClHlvjmXY++FW2XVybcH3T3Z6U9uKIhBwG77B0TDtcx3KiKzjiD2SwWLTqLTneqbRuJtLecH9Jxog0uWrJ5zpOB4CiQDLo5D9msH2yWw3/KuvZxSwReJts8WgXCLQt123d20lDSiq4hEMJEc5hLh9inKKshWV9BsBHkPMiFPkewzXXNOFw+o90LyCArttduS86/jHCttl5dowBNE3u6ZbFRl3pK7yNKEhUE4MsI3eLhybQK4u9WQCW6VssUvMPgwf4AL7c1YzthkSgtvNi+yyVsGLKtSEsjkFeJ7RLx3QjcgJQYdPqKsr/qTy2lCFJH5w9vhbmgIpp/QvmvyDIsI43/JwAsxPFEgjw9u+tf+4pD6Ig0dTSGgGQzS8pZIP3h7kaAxBYb0/uMfcM1HWkA4+rjCqIazOeod0AlUL9jqb4moP/CTg/zts/ADbavy+ODAcW4oKIE5UCON7WRcBvKYzuM3g7WYiUbcNnL8ZlcEWxznUz9WTw922r86rjhAZnyzJA+fhdhzEuHlXwLcYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2026-03-31\",\"labeller_notes\":\"All crude positions come from the oil derivative tables in Note 3 (as of March 31, 2026). MD&A and Item 3 only refer back to Note 3 and print no positions. There is no later-dated table and no subsequent-event hedge disclosure. Natural gas swaps, collars and basis swaps are out of scope. The pending Coterra merger (expected to close May 7, 2026) gives no hedge positions.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"three_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-04\",\"settle_end\":\"2026-12\",\"volume_as_printed\":108698,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":59.59,\"sub_floor_price\":49.51,\"ceiling_price\":71.22,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Three-Way Price Collars\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"Q2-Q4 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 3 Derivative Financial Instruments\"],\"source_quote\":\"Three-Way Price Collars | Q2-Q4 2026 | 108,698 | 49.51 | 59.59 | 71.22\",\"notes\":\"Index taken from the intro paragraph: the first table settles against the average of the prompt month NYMEX WTI futures price.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"three_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-12\",\"volume_as_printed\":37397,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":55.78,\"sub_floor_price\":45.78,\"ceiling_price\":71.89,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Three-Way Price Collars\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"Q1-Q4 2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 3 Derivative Financial Instruments\"],\"source_quote\":\"Three-Way Price Collars | Q1-Q4 2027 | 37,397 | 45.78 | 55.78 | 71.89\",\"notes\":\"Index taken from the intro paragraph: the first table settles against the average of the prompt month NYMEX WTI futures price.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"basis_swap\",\"index\":\"WTI_MIDLAND\",\"settle_start\":\"2026-04\",\"settle_end\":\"2026-12\",\"volume_as_printed\":46000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":1.1,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Oil Basis Swaps\",\"index_as_printed\":\"Midland Sweet\",\"settle_as_printed\":\"Q2-Q4 2026\",\"index_reference\":\"WTI\",\"source_locations\":[\"Note 3 Derivative Financial Instruments\"],\"source_quote\":\"Oil Basis Swaps | Q2-Q4 2026 | Midland Sweet | 46,000 | 1.10\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"basis_swap\",\"index\":\"WTI_BRENT\",\"settle_start\":\"2026-04\",\"settle_end\":\"2026-12\",\"volume_as_printed\":8625,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":-5.61,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Oil Basis Swaps\",\"index_as_printed\":\"WTI/Brent\",\"settle_as_printed\":\"Q2-Q4 2026\",\"index_reference\":\"WTI\",\"source_locations\":[\"Note 3 Derivative Financial Instruments\"],\"source_quote\":\"Oil Basis Swaps | Q2-Q4 2026 | WTI/Brent | 8,625 | (5.61)\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"roll_swap\",\"index\":\"NYMEX_ROLL\",\"settle_start\":\"2026-04\",\"settle_end\":\"2026-12\",\"volume_as_printed\":86051,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":1.24,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Oil Basis Swaps\",\"index_as_printed\":\"NYMEX Roll\",\"settle_as_printed\":\"Q2-Q4 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 3 Derivative Financial Instruments\"],\"source_quote\":\"Oil Basis Swaps | Q2-Q4 2026 | NYMEX Roll | 86,051 | 1.24\",\"notes\":\"Printed inside the Oil Basis Swaps table. Classified as roll_swap per the v2 ruling.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"basis_swap\",\"index\":\"WTI_HOUSTON\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-12\",\"volume_as_printed\":20000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":1.77,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Oil Basis Swaps\",\"index_as_printed\":\"Magellan East Houston\",\"settle_as_printed\":\"Q1-Q4 2027\",\"index_reference\":\"WTI\",\"source_locations\":[\"Note 3 Derivative Financial Instruments\"],\"source_quote\":\"Oil Basis Swaps | Q1-Q4 2027 | Magellan East Houston | 20,000 | 1.77\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"basis_swap\",\"index\":\"WTI_MIDLAND\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-12\",\"volume_as_printed\":46000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":1.0,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Oil Basis Swaps\",\"index_as_printed\":\"Midland Sweet\",\"settle_as_printed\":\"Q1-Q4 2027\",\"index_reference\":\"WTI\",\"source_locations\":[\"Note 3 Derivative Financial Instruments\"],\"source_quote\":\"Oil Basis Swaps | Q1-Q4 2027 | Midland Sweet | 46,000 | 1.00\",\"notes\":\"\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011Ch5FT3Sn87UpPo5XrVyd6",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 54486,
+   "output_tokens": 3061,
+   "output_tokens_details": {
+    "thinking_tokens": 599
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

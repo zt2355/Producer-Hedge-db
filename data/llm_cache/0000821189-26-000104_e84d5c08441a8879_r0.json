@@ -1,0 +1,47 @@
+{
+ "accession": "0000821189-26-000104",
+ "created_utc": "2026-11-15T19:15:03Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "e84d5c08441a88791a4f92c734c863d761a210348c56e1d3e79c4e32c45fc359",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS+wkKEAgTGAI4AUIIdGhpbmtpbmcSDJy/fjcQ9gOVXxoZSRoMhyDiPrnsV27rkYC6IjCYyMK1bOONkjZEAyegTViTXgXvcfas2/nz2Q9sT/rsjJqE4bcV+1CIVj/7AW+65qAqmAkHSpxojFRZfsDno1//XFk6jSCbyhA34CtileM9g2OcBzg5+dnIfNBTwH8kDXnHHu6NUYnh8zfX9IdCQYbNSukquE+efcM4U8Tah3mOPmh0AmZgN9q5ukTpGBx5do2MWWPI3vV0aJ2wXfcAhCpruXfme41zkFsris1cigjFgjmi7QaLFR0J9p1BIGg075pP+AT+5uq+iqZJ73i+e7Y1CwkebaVF3O5j2yGR4Bdn+FcxgyGRzcwc5Om9SBRcSbmKHciDFsKKrz+b9RMyt0IL256ExDovbjnkaUt1ZV9oU4A4SiWr6PunPFLKwZ8uwTTeelFji/hVFBOg3ua586uILRvCpE4deX9VRY0CoFw0PwMdHCi1TiVlCwKDs/1uFatkrSopWNv/ePfigUInzdqY98fJ/YnIfbVd6tmMk1g23TEWXQDeXejEVMxJsPlmeHR6Qt5lGcWjJG3YlKs/2lqtc7ZLQmeivVW6nSNue00NhtYCLBKH7NWpP8jiTbnUS4nujMGUz1z92ccvnC8bTxwzO+5pmS2839AmvDlD6yh/O+mk5IxxwRlpwvnXbt7I9WHILPPYXo4/Dpnhc5KSqPddF/3CtQ7AysYY2WsQt9j7MvFP4HAOJwE6+Yz1KyQ65B+xidP+fDjXMhx2rnbBb/xqGrr5JbMkN3q0HZCqO4NQ3lbJit1jADNL3d341CtcZ9DkTMMKg28qm9oUZgLOfvBiRirYA+/PA2bnwuUXJbFVToYgKdwLyFQGQpnsTFKAg/WtjAd8izCZcAADtP8+0TTma4FuTxPElSxW2thDY6udi2TuWC2y6CY8RIulgAmTYi5TKuLjcHv5gDt6arbbDBfRTP4FnwrbAv+ZJxtYwxMyW7AaOrcbH0DeKAhgCI3RMQyQeU6MLPoP8i6Qi7rn7xmryjL3HZjfeGc/YhSZSQBNB5FmF8vrX6o3Gya80/MAMMcwtS0PCb0UzVxgCuglV8v8eUKuGkwvNMHlrbWkq08E2iED+0ASzr0KZ4Yrw3ZnI/ZXGuMhibwEM5aGPCC88e7mSoaKYmQFp4OJF0f7d21GPH799jOwBLf5vVPZ2E1gEcV99+qSvynSuUOfADQO545ShYyprs38d4CAybVkbAeyYD/ylRctXMXUzY0hvV7qj9jf5X7plJATMM2XYAe06RPD7fb03wHcxGQbrE9gL4uEk85HR8Kh40D5UMCKGEkIwH5mz4CounuUIUkfOgRJRD7Ob2rFprXlp+Sw0Lqm/gR6a+ceeb5z/74g7ETzQLJ1yVEg20HMrQBYWOfx+ggdrFQKM1AGfQxDETDj2ZtzevdUc8zY6kJZIAJm/yWcbuuY7WKBfZr2TqdD4cF5PLF4Sg9L177ixRd+MJNDEM2Dby7uqO11Hh/78uY+XDBqa+ijCnxKULz/ywLyOIw4UuQ/3ORXq/iLueDWyVGpPrMsJCKP3BBvDJqtYvCZo9XaU5HwhZyYii837sNWFrDmSeQ8SKdhNfABWJmtRGscdNLolDIlp/1CCDb6mS4AGenEYa5GePjzNCscI1FXHFJDLhF8F68qciIfBTN6g8O0ZSQYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2026-03-31\",\"labeller_notes\":\"Note 9 gives a 'comprehensive summary' of financial commodity derivative contracts settled in Q1 2026 and outstanding as of March 31, 2026. It contains only natural gas swaps and collars (NYMEX Henry Hub) and NGL swaps (Mont Belvieu ethane and propane). MD&A repeats the same contracts in a later-dated table as of April 24, 2026; it has no crude lines and was not used. The Brent-linked gas sales contract is a natural gas sales agreement priced off Brent. Under the rulings it is not crude, and it carries no per-barrel volume or price. The filing has no crude oil derivative positions.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing never states explicitly that there are no crude oil derivatives. The conclusion rests on the 'comprehensive summary' tables in Note 9 and MD&A listing only natural gas and NGL contracts, and on the fair value tables showing no crude derivatives.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 9 opens the summary with: 'Presented below is a comprehensive summary of EOG's financial commodity derivative contracts settled during the three-month period ended March 31, 2026 (closed) and outstanding as of March 31, 2026.' The tables that follow list only Natural Gas Financial Price Swap Contracts, Natural Gas Collar Contracts, Ethane Financial Price Swap Contracts and Propane Financial Price Swap Contracts. The fair value table (Note 10) lists only Natural Gas Swaps, Natural Gas Collars, NGL Swaps and the Brent Linked Gas Sales Contract.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011Ch5FMEqTqy4U5Vj4eAwS8",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 52659,
+   "output_tokens": 841,
+   "output_tokens_details": {
+    "thinking_tokens": 244
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

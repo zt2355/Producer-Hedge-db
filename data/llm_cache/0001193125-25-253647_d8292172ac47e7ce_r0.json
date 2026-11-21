@@ -1,0 +1,47 @@
+{
+ "accession": "0001193125-25-253647",
+ "created_utc": "2026-11-21T01:26:28Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "d8292172ac47e7ceb55407c01cee878a673ac9dc8feb220a8b59c0d016ff1482",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS9AsKEAgUGAI4AUIIdGhpbmtpbmcSDAZInS/CWsbKw8O4SBoMmY1NzVrGLb78RnBtIjCZlEIFVFMD1Q4Vuu1HgnRHw6FEYfQeM6G+Ngdzmwt+mAuPXpXhzHAUJqgae1XmdkwqkQusJ1QN+tjGuF9/94z0yZtdpTj9hRYfIVWVqS+rSdkKZhvi+9lel/E5bXdKOBOY2FrOLcP5KEQKL60b+lRtXcJ/EW8vfIdjMH1XCKlkzoFOtpbJBkUd+bRJpYOrQ9oC6Tx3kxjIMf5XqGNjwZ3+UDUsqdhHMP+YENQ0f1ANC9uJOuEaoHSkUGr4RN4ijJovbRBRyzBZR1+BPimxEggr8RBP1ZJXA+vBhTqgUVoTREwosgnIx0aaF+Rr+78Y988/6i1VpwgOh+aZS+/ir72q5zQxFbcwKzlMF830ns8MsAhzX1H/CXFzLXEGSby/14Lj5llTNum6nSkk90fMOLz0H2Zu4G8tltKXywZ/ap1dKDrPpwky4jannhfIns6rmVmtmB1+3ooF7+ATeey/vdVd/9eMqBLw4ujyhJE2tKlXg9e7PPexUyOh0yTLxjjzfKbm5oGAug1n+r2b/UW0+h47st1XzdhB9mXcvqFZy3VnWFz0lNCdD/FqPt73BO0aYS5jlBUBsIiRCyMKZPpuFQ922lz12/i5FXaSotcdcvqZvwTez/QdbnnzOuf4Wtv34+bHOsMsEVhy4ROHXV2ur/qdruqsmXsAGbf9lcV41Y6vqkNZRk3cbhlj9zOwTSOwkKaUp4RT7vxkJAOROXvHiWkzLJonctTjjCakd3YzlG4eXBEEVLm07iWy6frCxSWenbOULql17KODgtAyS+vUvvmbNbm25uAKSANr8MxKTvwQHIdgXlGd5WcdvADCKc40wP7NHdzvlAQSH27+U32t5TxZ3Mq1QX8bD91h9xwJMkiva7euSHyB4TTQXgkg4a55a5lLt2mbXZfJK6FQOel3x3rYHU25VK9xIcBEhzfXqKIm+CLkBvEYBUwYoJQ4PUFDZiJn6S3id6/Zqd/VTrILI3KnNaVZCGe2mudiH/gAfDoMIB7eLW2IzrTTdqtaY2BdikYEl0UzcZRcwTlD81SIQARCqt2yL1p33LWMD5DxhaGfoIojyQQcJFwVt/Co8r+5QPUyNYf7rtLaE09wL8b1SRGaDq+1KA57xC/bL51KCGDDu83TclpRcqdkpw2mtZSxLK6yX4XCoPtLu1C/r6JJgrgrdajlQ9uiHPW9N65RgUz4pYhmPeY6OC9gjrAfqYqqhzZFHl6RQdIu1TfB7+VjwPyZGAzi/u10qLaCUYZCbgJrnEuppAWGl4yBRTO/CC/KvBaPihqp5B8lGpw8CmwF4nNEEGcr0O307YY/fxoRQ9rS8Tl++6FQLOZL0Zcwaq/iAtRMyiFYIbB6lQhAB0ST7CNb6AYR9XE0Y95LwRgljATKll8nSiumSBDuR3u/VHpCfNz94RXCUVM4YCInnBjTk7Iu7B6ODjxIlNWmemdjP8mtpqut5kYBDT0qq6h1Jae3m+y3R/yTV2s9dG6LDai9vtif5KhpVaeEXh//5jgPxtGnoWR2tycAAWljLM0P2nxEdiVg6diGGPylfsNQYPnk1UVHgI22vK8qLAN5lGIvp8x5AMNF6nsRE5iJJ/wd5WKVDTCzsmcjkB4QWNbvzCA6CVoZM0lfGmqdxNRQ38xtzOIfpHad6Q/F2d9B+rCTuqyfH033wdRVoqWDhgZUYJV+RxHC1z9Gwo1QgQAUDe+IJj/pS1PTsWD69JttsPsozD/VygT+SJVJU4L6OQ/b/0YWP+3iNA/ynRHjz14s3VaI8LHupVqfUVlEC11fAw0sAHttRW/n77vxJIGai77H9nzaecF0B0p5y1qLIfMmmnL6emKmeDxzFsvyX+N++xqHC14HlIaGq8cfBi8Eh+CbWgVU4/iljwlPENXjDaNh1Jqd72b2MdIiWQXXnWuCO80GR9YIbI1f/O0gu25CMSRtNJYlSAutGVwIPWMGOWYHWdm1rfpPROtG8JYYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-09-30\",\"labeller_notes\":\"The Note 7 position table as of September 30, 2025 lists only natural gas swaps and three-way collars for October-December 2025 through 2027. Footnote (a) describes natural gas call swaptions, and the basis swaps are natural gas only. Oil derivatives appear only in gain/loss and cash-settlement tables, which are out of scope. Nine-month 2025 non-cash fair value change for oil is '—', consistent with no open oil positions at period end. The Item 3 sensitivity table is out of scope. No crude oil position with a volume and price is printed anywhere in the filing.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"No explicit statement that there are no open crude oil derivatives at September 30, 2025. The conclusion rests on the Note 7 position table listing only natural gas, and on oil appearing only in gain/loss and settlement tables.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 7: 'The following table sets forth our commodity-based derivative volumes by year as of September 30, 2025, excluding our basis swaps which are discussed separately below.' The table lists only Natural Gas positions. The basis swaps are 'natural gas basis swap contracts'. Item 3: 'At September 30, 2025, our derivative program includes swaps, three-way collars and swaptions... These contracts expire monthly through December 2027.' No oil volumes or prices are printed. Oil derivatives appear only in the derivative fair value income and cash settlement tables.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCidG7hQUgep1V6Pzma",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 58693,
+   "output_tokens": 846,
+   "output_tokens_details": {
+    "thinking_tokens": 316
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

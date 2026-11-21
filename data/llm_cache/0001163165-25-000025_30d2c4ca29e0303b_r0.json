@@ -1,0 +1,42 @@
+{
+ "accession": "0001163165-25-000025",
+ "created_utc": "2026-11-20T23:56:30Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "30d2c4ca29e0303b67902c2d1cb86d2002336e10c77d45073aed7b49349cd05e",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"ConocoPhillips states it is unhedged. Note 10 prints commodity derivative fair values, gains and losses, and a net open-position table (Long/Short) only for natural gas and power (BCF equivalent). These are commercial/marketing derivatives, not producer hedges, and none of them is crude oil. No crude derivative position is printed with a volume and a price. The Surmont contingent consideration is linked to WCS prices and is excluded under the rulings. Item 3 refers to the 2024 10-K and prints no positions.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":true,\"no_position_evidence\":\"\\\"As such, we are unhedged, remain committed to our disciplined investment framework...\\\" (MD&A Overview). The Note 10 open-position table lists only \\\"Natural gas and power (BCF equivalent)\\\": Fixed price (15), Basis 5. No crude oil volumes or prices are printed.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF5rsF9XB6CSXYynsicm",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 68040,
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

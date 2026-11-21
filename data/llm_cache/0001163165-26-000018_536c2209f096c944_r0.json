@@ -1,0 +1,42 @@
+{
+ "accession": "0001163165-26-000018",
+ "created_utc": "2026-11-20T23:56:36Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "536c2209f096c94464da5817ff8966a0314cc242822996c001ac9dc16b955615",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"ConocoPhillips states it is unhedged (MD&A Overview). Note 7 discusses commodity derivatives (futures, forwards, swaps, options) used for marketing/trading, but only in aggregate: fair values, gains/losses, and a net open position table covering natural gas and power only (BCF equivalent). No crude oil position is printed with a volume and price. The Surmont contingent consideration is linked to WCS prices; under the rulings it is not a position. Item 3 refers to the 2025 10-K and adds no position table.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"There is no explicit statement that the company had no outstanding crude derivative contracts. The company says it is 'unhedged', but it holds commodity derivatives, which may include crude marketing derivatives, disclosed only in aggregate. The no-crude-positions conclusion is therefore partly inferred.\",\"no_crude_positions\":true,\"no_position_evidence\":\"\\\"As such, we are unhedged, remain committed to our disciplined investment framework...\\\" (MD&A Overview). Note 7 net open position table lists only \\\"Natural gas and power (BCF equivalent) | Fixed price (20) | Basis (15)\\\"; no crude oil volume-and-price positions are printed anywhere in the filing.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF5sSEX59NzCex3g3owK",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 59359,
+   "output_tokens": 453,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

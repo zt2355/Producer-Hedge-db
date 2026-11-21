@@ -1,0 +1,47 @@
+{
+ "accession": "0001193125-26-059001",
+ "created_utc": "2026-11-21T01:25:59Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "b6b52db7f6e039a8e08049cf62c8733da3ea3b4a80b99459ba4d7597108fd8b6",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"Comstock is a Haynesville natural gas producer. The only derivative position table (Note 10, as of December 31, 2025) covers natural gas swaps (116.8 Bcf at $3.51/MMBtu) and natural gas collars (167.9 Bcf, $3.50 floor / $4.35 ceiling) for 2026. A subsequent-event natural gas collar for 2027 (58.4 Bcf) is printed in Note 10 and Item 7A. All of these are natural gas and out of scope. The derivative fair-value and gain/loss tables list only 'Natural gas price derivatives'. No crude oil derivative volumes or prices are printed anywhere.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"No explicit sentence says there are no crude oil derivatives. The no-crude conclusion is inferred from all derivative disclosures (Note 10, Item 7A, MD&A, fair-value tables) referring only to natural gas.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 10: \\\"Comstock generally uses commodity price swaps, basis swaps and collars to hedge natural gas prices to manage price risk... All of Comstock's natural gas derivative financial instruments are tied to the Henry Hub-NYMEX price index. The Company had the following outstanding natural gas price derivative financial instruments at December 31, 2025\\\". MD&A: \\\"We utilize natural gas derivative financial instruments to manage our exposure to changes in prices of natural gas\\\". The balance sheet derivative table lists only \\\"Natural gas price derivatives\\\". Item 7A and Note 10 were also searched; no crude oil positions with volume and price were found.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCgTAqTGAARanW3U6cL",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 109667,
+   "output_tokens": 1007,
+   "output_tokens_details": {
+    "thinking_tokens": 418
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

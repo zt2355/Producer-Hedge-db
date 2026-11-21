@@ -1,0 +1,47 @@
+{
+ "accession": "0000821189-25-000070",
+ "created_utc": "2026-11-15T19:18:51Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "15026211c8b4d28a5cd6fc83a8d8f25e52f3fbe8fe54f0f3c6db5ad0f2686f4d",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-06-30\",\"labeller_notes\":\"EOG's Note 10 'comprehensive summary' of financial commodity derivative contracts as of June 30, 2025 lists only natural gas price swaps (NYMEX Henry Hub) and natural gas basis swaps (HSC). The MD&A has a later-dated version of the same summary as of July 31, 2025, also gas only. The MD&A also prints Encino derivative contracts assumed August 1, 2025: ethane, butane and propane swaps (NGL, out of scope) and natural gas swaps and collars. None of these are crude. The Brent Linked Gas Sales Contract is a gas sales contract priced off Brent, which is not crude under the rulings; it has only fair values and no per-position crude volume or price. The crude price sensitivity sentence in MD&A is a sensitivity analysis and is not labelled.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing has no explicit sentence stating that there are no crude oil derivatives. The no-crude conclusion rests on the 'comprehensive summary' tables (Note 10 as of June 30, 2025; MD&A as of July 31, 2025), which list only natural gas contracts.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 10: \\\"Presented below is a comprehensive summary of EOG's financial commodity derivative contracts settled during the six-month period ended June 30, 2025 (closed) and outstanding as of June 30, 2025.\\\" The tables that follow cover only Natural Gas Financial Price Swap Contracts and Natural Gas Basis Swap Contracts; no crude oil contracts are listed. The Encino assumed contracts (as of August 1, 2025) are NGL (ethane, butane, propane) and natural gas only.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011Ch5Fe9QkVEvG29JUL7UgA",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 63187,
+   "output_tokens": 955,
+   "output_tokens_details": {
+    "thinking_tokens": 338
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 1
+}

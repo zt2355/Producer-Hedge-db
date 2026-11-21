@@ -1,0 +1,42 @@
+{
+ "accession": "0001104659-26-013386",
+ "created_utc": "2026-11-21T01:30:59Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "64f7942b73f6999b45f76e80bf3e205bbbf7ba36ba9d6a6c2048817aa1b0512a",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "text": "{\"table_as_of\":\"2025-12-31\",\"labeller_notes\":\"Note 11 position tables as of December 31, 2025 list only natural gas instruments: fixed price swaps (Henry Hub, TETCO M2), a NYMEX to TETCO M2 basis swap, Henry Hub collars, and the VPP call/embedded put. No crude oil positions are printed. MD&A states Martica's oil swaps all expired during Q1 2025 and Martica had no derivatives at year end. Oil is mentioned only in aggregate (percent of production hedged, fair values), without any per-position volume and price.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 11 lists only Natural Gas under each commodity heading (fixed price swaps, basis swaps, collars, call option/embedded put). \\\"During the three months ended March 31, 2025, all of Martica's derivative contracts expired. As of December 31, 2025, Martica had no derivative instruments.\\\"\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFD4tTUAGcnhmQEN3cje",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 262804,
+   "output_tokens": 355,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

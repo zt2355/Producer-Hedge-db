@@ -1,0 +1,47 @@
+{
+ "accession": "0001628280-24-047546",
+ "created_utc": "2026-11-21T01:33:23Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "39b7aed02854eec61e6e2cbae2728b1635d7f10443122a5b3f1f3244ede82891",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"BKV's derivative position tables in Note 5 (as of September 30, 2024) cover only natural gas (NYMEX Henry Hub swaps, collars, call options and basis swaps) and NGL swaps (ethane, isobutane, normal butane, propane, natural gasoline, quoted in gallons). These are out of scope. The Devon Barnett earnout, with WTI thresholds of $50 to $65/Bbl, is contingent consideration, not a hedge position. The MD&A realized-price table shows the oil price including derivatives equal to the price excluding derivatives in all periods, which is consistent with having no oil hedges.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing has no explicit statement that there are no crude oil derivatives. The conclusion rests on the derivative disclosures describing only natural gas and NGL hedging, and on the oil realized price being unchanged by derivatives.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 5: \\\"The Company may utilize derivative contracts in connection with its natural gas and NGL operations to provide an economic hedge of the Company's exposure to commodity price risk associated with anticipated future natural gas and NGL production.\\\" Item 3: \\\"we enter into financial derivative instruments for a portion of our natural gas and NGL production when management believes that favorable future prices can be secured.\\\" The position tables list only natural gas commodity derivatives, natural gas basis derivatives and NGL commodity derivatives. Oil realized price including derivatives (68.91) equals the price excluding derivatives (68.91).\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFDFBCLGssw9uTuK14qs",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 76793,
+   "output_tokens": 958,
+   "output_tokens_details": {
+    "thinking_tokens": 403
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

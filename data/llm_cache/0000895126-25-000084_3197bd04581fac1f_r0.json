@@ -1,0 +1,47 @@
+{
+ "accession": "0000895126-25-000084",
+ "created_utc": "2026-11-21T01:27:22Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "3197bd04581fac1f4d98df3b12b62978b8fc8ed8c99b13171a42ddbc25e99d86",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"Expand Energy has crude oil derivatives at 2025-06-30, but only in aggregate. Note 11's notional-volume/fair-value table shows Oil (MMBbls) three-way collars with notional volume 1 and fair value $5 million (2 and $4 million at 2024-12-31). It prints no strikes and no settlement periods. Item 3 gives only the oil derivative fair value (net asset of $5 million) and a 10% price sensitivity (about $2 million). Under the protocol these are fair-value and sensitivity disclosures without per-position volume and price, so no rows are labelled. Natural gas and NGL derivatives are out of scope.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 11 prints only notional volume and fair value for oil: \\\"Oil (MMBbls): | Three-way collars | 1 | 5 | 2 | 4\\\". Item 3: \\\"As of June 30, 2025, the fair value of our oil derivatives was a net asset of $5 million\\\". No crude position table with prices appears in Note 11, MD&A, Item 3, or any subsequent-event disclosure.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCneVe2McA7AAPYLQ6g",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 58218,
+   "output_tokens": 893,
+   "output_tokens_details": {
+    "thinking_tokens": 470
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

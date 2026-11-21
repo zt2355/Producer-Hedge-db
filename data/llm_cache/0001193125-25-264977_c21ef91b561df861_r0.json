@@ -1,0 +1,47 @@
+{
+ "accession": "0001193125-25-264977",
+ "created_utc": "2026-11-20T23:59:01Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "c21ef91b561df86143dc57c2d14753dbd9a9ee133fce1f635a859c0230dcbeaa",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQShQsKEAgUGAI4AUIIdGhpbmtpbmcSDMB1PT5AtwiCIAeumRoMLawcgA/jiz1Wf9eSIjBCKKPjDPHrBqIfgXoP4ZnptGrGB6yalIzVzXg+WTtMCEB7cv0P2DKgjYbq6zgjwVEqogrz2RyczOgiTrkYdccZcUB+JDhzgAn/Tdl5hVfat3Zn5LLAXlWVvd4HmCfLe8tkbximTtWdVFjctfxubpxnAc+fm2zl7fcNyFPtV7crMWenNrMdbkduY5G4Pot6yNMUfIE/efEzB4+FhR4gPnylJ8cMEIjxFVHhmzbWaux8M4mz038p3V/Ix8pNFFUAgX99GaZ3nMIHmsmbmH00GKM+5kPW5XI5tcV6xeLVLSQRDDDUgrX1PajHkGNVq36smDuQ6lnRwTmeyNSRNXhPYNWlqHHAPq+FQgelfp8WzZFeZjXmVRyeFkZC69y46SC09NxavqtKLYLZBkTmDGT9fspw1/QjdzKjK+yK260j/l6vJzdaniHGLh6T+75WEzzVHZyG6ESX2E5/a8dr8VDWhL4IkSbaHcXAQn0OIE50JLdgUEGQvsgA7SNStwS4mf44/yWbFLBSKyTrjE+i9iPmgHSVN4kUUQ9+ydja+ps3O104r+Qk7UyyP0Ft55VDy+zqSS9t5o9hP1J51JY/1NkoqnTzNL9EE+Ll1eE2vWRUcDYchZe4dO3CAW5nX58KV6LiHnM8hgwBf//F7uvejGB6wkMHWuH5N1vwgr8u1PbGtBD5lVh7Ldch00NSC7sgE8GvMUnxSz9UHP4zAF05spw2BmDntg+sSXVDrlLWX3yu11mSNk9fMdwhY1YC8SD32RTm61SVNGU2DANSdErgycAATkUF35/UAIAzj2N9eZ0u/JADFFeE/1dq4IbyVAFXJNWg/tFWUeIOzahUDspELCSq2F0P/r/kdkdzt5PhY+NqvxKxV57pM2+mC3P+rtfWbIA1AMDWZh8F4OlXE6UUsPOAfxF26zDtIh24FYSTe4jiVPh/GOG14FuiwO3BC7XDxDPe3nATyE1uQ61VbeV+dsaKD+kXCLYabQkWGr62U98SpD/Ygjc2uOK4ICYla02A3egmMYvhq5zIc+q8cwCyzKeJAI74hw87HayLpP51BiQvOqBih+48onvBlsDegNTdPFrAltjWCNs+scYJLAFmiHjWTGSWLHSeT9KBJRW3krkF5eI+aDahcCbCpF+0I1HQ1lF5+aBk8r0DXpEIRs7vw0PFFDdboNc/Lv+ehX+OSbxYuPvDsDx2iEottFNySJO6KcNe9qlajH5JHz7erQZl4bUzr8hg7KOSWme5+aUksubDnFTTf5K4039289Dn5Wba6n3i5uYPW4tB5otrT0kb4kZ3eWbNBs7k3y4F2tx1Rpptn0m9JFk61se9vJEJUeI5b1oLCb9cFFbAlblykDrHeAa/A7PMW5qbIpDuycL8QlUxmWOJcTLuk6S1CzGzVXOS1k9tQ+lE9XV7LuUC/oQ0ydCJPDNMkEJkvjXH383ex3lNQLuiVADJMY0zU9Xb+MvaDw1DG7oq40wrT1LSXFqbqvccyNhXuU6R4AC5vko/7vVk1P+IztK5+qdfQXRzM56KQIoseXMun9TnB0x/cH/sTon+qQxnl8gbDbriMAlwrSw0n7HYTYbbkN316nLITn0Odspd8qlwBlUS+GkCjHThExft/yrdh37VMFTJOHy6goMsas/zAQbTGCaZarQOY0oVOBw6BAxhxHR406qhEQ3vrrxOvoXVtUYg3Gvvel+ErCqvE7qoLRz3sIm6sJPZICbP/2Rm7WCs6FQGqd2ne5oq13uRpdNiseWIaQoHATbGlHwN0g0ReeOwmLU1OvU9yTofl9GIiR7QKFjRFWiieBLtF8ej+h7wrv2Ewe8YAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-09-30\",\"labeller_notes\":\"Crude positions come only from the Note 19 table 'Risk Management Positions as at September 30, 2025' (WTI Three-Way Options, two lines). Propane Fixed Price is NGL and is excluded. Natural gas positions are excluded. MD&A Company Outlook says about 50.0 Mbbls/d of oil and condensate is hedged for the remainder of the year; it gives no prices, so it adds no row. No subsequent-event hedge disclosures and no later-dated table.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"three_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2025-10\",\"settle_end\":\"2025-12\",\"volume_as_printed\":50000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":65.0,\"sub_floor_price\":50.0,\"ceiling_price\":76.57,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"WTI Three-Way Options (Sold call / bought put / sold put)\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 19 Financial Instruments and Risk Management\"],\"source_quote\":\"WTI Three-Way Options | Sold call / bought put / sold put | 50.0 Mbbls/d | 2025 | 76.57 / 65.00 / 50.00 | 17\",\"notes\":\"Bare year 2025 in a 2025-09-30 filing is read as the remaining months, Oct-Dec 2025. Fair value $17 million.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"three_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-01\",\"settle_end\":\"2026-12\",\"volume_as_printed\":28600,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":61.3,\"sub_floor_price\":51.08,\"ceiling_price\":71.44,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"WTI Three-Way Options (Sold call / bought put / sold put)\",\"index_as_printed\":\"WTI\",\"settle_as_printed\":\"2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 19 Financial Instruments and Risk Management\"],\"source_quote\":\"WTI Three-Way Options | Sold call / bought put / sold put | 28.6 Mbbls/d | 2026 | 71.44 / 61.30 / 51.08 | 17\",\"notes\":\"Fair value $17 million.\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF63Yjj2JBnZdJbDqjTw",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 88429,
+   "output_tokens": 1351,
+   "output_tokens_details": {
+    "thinking_tokens": 405
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

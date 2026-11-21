@@ -1,0 +1,47 @@
+{
+ "accession": "0001104659-26-051530",
+ "created_utc": "2026-11-21T01:31:10Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "0cec185a78aae6276d1bdd7ba3d200fbdad53f42593f8774ec4c444520b9778d",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2026-03-31\",\"labeller_notes\":\"Note 11 (Derivative Instruments) prints position tables as of March 31, 2026 for fixed price swaps, basis swaps, short calls, collars and three-way collars. Every line is Natural Gas (Henry Hub, Dom South, TETCO M2, TCO), except one Propane swap (Mont Belvieu Propane-OPIS TET). Propane is an NGL, so it is out of scope. No oil or condensate line appears in any table. MD&A and Item 3 discuss hedging only in aggregate (percent of production hedged, fair values, sensitivity) and point back to Note 11. Martica had no derivative instruments as of March 31, 2026. There is no subsequent-events disclosure of new positions and no later-dated table.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"No sentence states that the Company has no crude oil derivatives. The conclusion rests on the Note 11 position tables listing only natural gas and propane lines.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Searched Note 11 (Derivative Instruments), MD&A 'Hedge Position', Item 3 and the notes for subsequent events. The Note 11 tables list only natural gas (fixed price swaps, basis swaps, short calls, collars, three-way collars) and one propane fixed price swap ('April-June 2026 | Mont Belvieu Propane-OPIS TET | 1,500 Bbl/day | 33.26 /Bbl'). Note 11 also states: 'As of March 31, 2026, Martica had no derivative instruments.' No crude oil position with a volume and price is printed.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFD5HxqtCW3ohPzVRkC9",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 114813,
+   "output_tokens": 894,
+   "output_tokens_details": {
+    "thinking_tokens": 321
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

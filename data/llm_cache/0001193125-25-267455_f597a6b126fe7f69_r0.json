@@ -1,0 +1,47 @@
+{
+ "accession": "0001193125-25-267455",
+ "created_utc": "2026-11-21T01:33:13Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "f597a6b126fe7f699ce2e8d15a66369a2d55a7e6ea8643dbb5db432e73eb3c0d",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSoAgKEAgUGAI4AUIIdGhpbmtpbmcSDADhAIh2w57bWAw/lBoMWxdM4jXeJ65s+AxaIjDp45zg8AaLkCU5HWBCOya+/Ve/nukKWlcgAEIgTN9RxWprbz1Af5DkfkBZJriMLZoqvQdw3N2c4LSkTeC/2hL/MCAlPaiBa5A57x4vWKQCVEm4KYK+XIWrgJVlmzZ4bxjgBV8SNvStZ9xKLJyjNJJ8lH4PJSmaBHKJczZEWxmzwhqBWQti8hjjx6I6ATYVv+rgboz+SE8pp/uGH0FvDa66BsNkY0vk8GMlC/yWwO7t73KhiS2gSBMaHmrxRqtHhSkI8jqjb0MTSpf1wq54CJ7lwX/rtb5/ZL+o2TyrGVA9NFCOflzueyiQMpTffGxv2qa67PPTPVcTclsgidAf4px0nV5Q3p7aCFkMWQ2g+Ky2N/ykZtGtb3ZCpX0ZNb34fzuk1AwoMQWHRsQYD38IPfWRyLJZ/TNryTCQH8UUKoHp4WuksgSh5IWJf0s1h3Sz5wha5/IkWt7EciIXpWE5kLrCyctb1p21UY7iCWyFaA0OGsC/NyHgSTLS9wMpmLEgIUkuyttdoaYffRZyJ3sAvYh11WPfe5K/FLs2BcxZWZjH0EY/K20pEdxS4VmaJFYUYDHPg+GKvXoL80VH2KnGOdPHWoWqN3q8qy7HGWSf4rrRdc3BHKF7MXB4BTFxD7RQtfmgfmEc/rX5FEfoQtWczjC8d2lcMZ6MiSBNvbrEdMpoRDMjzeIAq1mwEES0QcpCmfEH50Azj8YHSraioPaxCcvmM9BQsf3+7SYN5hcS3MuV5eCdCB7jjxIrSeUv5KiIfvJHuUNK09Y+JwUw1hroCfGyyrtccGsEnSy4ZUaOpJHg/rP403uPlPdSm3xXolOfko+9yrCuLcWO4/H4fO+uOrvNhbcOYxq70kDyybjsL45dw6rvxze2vX1lvetDLN+8V6g5OilXRCmqYiieQu89VSHzaK2oh8TkXZlI8xt3IX3SAt1fF5whDB0yPqgof15D7dOyBj1v0wVIw4hMmsqGFYoyOnPK8VHR45RQgONaTlsI0nzyKMHpjaIUiiNZZj16ErO0EBpgI7yXG/3G7nE1YsQG3CnXJJo+QLxhsjs9+p0orp+53KquYinIRTMDidYXD5vJgUiPBVmd58b0KnpPWB9UgycSKPQi09SYjMhXkI5jDYa8oyJmcaG+tFCT8QF0G/l9CrHB0koMOFB0BUvtApggnxiqv3A0oHTBo1JW+lxvkvtIP78KnnU1ATAc9jtUzAhlo6B3cNXtZjcUoUH+L6IVyr4eDsz02LV8235SQXrf3eN8DkhUztCWgGqIWadbUmm2akBkN3bdKl/s5UJlQcv77wbYe/0+hkmmyH9PJ44VgQkz3yL/+V1O6dF00G7kr70YAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-09-30\",\"labeller_notes\":\"The only crude position table is in Note 5 (Financial Instruments), stated as of September 30, 2025. The table is described as 'contracted average daily volumes', so volumes are per day even though the column unit reads only '(Bbls)'. Natural gas swap rows were excluded. Item 3 refers to the 2024 Annual Report and contains no position table. There are no hedge-related subsequent events.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2025-10\",\"settle_end\":\"2025-12\",\"volume_as_printed\":23967,\"volume_basis\":\"per_day\",\"swap_price\":71.01,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Swap Contracts\",\"index_as_printed\":\"NYMEX WTI CMA\",\"settle_as_printed\":\"October 2025 – December 2025\",\"index_reference\":\"\",\"source_locations\":[\"Note 5 Financial Instruments\"],\"source_quote\":\"Swap Contracts | Crude oil: | (Bbls) | (per Bbl) | October 2025 – December 2025 | NYMEX WTI CMA | 23,967 | 71.01\",\"notes\":\"Volume is a contracted average daily volume per the introductory sentence.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2026-01\",\"settle_end\":\"2026-12\",\"volume_as_printed\":8197,\"volume_basis\":\"per_day\",\"swap_price\":65.51,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Swap Contracts\",\"index_as_printed\":\"NYMEX WTI CMA\",\"settle_as_printed\":\"January 2026 – December 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 5 Financial Instruments\"],\"source_quote\":\"Swap Contracts | Crude oil: | (Bbls) | (per Bbl) | January 2026 – December 2026 | NYMEX WTI CMA | 8,197 | 65.51\",\"notes\":\"Volume is a contracted average daily volume per the introductory sentence.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-01\",\"settle_end\":\"2026-12\",\"volume_as_printed\":11000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":60.45,\"sub_floor_price\":null,\"ceiling_price\":68.5,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Two-Way Collar Contracts\",\"index_as_printed\":\"NYMEX WTI CMA\",\"settle_as_printed\":\"January 2026 – December 2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 5 Financial Instruments\"],\"source_quote\":\"Two-Way Collar Contracts | Crude oil: | (Bbls) | (per Bbl) | (per Bbl) | January 2026 – December 2026 | NYMEX WTI CMA | 11,000 | 60.45 | 68.50\",\"notes\":\"Costless collars (no net premium). Volume is a contracted average daily volume per the introductory sentence.\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFDEJ3oQvYwqrqUw22s8",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 73794,
+   "output_tokens": 1483,
+   "output_tokens_details": {
+    "thinking_tokens": 235
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

@@ -1,0 +1,47 @@
+{
+ "accession": "0000033213-25-000049",
+ "created_utc": "2026-11-21T01:26:10Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "b3cf5eaa530f31b1d2383f6708b456510c14517c485c70ad2bad9040078ff2e4",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSqAsKEAgUGAI4AUIIdGhpbmtpbmcSDNEZEKB8szCUMwyZ5hoMhLtPcqHUTdT1J4crIjAJ0qeL1Cv8h0zqbawmCezJPrzUdImedbyjPscHVA5tPzlofwQpIyOo72uweBItCJAqxQr97pkjl6+9DhnuDHWGzTFCDPYEMsVJEV4zPkvqzhFkF/JZ5kU9dyxBHUEkBS9sJylG+0FEWqXJY/c8u+MbMgvbwt75H8fAg2byCPP7cDC0d1GDjac8Yuo/xDtIrSSw8TI2S/Tb4wrQKlkbYlUnbr4UVt0VsqW+/D+Bmjzb7LH2ni1d6O1pH0bGBIc9BmfTrrSR3Uwpa1l5xwHTFnlViHVLpPw6DMEeZVUx53McV70FXvdpnsNQWvWMthMAIFlFt6K8qy8qQc6AwNFAyylIcK0oubBqmwXFHyI55CDO1UR0JNUgsTNiQW+lYXBtu5Osx6QLX9FwSkNcG8ffXBlbucUVZOFIAD16CowW5hjjPN9MKzqqOwxULlwTrrJSmJnShCijMVRlLgKUiSQq4IgioU/himxZwRA+X/n44elKEBnhWhsRDRTOEC9wyDPqpTNR2K4BBy7D4X9E6hpl4kIzXz3WJyu1GmoJXndehSXn1vk8Wfh9NKB5NO4GKjCM1+EamCofzmWbkIFjvdvyliWFlQyw0ALprkAG/WZAt4zhILF5nzKFmzXntN/fHTbPZHsPMivpu8xVX5f+QN8V7LYb4G+wWADvsBjIksJ6ttTunY9iiz9eZgV25/yyB9uZzSozEg25GDh4AyX1n4z9oR3PkYZf+M9JRiIIcawgvQH95hI0d/jN7mgz2ZJYZem2pDDIHp/l0ymPgB/yNDZu291QnEi8YH0RDzDlSLsTKQtHX/txG5IWU0EHuhHz9vpcBaYhKZQkqkoMhpmNZNfhJvmB014CchywpyGprznSctilYkR1Zb0/cdknmAhewMBRSe/Pgeq+warpX4UFEEDoeMOVZ74RfDWcfJJucD+gW2mRz76o5sd4b17P3jVv/wcsa+Dmn7JtXtPava1aWB4Bl4yE4xcKdvGwbzv1ev0ugSX8wogS9XoR0U1S/gJJK/5f4TVAdXGaNezuNKRjTMLF1ey9/4lzlYorBbP9tjSpaGql75yIES+tRcs10H0RqQSxObW4icC/9PiBYaMsikfMGA+cPdn74XwC3VOe37DYLJ7YyJfwcEfFxNz1zL+iGVLuceaDUuxI8nXR2+dKmQ5DMb32DVuYgYQgt/JCiWoukh8+hQSEdE3MzzfynmTzorxUN9hUGKdsGt8CizFP45kU38IQP5Bmozu6l3ub9iznGEqWFhN5+3xhfPxlQIAqp8fyiYWcVKqOp1q/QpUn7ENqn+HaaQwC0H6mABogfa1ETTZPxuWfmTV9knJDVZDp0UjHgpRYe5bEKkqu3R7YKjutmQeoKDTLoUFW0VC8K5OrA0pyGK4HbS2nTk3yIxW91YPwKZNolMfKpJMM8DzopPBjoMKI8Cm55Pcyo/W5N6x7PjDMODIZqF9A9p8Al4T9qsPzmalBIEnpup5BQSPMs96c/9daOZPYpU6EBwsqKXS6tmJlyiXqafNFHdu6uIU+y+xqO/4aVoqqzAiESNjfeJCaA2yN1h5m/WpTjmluPM1P/GK8rc4gshoJW5WsVET6TGg+7KF/bKdkwVunh8oO9b9n9IFKSxwd4EoBRjGZgGbrqH4PlkKlZuL928zkEpaBLUwtt1pLUpGbWr3Bd0Gp4pnGrYPeUDookbZkBpvL2xQUKGyy8CkT01BQVcaRc7oCniDvjNcSrEKjRzJ5PatAQa+/uNLiRTo40h4AqGJJI5nN7iS4cWNFKzZnva0FiGMMBRuCLozTY0AmyvoaqJR1YEiyLJcktXtKI1UWMmnuK7smlnmO1ObDpQz+cWVHcHMekaZRkkzKhyDldeqM3xgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"EQT is a natural gas producer. The only position table in the filing is the MD&A 'Commodity Risk Management' table of NYMEX natural gas hedges (swaps, short calls, long puts in MMDth, $/Dth), stated as of October 15, 2025. It is out of scope, so table_as_of is left blank. Note 4 gives aggregate hedged volumes for natural gas (1,068 Bcf) and NGLs (5,114 Mbbl) only. Oil appears only as sales volumes and prices in the realized price reconciliation, which is not a hedge disclosure. Basis and liquids swaps are mentioned only in aggregate fair-value terms, with no per-position volume and price. No crude oil derivative positions are printed.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing has no explicit statement that there are no crude oil derivatives. The conclusion is inferred from Note 4 and Item 3, which describe hedging of natural gas and NGLs only and list hedged volumes only for natural gas and NGLs.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 4: \\\"The Company uses derivative commodity instruments to hedge its cash flows from sales of produced natural gas and NGLs.\\\" and \\\"the Company hedged portions of its expected sales of production and portions of its basis exposure covering approximately 1,068 billion cubic feet (Bcf) of natural gas and 5,114 thousand barrels (Mbbl) of NGLs as of September 30, 2025\\\". Item 3: \\\"Our primary market risk exposure is the volatility of future prices for natural gas and NGLs.\\\" The only position table (MD&A Commodity Risk Management, as of October 15, 2025) covers NYMEX natural gas hedges only.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFChBjvNWVuhfGz66u5X",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 91196,
+   "output_tokens": 936,
+   "output_tokens_details": {
+    "thinking_tokens": 315
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

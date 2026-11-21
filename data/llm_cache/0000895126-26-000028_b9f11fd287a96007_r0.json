@@ -1,0 +1,47 @@
+{
+ "accession": "0000895126-26-000028",
+ "created_utc": "2026-11-21T01:27:31Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "b9f11fd287a960077024a5aeec4ea4553951ce039781f0e038db90ad7354cb0a",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"The filing has no crude position table with a volume and a price. Note 11 shows only aggregate notional volumes and fair values: Oil two-way collars of 2 MMBbls with a fair value of $(2) million as of March 31, 2026. Item 3 adds a 10% oil price sensitivity of about $12 million. Fair-value tables and sensitivity analyses are out of scope, and no per-position strikes or settlement periods are printed, so no rows were labelled. Item 3 refers back to Note 11 for open positions and contains no separate position table.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing does have open oil derivatives (two-way collars, 2 MMBbls notional), but it prints only aggregate notional volume and fair value, with no prices or settlement periods. There is no explicit statement that there are no crude positions; the empty result rests on applying the rule that aggregate-only disclosures produce no rows.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 11 fair value table only: \\\"Oil (MMBbls): | Two-way collars | 2 | (2) | — | —\\\" and \\\"Three-way collars | — | — | — | 2\\\". Item 3: \\\"As of March 31, 2026, the fair value of our oil and NGL derivatives were net liabilities of $2 million and $18 million, respectively. A 10% fluctuation in forward oil prices would impact the valuation of oil derivatives by approximately $12 million.\\\" No crude position table with per-position volumes and prices appears in the notes, MD&A, Item 3, or subsequent-event disclosures.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCoBELj44bKbr1Miw2D",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 50179,
+   "output_tokens": 1033,
+   "output_tokens_details": {
+    "thinking_tokens": 476
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

@@ -1,0 +1,47 @@
+{
+ "accession": "0000895126-26-000047",
+ "created_utc": "2026-11-21T01:27:33Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "5d12c0bbd55ae4a127c60b95a19b4d0034439398b8d52e44ba9d55823f6e9bbb",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"Note 11 discloses crude oil derivatives only in aggregate, in a fair-value table with notional volumes: Oil (MMBbls) two-way collars, 1 MMBbls notional and $9 million fair value as of June 30, 2026. No per-position prices or settlement periods are printed. Item 3 gives only a sensitivity analysis (a 10% move in oil prices changes oil derivative value by about $7 million). Under the protocol, fair-value tables and sensitivity analyses are not labelled, so the filing has no crude rows. No position table with volumes and prices appears in the notes, MD&A, Item 3, or the subsequent events note (Note 15 covers only the Twin Eagle acquisition).\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":true,\"no_position_evidence\":\"No crude oil position table with volume and price is printed. The only oil derivative disclosure is aggregate: the Note 11 fair-value table shows 'Oil (MMBbls): | Two-way collars | 1 | 9' (notional volume and fair value as of June 30, 2026). Item 3 adds: 'As of June 30, 2026, the fair value of our natural gas, oil and NGL derivatives were net assets of $703 million, $9 million and $2 million, respectively.' Searched Note 11, Note 15 (Subsequent Event), MD&A, and Item 3.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCoK3tSPgtLAcwcvXbj",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 56965,
+   "output_tokens": 934,
+   "output_tokens_details": {
+    "thinking_tokens": 437
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

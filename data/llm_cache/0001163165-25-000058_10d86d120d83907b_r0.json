@@ -1,0 +1,47 @@
+{
+ "accession": "0001163165-25-000058",
+ "created_utc": "2026-11-20T23:56:39Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "10d86d120d83907b91a62d4648dc3bbcbeac7fda3aad42620d0a64d03d1f7950",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"ConocoPhillips states in MD&A that it is unhedged. Note 10 discloses commodity derivatives only in aggregate: balance-sheet fair values, gains and losses, and a net open-position table. That table lists only natural gas and power, as fixed price (24) BCF and basis (22) BCF at 2025-09-30. No crude oil volume-and-price position table is printed anywhere. The Surmont contingent consideration is linked to WCS pricing; it is an earn-out, not a hedge position, so it is excluded. Item 3 refers to the 2024 10-K and prints no positions.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":true,\"no_position_evidence\":\"MD&A Overview: \\\"As such, we are unhedged, remain committed to our disciplined investment framework and continually monitor market fundamentals...\\\" Note 10 net exposures table (\\\"The table below summarizes our net exposures resulting from outstanding commodity derivative contracts\\\") lists only \\\"Natural gas and power (BCF equivalent)\\\" with Fixed price (24) and Basis (22) at September 30, 2025; no crude oil positions with volume and price are disclosed.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF5sQBzDehNsC9YSJ4Mc",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 78378,
+   "output_tokens": 772,
+   "output_tokens_details": {
+    "thinking_tokens": 346
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

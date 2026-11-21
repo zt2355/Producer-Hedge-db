@@ -1,0 +1,47 @@
+{
+ "accession": "0000895126-25-000098",
+ "created_utc": "2026-11-21T01:27:24Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "9794b170d45c1f9efd6236d2e1664de19bd4eb0376e98cd71117da53a6f59c3b",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"Expand Energy discloses crude oil derivatives only in aggregate. Note 11's fair-value table lists 'Oil (MMBbls): Three-way collars' with a notional volume of 1 MMBbls and a fair value of $3 million as of September 30, 2025 (2 MMBbls / $4 million at December 31, 2024). No settlement period and no strike prices are printed. Item 3 gives only fair-value totals and a 10% price sensitivity for oil derivatives. Fair-value tables and sensitivity analyses are excluded by the protocol, and no per-position volume-and-price table for crude exists, so no rows are labelled. The natural gas and NGL derivatives are out of scope.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 11 fair-value table only: 'Oil (MMBbls): | Three-way collars | 1 | 3 | 2 | 4' (notional volume and fair value, no prices or settlement periods). Item 3: 'As of September 30, 2025, the fair value of natural gas and oil derivatives were net assets of $126 million and $3 million, respectively ... A 10% fluctuation in forward oil prices would impact the valuation of oil derivatives by approximately $1 million.' No crude position table with volumes and prices appears in the notes, MD&A, Item 3, or subsequent events.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCnjCQrAikNsNaBD9Qs",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 59397,
+   "output_tokens": 940,
+   "output_tokens_details": {
+    "thinking_tokens": 442
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

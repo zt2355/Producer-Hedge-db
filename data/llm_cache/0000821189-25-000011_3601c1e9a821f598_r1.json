@@ -1,0 +1,47 @@
+{
+ "accession": "0000821189-25-000011",
+ "created_utc": "2026-11-15T19:18:42Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "3601c1e9a821f598f05ec8f08209eb944e6e4ed7768c5033bb10a8b98bef81a7",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS0AsKEAgTGAI4AUIIdGhpbmtpbmcSDE7UgjBymCsYk222UhoMO8txZQhAER5L1eA6IjD5k2IKjRMVvsC8e4zkPJpaTf4XDpZvoMHUQeJuZNVLApgUeCGxSOozRGFysL7RhMkq7QpL/5pZs2BPi9NEdh2MDsYGLB9x3YP9R0QnG0Xuug+Y1mUHDoKbvvIoAZBv9a1QdvGCAFDdd9HQp4iECb6FHv2tT8fCtVQ3OWUoEP18fHYFdWo2ympWtyX4BOZDOAAuavQ+ugovQCS16q9lPTGU19o5eHzSFsnAefRomh/2fa5IklrookQnwec9I8YdfVjRtOKLtFtYIofGMSwBgocjelZ5wENLOhXlUTdUMMJntqaUAZFbB1UBO8WtHG8aXipez8T2yByNuBLSofAGi8/otVGK2INVH2bkPDRbXjBIgyVroulFH+BaNC6kp9HjHtpz1vrMuQ37vRPlomP4hGK5wzhtfKewtcYGxrjajBRF9ObJuwSoBQ/wX7nrs2709/8OuIPpoh+3L1rPDw48tfqZ4AB6NEHuh2sbf9aEJqoBblx4Kr2VmAznBAZzLC1yWhrHhHhLX3iuLjxaE0CcZM0VZnxLwcSKVXnHi9gHUH5ZVl4B1ZiqFYhvk9Tgoe5LfgFNvy3ebvTwUSWFiq1RgMvRThucEY+LO57H90fzp/f9LFrHTX3/GVBDxbM2nsEaUXLIVFJun6AmdBeks4szcHYnuolM2Vtbhqx8L7aYJx2ck/Jm1v4HJZqMR4JX1aXQcUizgLmrW/9vZO11hGFOYguIRGU/0O9kB2Tl8mlXqj/n55Bjiu8AoF7nM28FVnpr2sSZ4vPh+6cLtCtHvS+QJxTCzbRh9fl0jVcSVPiUc6fYZIq00TkJnzVeKTlBWrxcYwTJU7pMAllf6YHfkFpUFkIFP+Sr0F5nYenvbNO7JUMzlXadWIF3PbR/OGt3fe5vOMQX3EmUGxRLZyMxsGh9/a05Sj/Zy5DQuMCOd8l0SvbKpf90nQ4Z2C+5F8VbQYw91jnmTIXfOqWRDuoev/Tqbfu3WBVrPoC/ggVbNbJUrYttNnU94aP7mYZZvepaSrNOImzL5ug2Iqvz+1o1bj8Qhi3o5yQDNy0ZxyiK35rY2F5DxSdnqgjqTidm9/r+78SsgqV4L4WQGUkdzkgcm7uC5DhoBIYqxIjXblKvoxOCkHAR/aNktULSFHdwrOYao9HDfoIcoa0PT/ee4wkBQQILHf2QMsUomdcw/mU1RxFGNQo8ro3pcIFbuWN2d/Vs9L1nTxlY3ssES3dvwQS1pJXwnlRUvOhV5b11IMUOdVnKjXH1m3xsGB8PA/YPZwHq8cujm0qz2FH+pbU2eOxB/LOh7B3vefEcfC2HTVTQY4ptpKNPohLg+gmUv5QkDE4pjvg+RGTd7CXb4gVVSgSx2sf5TVkxmWFwGN+8GvycQOXU0cKjoANfQNsglI9NGCbdRXF102sPZJTelLzEtlWTD1OO6vR+jJoP0ARPhbjo1qdzXxa91HMG0RxWVU1xgvBBEWDHbjEx4KLFETSR6lbUGW+78wSzDYh42Gw2uFI6k6WpMqNlXr/sbWSyHhEe2n58DC+yU1NbxCN4pKIadpq+kzEZGGddjrocaBMXshZNFd6hhVsexrevU4YQfM16La6dg/huMqloT+pjQ+1rZFmUwkSrVybfLNC9CqYzKCTpZ7kYHIoI09IBUYcH3zxnYjz+w1hTrtvxMWBiaJ5EVnoOQ6ZZcTjg7blRTfoTDTlOi++GCQoe4lQiSuY3+BWeGN4x2HIxViPQ8BVH85dxLhNeztPZkCQHFHHXjTjDSnTJQB1mHG7pO0oEi+FG23oFW3HG2lTN2VbO2+DXezOicE5j38FBvCYjZ5gUK6tA8RfYvtgSi4yWNPfo2jKZMi/rV0HeeyDo2dmLj7NziBBiltPrLo54TZ1mfPqiCIBOd78nCaQGLh51cNWfdlkyGYm+SSky5dB7KyYYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2024-12-31\",\"labeller_notes\":\"Note 12 (as of December 31, 2024) and the MD&A table (as of February 21, 2025) are each described as a comprehensive summary of EOG's financial commodity derivative contracts. Both list only natural gas: NYMEX Henry Hub price swaps and Henry Hub–HSC basis swaps. The later-dated MD&A table was not used. The Brent-linked gas sales contract (10-year agreement starting 2027, 140,000–180,000 MMBtud) is a gas sales contract priced off Brent, so under the rulings it is not crude. The Note 13 fair-value table shows only natural gas swaps, natural gas basis swaps and the Brent-linked gas sales contract. The 2 MMBbl fixed-quantity crude delivery commitment for 2025 is a physical sales contract, not a derivative. No crude oil position with a volume and price is printed.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing has no explicit sentence saying EOG has no crude oil derivatives outstanding. The conclusion rests on the 'comprehensive summary' tables and the fair-value table listing only natural gas instruments and the Brent-linked gas sales contract.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 12: \\\"Presented below is a comprehensive summary of EOG's financial commodity derivative contracts settled during the year ended December 31, 2024 (closed) and remaining for 2025 and thereafter, as of December 31, 2024.\\\" The summary that follows contains only Natural Gas Financial Price Swap Contracts and Natural Gas Basis Swap Contracts. The Note 13 fair-value table lists only Natural Gas Basis Swaps, Natural Gas Swaps and the Brent Linked Gas Sales Contract. The MD&A summary as of February 21, 2025 likewise lists only natural gas swaps and basis swaps.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011Ch5FdSFFzrtmhf3LdooFb",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 164310,
+   "output_tokens": 989,
+   "output_tokens_details": {
+    "thinking_tokens": 317
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 1
+}

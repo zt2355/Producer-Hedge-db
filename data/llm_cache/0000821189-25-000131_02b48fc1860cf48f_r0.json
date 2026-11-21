@@ -1,0 +1,47 @@
+{
+ "accession": "0000821189-25-000131",
+ "created_utc": "2026-11-15T19:14:53Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "02b48fc1860cf48f48d531039d7a115db5ac464dd131de5e5586e98408159439",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS3QoKEAgTGAI4AUIIdGhpbmtpbmcSDIRe0p4HAoZzJOwxJxoMnqtqEpSsLAmAGrE1IjCfPXQQzZ9MQ1RRCYHz6LWwouOoc0j2aRP5x/C9GgzlAcorLsV5P9aXLsX1tysoBUIq+glX7ZCG9UCSWgEQoZctPMiZZ5At5Ji/Rr0JLo7Tt2TuOzsrvoStXakPo/n05wzKu2eo7E0SMrJJC/1DDQg4SKiRLp+ABh9Y/aoVVPMPTfVc2MRjLBFl/l+bPhsgXEL7ZSDBUdSSz7/IDwmQYM+5p6v4d3cQ8vn2hitimYYtzA52yyNU8Loh+SB+OfklalYlNJwyYHLkTisLeVq//j6Ol4FMcddihlykKIDiVjpw/idf9GmrAZIQNCwUiVm143yljFIsoT8S5kTGEQvlU4bgBsGMVaOpUjLBt20F+hOK5hh/1zwkLiu+zeZWECssgBIS6BEeLu+Z32K72lrV70hL6eEUUlmN52kmA7HKBIrerQbeTa6/B3FdxBdWxrsYi8giuMjjoNduyUkhRJYnYZoxc4L8ALdaJKZCYo/zHjY6mr/CswKktzfWlteE/SseFH5CLiHiuYycEjwpF1XP2N7LHFK9eGSzEdpoRNAT8MmP3hKsD+q7DIb/YE9L8c2G2IhVjU5BzTT0GnDIVd+Q+wqnCsumqjQcoq8YwwXcIaRymh6xqHuVvJTGE3IcabQuu15FU4zU1eh8latPLOofaTvyzjicLJgCReZtXPoAVZwHMMt2HHj1Zqitl5dPyCZRX3eK3/BVs4eXICaFwlGjqF8tZ/hpPOOzUpZH8g4G+AyChvPUNE2CpnxDeQ5qzQnwkkQwMrVHSTG/evAszvPS4c77kuCzfphVCS8T5UCHoJQzablWeBzzXL3KwYLQ2298ZmPTQ4pyeY6ziAl/7RZo8oxCH6BVd6lSzLXL5iXUKUDDxcnP4HLIgpMMBLOALvqH7R5ICeA6eOyAxuy6Er7xt1dmyUttrtPeqikEH2KP9pRhtYYvhj9XHhd+2Kx3dGkd1MDGVZiWvudwIejUEe3+aK4+eYdmmeiUHucLJZLxgO6gEYvHmgCtqxzMG2eyLv86+2Eo1cmIepgL8zJP7U7iz7NkmGTNBvtWCwbqbtP5bdIVJZHMhQxw+XpbSiGpSoA+0lZxHZE4wB7Ah28Ly8+JUtY4lyT1nmErbwRFf7FH3VyLcG0yY1jO6odh7ZIbscIHj/jSGhzvadQvkM49E/LlliKgomagsC0SNPHc+I+0julzbcWYiGgbp8B1ye/q9/ThItdUad9Zpl/iWFPgd2vhSA1hOFt2eymN5mDUMuacBztCYJt6SUOPQdH8sBB3sMI1gVHp7BTrTREnAkHd2w0qHAOJmqWRKIVZEDwNHVw1BzYCJsxeN9NncEsoAm0HMC5IFLwQkz3zuzMDf4n5T4zvS82u0xq/yWsZwM0nqNarQdJcoOsmpAF3XWwg9jq/KfGWRdg8c4Ce8cBnza6CydzhBGTgAbafV51kW7dCUpfxi2HBgFoB97piYpqsIKtZpEN/aG1iSFqfhMTcq2lXZ5tofb+yQkPJnjrtu9BdLPAgKGVELwUyWsdc6NJQE3uMdImrryxrS+wxpMi/crMTZVft+dcerbXR8vnGe4pbrsQeI23lZahSXpdDTuFnt1xE3oVi45CbSqXJzJVXGbJEB3R3dz+Ov0deKR1CGBch1JTd/zvUgiymXytYmTQCG47cRowFlbobFAkh/JNbGENhAlJJl3VE/NuTkgOyKgBW+vsvBR4BtJD/DtUwhHKrgNGuVSyrkzR2KmZIfuTuM8MwvAZlcOW4x9SD0AY5uO5RTbvWUxgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-09-30\",\"labeller_notes\":\"Note 10 gives a 'comprehensive summary' of EOG's financial commodity derivative contracts as of September 30, 2025. It lists natural gas swaps, natural gas basis swaps, natural gas collars, and ethane, butane and propane swaps; there are no crude oil lines. MD&A repeats the summary as of October 31, 2025 (a later-dated table, not labelled); it also has no crude lines. The Brent Linked Gas Sales Contract is a natural gas sales contract priced off Brent, so it is not crude and is not labelled. Ethane, butane and propane swaps are NGL and out of scope. The crude price sensitivity in MD&A is a sensitivity analysis and has no rows.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"The filing never states explicitly that EOG has no crude oil derivative positions. The conclusion rests on the 'comprehensive summary' tables (Note 10 and MD&A) containing only natural gas and NGL contracts.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 10: \\\"Presented below is a comprehensive summary of EOG's financial commodity derivative contracts settled during the nine-month period ended September 30, 2025 (closed) and outstanding as of September 30, 2025 (inclusive of the contracts assumed, via novation, from Encino).\\\" The tables that follow cover only Natural Gas Financial Price Swap, Natural Gas Basis Swap, Natural Gas Collar, Ethane, Butane and Propane Financial Price Swap Contracts. The fair value table lists only Natural Gas Swaps, Natural Gas Collars, NGL Swaps and the Brent Linked Gas Sales Contract. Searched Note 9, Note 10, MD&A 'Financial Commodity and Other Derivative Transactions', and Item 3 (which only cross-references these sections).\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011Ch5FLHKW8yutSHzf7gYfr",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 67356,
+   "output_tokens": 963,
+   "output_tokens_details": {
+    "thinking_tokens": 297
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

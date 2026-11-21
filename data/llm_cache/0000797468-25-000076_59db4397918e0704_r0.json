@@ -1,0 +1,47 @@
+{
+ "accession": "0000797468-25-000076",
+ "created_utc": "2026-11-20T23:54:39Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "59db4397918e0704392b353d35d7a90028e39209ae6aee34e4e8157a1cf77780",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSqQoKEAgUGAI4AUIIdGhpbmtpbmcSDNWYOwfJbcGBEdD3rBoMeJjG4f37XvdCKJHdIjAwd6kCQXcPbTQmkxYutzXfHki+g15I/OZVbJCIGl+ON08DcffDLbBeqWkXaiI6KW0qxgmmMa8cWYh5b+cILz3UlOuX6RAXyRX2r9+M/Btq7L8pERRZOAJgB/Yzmi6aQzlq3fKfaS0PNjshcQjhyIzds2sw/9/rA7Df9QN5MpOcJlE+NvZozgTF4euT5HOKwDlWMbu8Lm6XFAwGpbVFe3aBBbFvL04mQnAFt0+KOGZl/d3dE5e2ZgDtavdGj/L/8y467KfhtLfAuN4djC/rkWiGkNlSARdt3YoPxqf1PM27Z1lW5IwqczZrss9O15zawuZI3B8uVO9faFQibjYvvSWhO6L90jMPsr4Rha8L909zdOgydquRaH+OR2zjzR4ue2LG2C3hHGdr99C8AJFhauPXZRNUWP/qiJbC8H2fAF6i7AFnFZdiY28OafgJP/z+E7potTKx+CE0cHvASg6+WSSYreIWa+rPjc+4w1euSTZJYi/jb0lQ96HAOes5MFT+jUos/cZII6tbWCtR44mP4a4zY5qssTNxoyebkK/OaPIWcdoGSUqE0/w2ZHuZgtAt/WYxobr4qQ0Cc85lSAblTWk0+PRvv26xn7axx0ux1ZBIKNENxDDYWhMRi4YzEtM2FFdPT42JeThCCtroQOKbpYfT5GHYJ3toBE4ZQXhd1sh5zNQqHQgbci5TDo9F5Hyy3GAxTb19BXdvZ7UNvcT+3cwLqWVcUPDkuyZGQWb9BGsDXCijMyTqX9FRDufvOLhLxOA2bCwVuqOTG1tlSx5YK0puBFqqc5YuqSpRgEiV+FFWqH/uTpNniUx1a++Llgk8ZKldstHuVGsLPWEM9Ls8lHBMSevrz8dpaNelR9iT5QVtFDJq3ezaU2CQvOmCEmlKRlEmktQqaBNKdngabinjwlMZD+6Hu2fcvtIvK/MU5EBKJp0qWqbdE+6/T2VFoXKmwXdMXQPvnMBq8ZPz4w2TCr7zfsltC9w2wNEryRVWrEi67u82jyhakmjaTWr3Ih5hi3k84B6Gvge4sieJ3mbIKtH2gqHcACoFpCerMMA/npyzFxmQWC2AvYT2oaHXg38uJNUiMqliZy8YYI02/3xroFcFp/jSnI7szlNuLKtfIYvHw/zmX7ry78+yfutbUcxrI8U5Ospnq+ja/fvRlluNTPeUb1JBCcoSZ1R5hqjSH/4Sz+/GWa0ObpCOELxQGuFbDT9nJNtSUDF9speAOZLiWhJp6CSpwZ6MfAcGRKiBoQyfYi7RZm72hXGz8OwA2/dwuRTP28n1wDdO9SfI4VuJqDWZ9URyQghipS7P2VbHcHyFJ49YhC2nFlXZqfox2V3yUjY3TCIINaOvYYrcB5/XEXr5SQtqC04ebPMQEgpcP6FtnNKZSO1hi6BWaoW7NzqM0w0xVP6kAaI2wd1UCxI1rHM4u0/VTiVhn5abaF44h4fSqknw+u8Sz+BwkvZvdCri/Z7fcdpYrtR0K3J8NyFVnoAGgbga8/qdAcZtLB2l9ACrLfTQuBOpcAmIVqhaU3Ldh3zh96epqjV9fGTgcI4jPej/Q/6EzXPiulUFNQ9wZmkRX/GunAbS9LnnB97gI5mTieB1ovCq/rEZUPAabPelJ1L7JEwszoQiCHhXIjQd464hbEUkXQbE3fYn+XdG1aFnXShpC7RxTUbG9BakOug4h9P1W12Vqy8Y3IV9GAE=",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"Occidental discloses only marketing derivatives (short-duration physical and financial forward contracts, not designated as hedges) in Note 6. These appear as an aggregate net short oil volume of (62) MMbbl at March 31, 2025, with a weighted-average settlement price of $71.54/bbl. No settlement period, instrument breakdown or per-position terms are printed, so this is treated as aggregate disclosure with no rows. The Note 6 fair-value and gain/loss tables are out of scope. Item 3 refers to the 2024 Form 10-K and gives no position table.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"There is no explicit statement that the company has no crude positions. The marketing derivatives table gives an aggregate net short oil volume and a weighted-average price but no settlement period or instrument detail. Excluding it as aggregate, non-hedge marketing disclosure is a judgment call.\",\"no_crude_positions\":true,\"no_position_evidence\":\"Note 6: \\\"Occidental's marketing derivative instruments are short-duration physical and financial forward contracts. As of March 31, 2025, the weighted-average settlement price of these forward contracts was $71.54 per barrel and $2.90 per Mcf for crude oil and natural gas, respectively.\\\" and \\\"As of March 31, 2025, Occidental’s marketing derivatives are not designated as hedges.\\\" The table of net short volumes (Oil commodity contracts, Volume (MMbbl) (62)) is aggregate only, with no settlement periods or per-position prices. Item 3: \\\"there were no material changes in the information required to be provided under Item 305 of Regulation S-K included under Item 7A ... in the 2024 Form 10-K.\\\"\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF5iXJsEQmboAuE92gxR",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 48897,
+   "output_tokens": 844,
+   "output_tokens_details": {
+    "thinking_tokens": 240
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

@@ -1,0 +1,47 @@
+{
+ "accession": "0001628280-26-054162",
+ "created_utc": "2026-11-21T01:33:44Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "965973ae11e0d2afe9746b0649c5a704b908bfc0489f1dc1e6a87a8b01d18e0a",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQS8A4KEAgUGAI4AUIIdGhpbmtpbmcSDJQxn6xjchYGJ2LtNBoMYIIxFlWDYEuQfc2kIjAIBScArsHWKQhvxf0Y3uOahYtkrN48maKzPF82phuhLKVP9O+YYvzKwVwqjLroHkAqjQ5pXjdHMI/b0iFNIOeF1ouTEBCX1jQqCp9dJsLriwhFAWQ7UNRzEYtIdHIJOKttR/K/zjE7AavNrewsh75ljmgauZw8sE9GLTycoG+l5fkcJtxn62lE2zKMgm7d3eFmhcyN5EljTAdq6BpWF76V3gDyQLNeQaRFbs2nsML2g9YQZAsUHZ9oT3JI1QjeVBx3vvLDRMlU6nzyIucpXAq7uHnprls4DyNXusNl2gPCmYtfIJyEbHFG2P8HQtlRzJ2vGd5yArFlzKtSZMHUn2vBByeOTNpuGQTRc5Lkrw3o/ohsxSvUoCl/31Ic+4DvYeB5dQRjfFdxUYqTKnPbqWpaEVLMI5WfA1c65Vo8EUQ0vU6euzJM2LTuFe+5KqXSqcnt3TPaoCEGThOIE1r3UI89F39YVHUZY2NS2vdpBo1LjZnSKm+0DbvidZtpS3XqaC2FHGe62SSCE6PGM8bAk4cqdkt5AxAR9GuhMjclnNHK5xREU8EnwxgVc2PfeuTtNPfsaRTor4bat0x51d0UTyYEM/DUvevhWQSso0ZzLGunbhERR6tFeaK/3o5I/eXqD+FwFGr+Zr6fc30KXWkcjCjwCQVnm21IC509oCCPy3lMW1Ye+z595PuWLn2Qt4liWPXp80E3UvFRrXJ2XZxGyBGwUV74LA0Cea2mjaSvxEm5kgyjBsbQAXbDwS9qe9C7kvfMD4EuGvAWFplwfUBTKPJzYc3DJNchbxWTWbixnXQmB+dIt6leIX618A6BSkDLMRBmsyMGB01J68uujpyYBE1sRIHaZBb7Y8VBDv4MJSPeb04yn8sIJdkp8bAaIsHZoGhEgTW8ymFAql3xrNt7mGdP2lzya4C7H40nUvcPk9kg5+eMW0dRUDZF0NaeVXq0RrOTDBI06gXx/wjaL420iZHz73K3wIfGiPRIr8KNIywS+U13Mp3ikdk233aXa3a7cXIPnKisvOd+A1yZiXUuPQwaRZNBwMb1NFUP93SzrP+SMt+uB5gXRHjYjiY8hKD24jQWn3UKkysRhTIW7ujeBttjZi+KoDYwx5YVyhRW9hbxc9Ls4JQ1UmJfUa9GbzQPV+P6nAmcyZOOWH1+vsUnu8oyfx/07cgOIguSMe4pWfvWIA8lzrOWL9i4Sc240btLss60JpEszcwkScF4jGl83GdUQfY012EsW0IDIKTxu64HmDeCO0IChfaRudh9xYDBnyih9igLwg67EUmF5bXXuaKKTFVpcadcANAONJyutXG4uSqJlgikbxcddmT4Ww6vIeUF0iQUxRro5SVAW4GT3vkPRQwcaxZvjsnMv8kq4A0Lw+n5nMTgN7RfpHyGQzTyxRAy6zVNhqpAOJUZCTWiF+8xl8oFv0L4ISPwGcz58uuewqg7E0O6thelI99r63g13Lo4LIPRuHZ2xH9k65Mfsj52tur7CEWQY5TgKY1zuM7iZxivv2/3XkkjnZx04xwWNRjnEFBuX016QyQ0eym6TPdGoLcMYhnijq5lEZBjRUkpDiZgjB1af0bogCf2i9X22anKkizQNxUo/ou+wO10xbgoABHynOYtCmvGjIoKvuBMQ9/F+1cUpeO05sdq/r6hpyMG7S8xcTartCEK6PN6NnUfO29XhxcuTM5N77vM45wXwW1Epm8cLoWz/b0A1AI3HiFFIrGObPGXO2juTG5qgBaLzDPhFbUa6n+5ZXxivErEGyr9Tg/cMmokZKvHtudtxzFdoXjZ6b2a93b9ie/TWSB+9dYLrR0l60NPdJMe8IcdMFVGGL/L3iqbhutlGfrCLkGSDvJ0hPz+2mv0UMA2TdUkloGzRAoI4fS5tRAOMC+B4Tlr5wGJeG13FRsLFAqejDeCo0Jq0E0Ee/GeSInwnoHiW/0KxsW5rCFbG6dOx9/M+gaS3g71tWymELnyLqO6eJrxTUDOBcdrKApU1unYBOfeM5m0Ho36PMtUuXjnePl6IaW1JQ/tjQTMyQV1GpoAfOMfoutY0qibNbiCEaSG6lhllxjh/DSbvjiFc548VY0ztyk7XjX1l+U9EYJKZpz+wps4eWeJiVCHZrkRCHZ9Ef5CYdQNdyGAon1TuL1d6wtFCTu8LeaDYcwICdGGwk9j1QUOWxgpEE3TUpOtgaw/ouVRERetbC/45ViGVFvUGA8sa4eNlXcwTJdLkDNv4PbymxwYqAWYzCALMwzoArkFUcUnCagwtB+HuWaYUQKgfmvRNGTJXUv3AVMLeiGqW8IifFGkL+M8/7LOcWzg3Gqt1OWmOwOLxZVV4oaUuE6udM3elguADL0T7GbXfzD1MATGlhuERvuHViEtNWbQRVGvKSocdDhNyRrhH8sRG1TQNYFw6n1vJ0J9kBrzPcKOoa9heSLmqsBlHpB3VNhSWef/XZT83wAyrg6x2Ktw/t/mzJ064hgB",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"BKV Corp hedges only natural gas, NGLs (OPIS Mont Belvieu ethane, butanes, propane and natural gasoline, quoted in gallons) and power (power forwards, HSC gas swaps, HRCOs). The Note 6 position tables as of June 30, 2026 contain no crude oil or condensate lines. Oil appears only in production and revenue data. The Devon Barnett contingent consideration linked to WTI prices was settled in January 2025; it is not a derivative position and would be out of scope regardless.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":true,\"no_position_evidence\":\"Item 3: \\\"As of June 30, 2026, we did not enter into any trading market risk sensitive instruments, and our market risk sensitive instruments consisted entirely of non-trading instruments entered into for risk management purposes related to our natural gas and NGL production and power operations.\\\" Note 6: \\\"The Company may utilize derivative contracts in connection with its natural gas, NGL and power operations to provide an economic hedge of the Company's exposure to commodity price risk associated with anticipated future natural gas and NGL production...\\\" The Note 6 position tables list only power, natural gas, natural gas basis and NGL derivatives.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFDGnaM3hgkhLa8Tk3Wb",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 107240,
+   "output_tokens": 890,
+   "output_tokens_details": {
+    "thinking_tokens": 436
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

@@ -1,0 +1,47 @@
+{
+ "accession": "0001841666-26-000034",
+ "created_utc": "2026-11-20T23:59:21Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "6d0861131a9200e32a4f715c650a13825ee63190a9d41a1e6aa84a7133bdc927",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"The only commodity position table (Note 4) is for natural gas basis swaps: NYMEX Henry Hub/IF Waha, April–December 2026, 67,375 thousand MMBtu purchased at $(1.96). These are out of scope. The filing also discloses GBP/USD foreign currency costless collars, which are also out of scope. Item 3 describes the open commodity derivatives as natural gas derivatives only, with a fair value of $122 million. No crude oil swaps, collars, puts or other crude positions with a volume and a price are printed anywhere: not in Note 4, MD&A, Item 3, or subsequent events (which cover only debt activity). The Q1 2026 realized losses of $66 million on commodity derivatives are not broken out by commodity and carry no position terms.\",\"file_uncertain\":true,\"file_uncertain_reason\":\"No explicit statement that the Company holds no crude oil derivatives. The conclusion rests on Note 4 listing only natural gas basis swaps and on Item 3 describing the open commodity derivatives as natural gas derivatives.\",\"no_crude_positions\":true,\"no_position_evidence\":\"\\\"As of March 31, 2026, the Company had the following open natural gas financial basis swap contracts\\\" (Note 4; table lists only NYMEX Henry Hub/IF Waha basis swaps). Item 3: \\\"As of March 31, 2026, the Company had open natural gas derivatives not designated as cash flow hedges in a liability position with a fair value of $122 million.\\\" No crude oil positions are printed in the notes, MD&A, Item 3 or subsequent events.\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChF65GFq8UfggPrHqMr8S",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 53869,
+   "output_tokens": 932,
+   "output_tokens_details": {
+    "thinking_tokens": 370
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

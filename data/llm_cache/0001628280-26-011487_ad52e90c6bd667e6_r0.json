@@ -1,0 +1,47 @@
+{
+ "accession": "0001628280-26-011487",
+ "created_utc": "2026-11-21T01:27:15Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "ad52e90c6bd667e63e6d2c7f4c18160631f98c296377c15d7d8222ec91244876",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2025-12-31\",\"labeller_notes\":\"The period-end position tables in Note 12 (fixed price swaps, costless collars, basis swaps as of December 31, 2025) list only natural gas and NGL positions. The swap paragraph mentions NYMEX WTI among the indices, but the table prints no oil line, so there are no period-end crude rows. The only crude positions are two NYMEX WTI costless collars entered after period end (as of February 19, 2026). They are printed identically in Note 19 Subsequent Events and in MD&A Liquidity (Derivatives and Hedging Activities), and are labelled with subsequent_event true. The bare years 2026 and 2027 are both later than the 2025-12-31 period end, so each is read as the full calendar year. Oil derivative fair-value and settlement gains appear only in the gain/loss tables, which are not labelled.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2026-01\",\"settle_end\":\"2026-12\",\"volume_as_printed\":1125,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":55.0,\"sub_floor_price\":null,\"ceiling_price\":71.18,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":true,\"instrument_as_printed\":\"Costless Collars\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"2026\",\"index_reference\":\"\",\"source_locations\":[\"Note 19 Subsequent Events\",\"Item 7 MD&A - Derivatives and Hedging Activities\"],\"source_quote\":\"Oil | (Bbl/d) | ($/Bbl) | 2026 | Costless Collars | NYMEX WTI | 1,125 | $55.00 / $71.18\",\"notes\":\"Entered subsequent to December 31, 2025 and as of February 19, 2026.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2027-01\",\"settle_end\":\"2027-12\",\"volume_as_printed\":300,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":55.0,\"sub_floor_price\":null,\"ceiling_price\":68.0,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":true,\"instrument_as_printed\":\"Costless Collars\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"2027\",\"index_reference\":\"\",\"source_locations\":[\"Note 19 Subsequent Events\",\"Item 7 MD&A - Derivatives and Hedging Activities\"],\"source_quote\":\"Oil | (Bbl/d) | ($/Bbl) | 2027 | Costless Collars | NYMEX WTI | 300 | $55.00 / $68.00\",\"notes\":\"Entered subsequent to December 31, 2025 and as of February 19, 2026.\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChFCmURdy1HsNPazCorjP",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 147690,
+   "output_tokens": 1641,
+   "output_tokens_details": {
+    "thinking_tokens": 592
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}
