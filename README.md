@@ -103,11 +103,17 @@ are no gold labels for these companies. What is known about their rows:
   extractor used a quarterly table, NGL swaps the check mistakes for crude, swap-option prices
   left in `notes`, and the totals-only disclosures above. The check was written on six
   companies and over-reports on new ones.
-- Two label-free checks by the author are pending and will be reported here: 30 randomly drawn
-  rows compared with the filings field by field, and four filings read from scratch to see
-  whether any position table was missed ([PREREG.md](PREREG.md), Appendix N).
+- Two checks by the author, made directly against the filings with no model-written label in
+  between ([PREREG.md](PREREG.md), Appendices N and P):
+  - **Precision:** of 30 rows drawn at random from the 15 added companies, 29 were correct in
+    every field. The one miss is a swap-option price left in `notes` (DQ-11). The draw follows
+    row counts, so 21 of the 30 rows are Northern's.
+  - **Recall:** four filings (two from the measured set, two from the added companies) were
+    read from scratch and every crude position table counted, without looking at any output.
+    All four agree with the extracted rows, 38 rows in all; nothing missed, nothing extra.
 
-Until those are in, treat rows of the 15 added companies as unverified.
+These are small samples. They are also the only evidence here that does not depend on a
+model's reading of the filing.
 
 ## Files
 

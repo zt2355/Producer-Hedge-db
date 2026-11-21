@@ -600,3 +600,27 @@ Neither check changes the test result of Appendix L.
   The second figure is limited to producers with at least 20 kb/d of 2025 crude and labels
   totals-only disclosers. These are presentation changes; no model output changed.
 - Model cost: extension $52.79; project total 254 calls, $120.25.
+
+### Appendix P (2026-11-20): results of the author's checks A and B
+
+Both checks were defined in Appendix N before the extension was run. The author reported the
+results on 2026-11-20 and marked the sheets (`gold/review/check_A_precision.md`: 29 items
+marked consistent, 1 inconsistent; `check_B_recall.md`: 4 of 4 marked as agreeing).
+
+- **Check A (row precision on the 15 added companies, no model-written labels): 29 of 30 rows
+  fully correct.** The one inconsistent row (A-02, Northern Oil & Gas 10-Q 2024-09-30) is a
+  counterparty swap option whose printed price ($70.42) is in `notes` and not in `swap_price`:
+  the known weakness DQ-11. Every checked row that is a firm position was right. The sample
+  was 21 Northern, 5 Kosmos, 3 Mach, 1 Talos, so it says little about the smaller filers.
+- **Check B (recall, filings read from scratch without looking at any output): 4 of 4 filings
+  agree in row count**, with no missing and no extra row: SM Energy 10-Q 2026-06-30 (13),
+  California Resources 10-Q 2026-06-30 (18), Talos 10-K 2024-12-31 (3), Kosmos 10-K 2024-12-31
+  (4, one a subsequent event). 38 rows in all. The check compares counts by location, not
+  fields.
+- What this adds: a precision estimate on filers the pipeline had never been tuned or labelled
+  on, made directly against the filings; and the first recall evidence that does not pass
+  through a model-written label. What it does not change: four filings and thirty rows are
+  small samples, and the test result of Appendix L stands as reported.
+- Human-verified against original filings to date: 70 label rows and 11 file-level conclusions
+  (Appendix J), 30 extracted rows (check A), and complete position counts for 4 filings
+  (check B).
