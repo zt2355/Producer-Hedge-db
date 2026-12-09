@@ -655,3 +655,32 @@ for that filing whether it really has no crude position table.
 filings without XBRL break the pipeline, and what a backfill would cost per filing. Three
 filers and ten rows do not measure accuracy on old filings. The probe is not added to
 `output/hedge_positions.csv`; its output is kept in separate files.
+
+### Appendix R (2026-12-08): history probe results; state before the author's check C
+
+Run as defined in Appendix Q, at the commit that added it, with the unchanged prompt hash.
+
+- **The pipeline reads old filings.** 24 of 24 filings processed; 216 rows; no conversion
+  failure, no validation message. The 2006 plain-text filing (Pioneer) returned 16 rows.
+  Rows by year, summed over the three filers: 2006 22, 2008 38, 2010 44, 2012 24, 2014 18,
+  2016 17, 2018 28, 2020 25. Eighteen rows were flagged uncertain by the extractor.
+- **Three filings returned no rows.** Apache 2016: the filing states it had no open commodity
+  derivatives. Devon 2006: the filing states all commodity hedges had expired. Devon 2008: the
+  company held oil collars but the 10-Q prints no terms and refers to the 10-K/A (DQ-15).
+- **XBRL.** No instance for 2006 and 2008. In 2010 an instance exists but carries no usable
+  hedge detail. From 2012 on hedge facts are present, and from 2014 on the reconciliation
+  assigns facts in every filing that has rows. Unexplained facts: 5 in four filings, not yet
+  examined. The label-free check is therefore unavailable before about 2012 and untested there.
+- **Point in time.** 23 of 24 pass the acceptance-time assertion; one does not (DQ-16).
+- **Cost.** 1.68M input and 0.10M output tokens, $8.80, $0.37 per filing. Project total
+  $129.05.
+- **Check C** (`gold/review/check_C_history.md`, seed 20261208): 10 of the 60 rows from the
+  2006 and 2008 filings (3 Apache, 7 Pioneer), and the two Devon filings without rows. Pending.
+- **Company list by year** (`scripts/history_universe_draft.py`, no model calls): SIC 1311
+  filers with at least $1bn revenue in the calendar year, from XBRL frames, 2009 to 2025.
+  74 companies appear at least once; 47 are not among the current 29. In 2013, 35 qualify and
+  12 of them are in the current 29. The draft has no data before 2009, includes some
+  non-producers and subsidiaries, and misses filers with custom revenue concepts or another SIC
+  code. It is a size estimate for a backfill, not a universe.
+- **What this does not show.** Accuracy on old filings. Three filers, one quarter per two
+  years, and a ten-row check are a feasibility test.

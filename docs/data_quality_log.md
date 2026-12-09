@@ -182,3 +182,26 @@ handles it. Entries are appended, never rewritten.
 - **Handling**: none in the data. The gate was built on six companies and over-reports on new
   filers; each group above was checked against the filing text. Sold-call volume in excess of
   the put volume is not represented as a separate row.
+
+## DQ-15 · Old 10-Qs that hold hedges but do not print them (2026-12-08)
+
+- **Where**: Devon 10-Q for 2008-06-30, found in the history probe (PREREG Appendix Q).
+- **Symptom**: the filing shows a $46 million liability for oil price collars and unrealised
+  losses on them, but no volume or price. Item 3 says the terms are in the 2007 Form 10-K/A.
+  The extractor returns no rows and says so in its notes.
+- **Why it matters**: a quarterly panel built from 10-Qs alone will show gaps for filers that
+  disclosed positions once a year and referred back to the annual report. Same reading problem
+  as DQ-13: no rows, yet hedged.
+- **Handling**: none yet. A backfill must include every 10-K and 10-K/A, and the panel needs a
+  flag for "positions held, terms not printed in this filing".
+
+## DQ-16 · Acceptance after 17:30 with a same-day filing date (2026-12-08)
+
+- **Where**: Apache 10-Q for 2020-06-30, accepted 2020-07-30 18:46:27 ET, SEC filing date
+  2020-07-30. The only one of 368 filings processed so far that fails `pit.check_acceptance`.
+- **Symptom**: the assertion expects a filing accepted after 17:30 ET to carry the next business
+  day as its filing date.
+- **Root cause**: not established. The acceptance time in the header and the submissions JSON
+  agree with each other once the known offset is applied.
+- **Handling**: the acceptance time is kept as read; the filing is in the probe output only.
+  To be looked into before a backfill, since the assertion is what validates the time zone.

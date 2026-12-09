@@ -1,0 +1,42 @@
+{
+ "accession": "0001673379-16-000013",
+ "created_utc": "2026-12-09T01:30:12Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "7285641e62fb0a529666a7a3e6a80222079a6f2a9a6328c2118cac88710fe26b",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "text": "{\"table_as_of\":\"\",\"labeller_notes\":\"Apache had no open commodity derivative positions as of June 30, 2016 (Item 3). No derivative position tables, fair-value tables, or subsequent-event hedge disclosures appear in the notes, MD&A, or Item 3.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":true,\"no_position_evidence\":\"As of June 30, 2016, Apache had no open commodity derivative positions. (Item 3 – Quantitative and Qualitative Disclosures About Market Risk, Commodity Risk)\",\"positions\":[]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChqHa3RsaiVuZrJodURjN",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 73535,
+   "output_tokens": 210,
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

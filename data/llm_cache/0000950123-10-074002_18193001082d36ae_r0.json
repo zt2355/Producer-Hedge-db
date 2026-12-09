@@ -1,0 +1,47 @@
+{
+ "accession": "0000950123-10-074002",
+ "created_utc": "2026-12-09T01:32:18Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "18193001082d36ae6f60aa2cbc4adec200275e358ea4e5f4ee3e20d2d1dd9775",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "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",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2010-06-30\",\"labeller_notes\":\"Crude positions are printed only in Item 3 (Commodity Price Risk) as 2010 and 2011 Oil Price Collars stated as of June 30, 2010. MD&A calls them costless price collars, so they are two-way collars. The printed floor and ceiling ranges are not recorded; weighted average prices are used. Note 3 and Note 13 give only fair values and gain/loss amounts and were not labelled. There are no subsequent-event or later-dated position tables.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2010-07\",\"settle_end\":\"2010-12\",\"volume_as_printed\":79000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":67.47,\"sub_floor_price\":null,\"ceiling_price\":96.48,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Oil Price Collars\",\"index_as_printed\":\"\",\"settle_as_printed\":\"2010 July - December\",\"index_reference\":\"\",\"source_locations\":[\"Item 3 Quantitative and Qualitative Disclosures About Market Risk\"],\"source_quote\":\"2010 Oil Price Collars | July - December | 79,000 | 65.00 - $70.00 | 67.47 | 90.35 - $103.30 | 96.48\",\"notes\":\"Floor range 65.00-70.00 and ceiling range 90.35-103.30; weighted averages used. MD&A describes the collars as costless.\",\"uncertain\":true,\"uncertain_reason\":\"The table does not name the index. WTI is inferred from the MD&A statement that oil instruments are valued using the NYMEX West Texas Intermediate forward curve.\"},{\"instrument\":\"two_way_collar\",\"index\":\"WTI\",\"settle_start\":\"2011-01\",\"settle_end\":\"2011-12\",\"volume_as_printed\":33000,\"volume_basis\":\"per_day\",\"swap_price\":null,\"floor_price\":75.0,\"sub_floor_price\":null,\"ceiling_price\":109.0,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Oil Price Collars\",\"index_as_printed\":\"\",\"settle_as_printed\":\"2011 Total year\",\"index_reference\":\"\",\"source_locations\":[\"Item 3 Quantitative and Qualitative Disclosures About Market Risk\"],\"source_quote\":\"2011 Oil Price Collars | Total year | 33,000 | 75.00 - $75.00 | 75.00 | 105.00 - $116.10 | 109.00\",\"notes\":\"Floor range 75.00-75.00 and ceiling range 105.00-116.10; weighted averages used. MD&A describes the collars as costless.\",\"uncertain\":true,\"uncertain_reason\":\"The table does not name the index. WTI is inferred from the MD&A statement that oil instruments are valued using the NYMEX West Texas Intermediate forward curve.\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChqHide9EMDsXvyrkC3ik",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 62047,
+   "output_tokens": 1484,
+   "output_tokens_details": {
+    "thinking_tokens": 428
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}

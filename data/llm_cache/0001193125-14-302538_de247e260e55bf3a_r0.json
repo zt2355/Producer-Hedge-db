@@ -1,0 +1,47 @@
+{
+ "accession": "0001193125-14-302538",
+ "created_utc": "2026-12-09T01:30:16Z",
+ "effort": "high",
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "4bfcb775554096153b63cf5eb8a66271bf021fc6000a1047804470b7aa883fe9",
+ "request_sha256": "de247e260e55bf3a4126b26be76923e2b283ad2108ed743235be0d15ad995a62",
+ "response": {
+  "container": null,
+  "content": [
+   {
+    "signature": "CAQSlQkKEAgUGAI4AUIIdGhpbmtpbmcSDE7LP9UkU+Ie8w7fSRoMoaXKy9BNvg6Sc59mIjA8d3OUetXJLus2j0tRFplF1HTxjPHIaijxk+A4AtOF/YhNO6ELINgZ9rLJl9pjwgwqsgirEnvS3dSZ2JB4wD/fsxAgwsQEFMvV5C5lXXKCFdCsrv3bPwnPnOLmSxPqBLJIbP+c+z+dv0mXZhQepRG3w03MHx5BBrI2S8isYxMa5ANrxk61vEDgQW9m4jNdgEmXy1/x3QdpR01S81ZekQ4kolofuRkkShrboYGNl1/fYSZsve6IYQJXR/XQcFhsnY/sDA/xeGuHwNH3fQWrQbSNMRhxs+RqXDi87diUgxD1/hWJbRSZjge34ASIH9OmpyCAUBC+QDqYWwOBHTeD3XTV5boEpw7TluurhqiAyqYuqNQDVmL+P22OXKw5/z/7yR5j/cYGiWLlFyfr1rUXEWmlpjJsON672LWhgKfQJXYFAFC8DLPK7pzMkxgV9brrtqASsnebCFVN8jIbc0Vz6vkbEVRI7UUo1gnisCoBGkNXnKQbAzDuWRQ31+2wdeLh0pyB8za18Z+EUWkjxG7JVGPoEQx6ENyE7vEXzDBO09CNPiTvZsVocPshBs9hYk7uk31g93Knh4YFMOM5p0oMhJAsdG4Qvpr56bMqRvf84Z3T6LQU2/yawxbyRi3UHNUXo3BdNm4XxUkmW4N+EZ8mz3d0zbi7L1Z7GBMF+P4mvmR2v2481HIyhtYTinijJ/9pFho2A6uXHdwLDBlKo6E8JrXnYT0rOUSF2VAGia228rd3jD7/JcdtApn6yYusLK4GJNSL/hrP2ZkbVBkUCSJow4a8ANpjE6SImRgYUstyfTXIhh6iM2GAsiSdWjtWTa8qTTJMmZ9qNSZU2hDUNxpHuK9sa69RbSyA8u0zh8I2VbAwb/fVK56U0sO5XNvx7u3nDTQ95ZthDd3PBy+Vf4dqNMrgX9zVIT3y37DkTuWrPNr/QV2zXFTPQG3NK1dne+aI2jFj01vz3Ry9qEFihAJu74CuGea0aDQwkLUcE0h21dganVAwlc77P8NitsfiGT8MemaZOr4inLpom7NEx5Y+GhXZ3ahFYUdpSAyuka5dTefQLYkNc5Qw9B68kWuG39ZdXZ3psGLB6I3UJ2AlCnJx9cEJAgCV7rq6ciJcmm0PKWVkdYr6oFpw2YFjp4P5BHGmhhc/SWoGUn/266UfnRQknoVvmuBqXru0NsoA589oAcfO6RPbgNZVOkxJKNn4QSl0u6wGsTELMl/3NTQrIh/ZCJw/Gs2YDuOrOuDCGdkKVrlK8B/LC06/uF7fraj/uTMi82xIpZ4k3DrdIN0IP5b4KSbvurw3epBvxa0qUW9K/sEknLCfWT7iTJMuxKuLotgp8Z5IRubGkdAKQgJBFNJV3lNXNb6v4CdaGq9DH7g4RSlq3b6zZ0R27DmYp67VOGpNV4HdaAu46v+0/XvvDd1ADhLi6tx3yd0kRfDLvlEi3cTiptbLnREUrSjFfoQ7X6vguKWXH2tYhRbQW2WvMWJjmuZ+N9Yp4soYAQ==",
+    "thinking": "",
+    "type": "thinking"
+   },
+   {
+    "text": "{\"table_as_of\":\"2014-06-30\",\"labeller_notes\":\"Note 3 prints the crude positions as total Mbbls over the bare-year period '2014'; converted to barrels (x1,000). Item 3 gives only aggregate fair value and sensitivity for oil derivatives and refers back to Note 3; no separate positions there. The natural gas swap line is out of scope.\",\"file_uncertain\":false,\"file_uncertain_reason\":\"\",\"no_crude_positions\":false,\"no_position_evidence\":\"\",\"positions\":[{\"instrument\":\"swap\",\"index\":\"WTI\",\"settle_start\":\"2014-07\",\"settle_end\":\"2014-12\",\"volume_as_printed\":11500000,\"volume_basis\":\"total\",\"swap_price\":90.83,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Fixed-Price Swaps\",\"index_as_printed\":\"NYMEX WTI\",\"settle_as_printed\":\"2014\",\"index_reference\":\"\",\"source_locations\":[\"Note 3 Derivative Instruments and Hedging Activities\"],\"source_quote\":\"Fixed-Price Swaps | 2014 | Crude Oil | NYMEX WTI | 11,500 | — | 90.83\",\"notes\":\"Volume printed as 11,500 Mbbls total; bare year 2014 in a 2014-06-30 filing read as remaining months Jul-Dec 2014.\",\"uncertain\":false,\"uncertain_reason\":\"\"},{\"instrument\":\"swap\",\"index\":\"BRENT\",\"settle_start\":\"2014-07\",\"settle_end\":\"2014-12\",\"volume_as_printed\":11500000,\"volume_basis\":\"total\",\"swap_price\":100.05,\"floor_price\":null,\"sub_floor_price\":null,\"ceiling_price\":null,\"differential\":null,\"deferred_premium\":null,\"status\":\"open\",\"subsequent_event\":false,\"instrument_as_printed\":\"Fixed-Price Swaps\",\"index_as_printed\":\"Dated Brent\",\"settle_as_printed\":\"2014\",\"index_reference\":\"\",\"source_locations\":[\"Note 3 Derivative Instruments and Hedging Activities\"],\"source_quote\":\"Fixed-Price Swaps | 2014 | Crude Oil | Dated Brent | 11,500 | — | 100.05\",\"notes\":\"Volume printed as 11,500 Mbbls total; bare year 2014 in a 2014-06-30 filing read as remaining months Jul-Dec 2014.\",\"uncertain\":false,\"uncertain_reason\":\"\"}]}",
+    "type": "text"
+   }
+  ],
+  "diagnostics": null,
+  "id": "msg_011ChqHZoCrxdyfQ5cuR2Y4c",
+  "model": "claude-opus-5-5",
+  "role": "assistant",
+  "stop_details": null,
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 0,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "inference_geo": "global",
+   "input_tokens": 75018,
+   "output_tokens": 1156,
+   "output_tokens_details": {
+    "thinking_tokens": 285
+   },
+   "service_tier": "standard",
+   "speed": "standard"
+  }
+ },
+ "run": 0
+}
