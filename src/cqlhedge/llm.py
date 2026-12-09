@@ -74,8 +74,15 @@ def system_prompt() -> str:
 
 
 def filing_text(entry: dict) -> str:
-    """与标注者看到的同一份线性化正文（带列号）。"""
-    return "\n".join(linearize(fetch(entry["url"]).decode("utf-8", "replace"), cols=True))
+    """与标注者看到的同一份线性化正文（带列号）。
+
+    早年的纯文本申报（.txt，表格靠空格对齐）不经过 HTML 线性化：逐行原样保留、只去掉行尾空白，
+    否则列对齐会被破坏；这类文本没有 "| " 行和列号（PREREG 附录 Q）。
+    """
+    raw = fetch(entry["url"]).decode("utf-8", "replace")
+    if entry["url"].lower().endswith(".txt") and not re.search(r"<(html|table|td)\b", raw, re.I):
+        return "\n".join(line.rstrip() for line in raw.splitlines())
+    return "\n".join(linearize(raw, cols=True))
 
 
 def build_request(entry: dict, text: str) -> dict:

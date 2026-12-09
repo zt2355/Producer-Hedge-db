@@ -624,3 +624,34 @@ marked consistent, 1 inconsistent; `check_B_recall.md`: 4 of 4 marked as agreein
 - Human-verified against original filings to date: 70 label rows and 11 file-level conclusions
   (Appendix J), 30 extracted rows (check A), and complete position counts for 4 filings
   (check B).
+
+### Appendix Q (2026-12-08): history probe, defined before it is run
+
+**Why.** On 2026-12-02 Ilia Bouchouev asked how far back the data can go. The pipeline has only
+been run on filings with period ends from 2024-09-30. Before any backfill, a small probe
+measures whether the frozen pipeline (same prompt hash, same model) reads older filings at all.
+
+**What is run.** The 10-Q for the quarter ended June 30 of 2006, 2008, 2010, 2012, 2014, 2016,
+2018, and 2020 for three filers, 24 filings: Devon Energy (CIK 1090012, files throughout),
+Pioneer Natural Resources (CIK 1038357, acquired in 2024, last filing for 2024-03-31), and
+Apache Corp (CIK 6769, the registrant before APA Corp). The three were chosen before looking
+at any of these filings, for those three properties and because each was a large crude
+producer over the whole period. One of the 24 (Pioneer 2006) is a plain-text filing, not HTML;
+`llm.filing_text` passes such a file through line by line, with no column indices. That is
+the only code change to the extraction path, and it does not touch the prompt.
+
+**What is reported, per filing.** Rows returned; conversion and validation problems; rows the
+extractor flagged uncertain; whether an XBRL instance exists, and if so the reconciliation
+counts; input tokens and cost; whether the acceptance-time assertion passes. No gold labels
+exist or will be written for these filings.
+
+**Check C (author).** Ten rows are drawn uniformly without replacement (seed 20261208) from the
+rows of the 2006 and 2008 filings, ordered by CIK, period end, and position in the filing; all
+of them if there are fewer than ten. The author checks each against the original filing, field
+by field. Reported as k/10. If a 2006 or 2008 filing returns no rows, the author also confirms
+for that filing whether it really has no crude position table.
+
+**What this can and cannot show.** It shows whether old layouts, plain-text filings, and
+filings without XBRL break the pipeline, and what a backfill would cost per filing. Three
+filers and ten rows do not measure accuracy on old filings. The probe is not added to
+`output/hedge_positions.csv`; its output is kept in separate files.
