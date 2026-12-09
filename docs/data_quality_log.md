@@ -198,7 +198,7 @@ handles it. Entries are appended, never rewritten.
 ## DQ-16 · Acceptance after 17:30 with a same-day filing date (2026-12-08)
 
 - **Where**: Apache 10-Q for 2020-06-30, accepted 2020-07-30 18:46:27 ET, SEC filing date
-  2020-07-30. The only one of 368 filings processed so far that fails `pit.check_acceptance`.
+  2020-07-30. The only one of the 254 filings processed so far (230 in the database, 24 in the probe) that fails `pit.check_acceptance`.
 - **Symptom**: the assertion expects a filing accepted after 17:30 ET to carry the next business
   day as its filing date.
 - **Root cause**: not established. The acceptance time in the header and the submissions JSON
