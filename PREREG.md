@@ -684,3 +684,22 @@ Run as defined in Appendix Q, at the commit that added it, with the unchanged pr
   code. It is a size estimate for a backfill, not a universe.
 - **What this does not show.** Accuracy on old filings. Three filers, one quarter per two
   years, and a ten-row check are a feasibility test.
+
+### Appendix S (2026-12-08): result of the author's check C
+
+Defined in Appendix Q before the probe was run. Reported by the author on 2026-12-08 and marked
+in `gold/review/check_C_history.md` (10 rows marked consistent, 2 file-level items marked as
+agreed, none open).
+
+- **Rows: 10 of 10 fully correct** against the original filings (3 Apache, 7 Pioneer; 2006 and
+  2008; four of the ten from the plain-text Pioneer 2006 filing).
+- **Filings without rows: 2 of 2 confirmed.** Devon 2006 has no open crude hedge. Devon 2008
+  holds oil collars but prints no terms in the 10-Q (DQ-15); returning no rows is right under
+  the protocol.
+- What it supports: the pipeline reads the oldest layouts in the probe correctly, including a
+  filing with no HTML tables. What it does not: an accuracy figure for old filings. Ten rows
+  from two filers cannot carry that, and there is no XBRL check before about 2012 to fall
+  back on. A backfill needs its own gold sample from old filings.
+- Human-verified against original filings to date: 70 label rows and 11 file-level conclusions
+  (Appendix J), 30 extracted rows and complete counts for 4 filings (Appendix P), and 10
+  extracted rows and 2 file-level conclusions from 2006 and 2008 (this appendix).
