@@ -731,3 +731,26 @@ and are not explained away.
 **Limits.** Six filings from two companies. The spreadsheet's as-of date and sources are not
 known until its owner is asked. Output goes to `output/history_probe_10k_*.csv`, separate from
 the database; the comparison itself is kept out of the repository.
+
+### Appendix U (2026-12-11): annual-report probe results
+
+Run as defined in Appendix T, with the unchanged prompt hash.
+
+- **Extraction.** Six annual reports, 65 rows, no conversion failure, no validation message,
+  all six pass the acceptance-time assertion. Cost $5.36; project total $134.41.
+- **Each number traced to the print.** All 169 volumes and prices in the 65 rows appear in the
+  line the row cites, and all 522 numeric cells of those cited lines appear in the filing text.
+  The only cited text not found verbatim is footnote wording that the extractor shortened.
+- **Reconciliation** (four filings with usable XBRL): 109 facts assigned, 8 unexplained, in
+  three Pioneer filings. Read against the filing, none is a missing position: three are the
+  prices of a tranche that was replaced after year end and is already inside the printed
+  year-end aggregate; two are the strikes of a counterparty extension option, which the
+  extractor returned as an option row with the strikes in `notes` (DQ-11); three describe a
+  conversion during the year whose result is already inside the printed weighted averages.
+- **Comparison with the private spreadsheet.** Its convention had to be worked out from its
+  formulas, and the first attempt read its columns wrongly; the Appendix T remark about
+  "later additions" was a symptom of that misreading, not a finding. The corrected comparison
+  and its numbers are kept out of this repository until the spreadsheet's owner agrees to
+  their being described. Nothing in the comparison attributed a difference to the extraction
+  under the test set in Appendix T.
+- **Limits.** Six filings, two companies. This is not an accuracy figure for old filings.

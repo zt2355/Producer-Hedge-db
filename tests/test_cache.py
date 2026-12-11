@@ -25,4 +25,4 @@ def test_every_released_filing_has_a_cached_response():
     probe = list(csv.DictReader((ROOT / "output" / "history_probe_filings.csv").open()))
     assert len(probe) == 24 and all(0 in have.get(f["url"].split("/")[-2][:10] + "-" + f["url"].split("/")[-2][10:12]
                                                   + "-" + f["url"].split("/")[-2][12:], ()) for f in probe)
-    assert sum(len(v) for v in have.values()) == 254 + 24          # 数据库 254 次调用，历史试探 24 次（附录 Q）
+    assert sum(len(v) for v in have.values()) == 254 + 24 + 6      # 数据库 254 次，历史试探 24 次（附录 Q），年报试探 6 次（附录 T）
