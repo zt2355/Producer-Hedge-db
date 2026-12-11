@@ -703,3 +703,31 @@ agreed, none open).
 - Human-verified against original filings to date: 70 label rows and 11 file-level conclusions
   (Appendix J), 30 extracted rows and complete counts for 4 filings (Appendix P), and 10
   extracted rows and 2 file-level conclusions from 2006 and 2008 (this appendix).
+
+### Appendix T (2026-12-11): annual-report probe, defined before it is run
+
+**Why.** On 2026-12-11 the project was given, privately, a hand-compiled spreadsheet of crude
+hedge volumes by company for 2005 to 2018, as a possible cross-check for old filings. It is not
+in this repository and its numbers are not reproduced here. A first look against the Appendix R
+probe compared different things (a mid-year 10-Q against a year-end figure) and says nothing
+about accuracy.
+
+**What is run.** The frozen pipeline (same prompt hash, same model) on six annual reports:
+Pioneer for fiscal years 2008, 2012, 2014, 2016 and Devon for 2012 and 2014. For each, the
+volume hedged for the following calendar year is computed from the extracted rows with the
+convention of the figures (swaps, collars, three-way collars, puts on an outright index;
+sold calls, basis and roll swaps excluded), once from period-end rows alone and once including
+subsequent-event rows.
+
+**What is compared, and what would count as our error.** The spreadsheet's cell for that
+company and year, and the components visible in its formula. A difference is attributed to
+the extraction only if a position printed in the filing is missing from the rows or a row's
+number differs from the print. To decide that, every extracted row is checked mechanically
+(each of its numbers must appear in the cited line of the filing text), the filing's crude
+position tables are read against the rows, and where XBRL exists the reconciliation is run.
+Differences that remain are reported as differences of date or convention, with the evidence,
+and are not explained away.
+
+**Limits.** Six filings from two companies. The spreadsheet's as-of date and sources are not
+known until its owner is asked. Output goes to `output/history_probe_10k_*.csv`, separate from
+the database; the comparison itself is kept out of the repository.
