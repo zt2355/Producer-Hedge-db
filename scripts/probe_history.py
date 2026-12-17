@@ -18,6 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from cqlhedge import llm  # noqa: E402
 from cqlhedge.config import ROOT  # noqa: E402
+from cqlhedge.display import en  # noqa: E402
 from cqlhedge.edgar import acceptance_et, fetch, filings, instance_url  # noqa: E402
 from cqlhedge.pit import check_acceptance  # noqa: E402
 from cqlhedge.reconcile import reconcile  # noqa: E402
@@ -98,22 +99,22 @@ def main():
         try:
             acc = acceptance_et(f)
             check_acceptance(acc, date.fromisoformat(f["filing_date"]))
-            pit = "通过"
+            pit = "pass"
         except Exception as e:  # noqa: BLE001
-            acc, pit = None, f"失败：{type(e).__name__}: {str(e)[:60]}"
+            acc, pit = None, f"fail: {type(e).__name__}: {en(str(e))}"
         facts = xbrl_facts(f)
         if isinstance(facts, list):
             r = reconcile(facts, ex.positions, f["period_end"])
-            xb = f"有；套保事实 {len(hedge_facts(facts))}，归入 {r['assigned']}，未解释 {len(r['unexplained'])}"
+            xb = f"yes; hedge facts {len(hedge_facts(facts))}, assigned {r['assigned']}, unexplained {len(r['unexplained'])}"
         else:
-            xb = "无" if facts is None else facts
+            xb = "none" if facts is None else en(facts)
         cost = llm.cost_usd(ex.usage)
         spent += 0.0 if ex.cached else cost
         unc = sum(bool(ex.doc["positions"][i]["uncertain"]) for i in ex.rows)
         summary.append({"cik": f["cik"], "company": f["company"], "period_end": f["period_end"], "url": f["url"],
                         "format": f["url"].split(".")[-1], "accepted_et": acc.isoformat() if acc else "",
                         "acceptance_check": pit, "rows": len(ex.positions), "rows_uncertain": unc,
-                        "problems": " | ".join(ex.problems), "file_uncertain": ex.doc["file_uncertain"], "xbrl": xb,
+                        "problems": en(" | ".join(ex.problems)), "file_uncertain": ex.doc["file_uncertain"], "xbrl": xb,
                         "input_tokens": ex.usage.get("input_tokens", 0), "output_tokens": ex.usage.get("output_tokens", 0),
                         "cost_usd": round(cost, 3), "extractor_notes": ex.doc["labeller_notes"],
                         "no_position_evidence": ex.doc["no_position_evidence"]})
@@ -125,7 +126,7 @@ def main():
                      source_quote=src["source_quote"], uncertain=src["uncertain"], uncertain_reason=src["uncertain_reason"])
             rows.append(d)
         print(f"{f['company'][:22]:22} {f['period_end']} 行 {len(ex.positions):>3} 存疑 {unc:>2} 问题 {len(ex.problems)} "
-              f"时点 {pit[:2]} XBRL {xb[:34]:34} ${cost:.2f}{' 文件级存疑' if ex.doc['file_uncertain'] else ''}")
+              f"时点 {pit[:4]} XBRL {xb[:34]:34} ${cost:.2f}{' 文件级存疑' if ex.doc['file_uncertain'] else ''}")
         for p in ex.problems:
             print("     问题", p)
     for name, data in (("history_probe_filings.csv", summary), ("history_probe_positions.csv", rows)):

@@ -754,3 +754,22 @@ Run as defined in Appendix T, with the unchanged prompt hash.
   their being described. Nothing in the comparison attributed a difference to the extraction
   under the test set in Appendix T.
 - **Limits.** Six filings, two companies. This is not an accuracy figure for old filings.
+
+### Appendix V (2026-12-17): status columns of the output files in English
+
+The released CSV files carried a few status messages in Chinese, the language of the code's
+internal messages: `problems` in `output/filings.csv` and `output/filings_dev.csv` (two
+Diamondback rows, DQ-09), and `acceptance_check` and `xbrl` in the two
+`output/history_probe*_filings.csv` files. They are now written in English.
+
+- **What changed.** A display layer, `src/cqlhedge/display.py`, translates the messages when a
+  file is written. `scripts/run_window.py`, `scripts/probe_history.py` and
+  `scripts/probe_annual.py` call it. The one failed acceptance check (DQ-16) is now printed in
+  full; it used to be cut at 60 characters.
+- **What did not change.** The extraction, validation and point-in-time modules, the prompt and
+  its hash, the cached model responses, and every number. The four files were rebuilt from the
+  cache with model calls disabled, at no cost. Compared cell by cell with the previous commit,
+  the only differences are 2 `problems` cells in each of the two filings files and the
+  `acceptance_check` and `xbrl` cells of the 24 and 6 probe filings. No positions file changed.
+- **Guard.** `tests/test_display.py` fails if a status column of a released filings file
+  contains Chinese text, or if a message the display layer does not know is about to be written.

@@ -17,6 +17,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from cqlhedge import llm  # noqa: E402
 from cqlhedge.config import ROOT  # noqa: E402
+from cqlhedge.display import en  # noqa: E402
 from cqlhedge.edgar import acceptance_et, fetch, filings, instance_url  # noqa: E402
 from cqlhedge.pit import check_acceptance  # noqa: E402
 from cqlhedge.reconcile import reconcile  # noqa: E402
@@ -90,7 +91,7 @@ def main(which, unsealed):
         summary.append({"cik": f["cik"], "company": f["company"], "form": f["form"], "period_end": f["period_end"],
                         "accession": f["accession"], "url": f["url"], "accepted_et": acc.isoformat(),
                         "rows": len(ex.positions),
-                        "problems": " | ".join(ex.problems), "file_uncertain": ex.doc["file_uncertain"],
+                        "problems": en(" | ".join(ex.problems)), "file_uncertain": ex.doc["file_uncertain"],
                         "facts_assigned": r["assigned"], "facts_unexplained": len(r["unexplained"]),
                         "numbers": len(conf_all), "numbers_xbrl_confirmed": sum(conf_all),
                         "file_uncertain_reason": ex.doc["file_uncertain_reason"],

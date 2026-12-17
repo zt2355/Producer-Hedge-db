@@ -14,6 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from cqlhedge import llm  # noqa: E402
 from cqlhedge.config import ROOT  # noqa: E402
+from cqlhedge.display import en  # noqa: E402
 from cqlhedge.edgar import acceptance_et, filings  # noqa: E402
 from cqlhedge.pit import check_acceptance  # noqa: E402
 from cqlhedge.reconcile import reconcile  # noqa: E402
@@ -47,21 +48,21 @@ def main():
         try:
             acc = acceptance_et(f)
             check_acceptance(acc, date.fromisoformat(f["filing_date"]))
-            pit = "通过"
+            pit = "pass"
         except Exception as e:  # noqa: BLE001
-            acc, pit = None, f"失败：{type(e).__name__}: {str(e)[:60]}"
+            acc, pit = None, f"fail: {type(e).__name__}: {en(str(e))}"
         facts = xbrl_facts(f)
         if isinstance(facts, list):
             r = reconcile(facts, ex.positions, f["period_end"])
-            xb = f"归入 {r['assigned']}，未解释 {len(r['unexplained'])}"
+            xb = f"assigned {r['assigned']}, unexplained {len(r['unexplained'])}"
             unexplained = r["unexplained"]
         else:
-            xb, unexplained = ("无" if facts is None else facts), []
+            xb, unexplained = ("none" if facts is None else en(facts)), []
         cost = llm.cost_usd(ex.usage)
         spent += 0.0 if ex.cached else cost
         summary.append({"cik": f["cik"], "company": f["company"], "period_end": f["period_end"], "url": f["url"],
                         "accepted_et": acc.isoformat() if acc else "", "acceptance_check": pit,
-                        "rows": len(ex.positions), "problems": " | ".join(ex.problems), "xbrl": xb,
+                        "rows": len(ex.positions), "problems": en(" | ".join(ex.problems)), "xbrl": xb,
                         "table_as_of": ex.doc["table_as_of"], "cost_usd": round(cost, 3),
                         "extractor_notes": ex.doc["labeller_notes"]})
         for p, i in zip(ex.positions, ex.rows):
@@ -71,7 +72,7 @@ def main():
             d.update(company=f["company"], source_locations="; ".join(p.source_locations),
                      source_quote=src["source_quote"], uncertain=src["uncertain"], uncertain_reason=src["uncertain_reason"])
             rows.append(d)
-        print(f"{f['company'][:22]:22} FY{f['period_end'][:4]} 行 {len(ex.positions):>3} 问题 {len(ex.problems)} 时点 {pit[:2]} "
+        print(f"{f['company'][:22]:22} FY{f['period_end'][:4]} 行 {len(ex.positions):>3} 问题 {len(ex.problems)} 时点 {pit[:4]} "
               f"表截至 {ex.doc['table_as_of']} XBRL {xb} ${cost:.2f}")
         for u in unexplained:
             print("     未解释", u["concept"][:44], u["value"], u["members"][:90])
