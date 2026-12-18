@@ -773,3 +773,26 @@ Diamondback rows, DQ-09), and `acceptance_check` and `xbrl` in the two
   `acceptance_check` and `xbrl` cells of the 24 and 6 probe filings. No positions file changed.
 - **Guard.** `tests/test_display.py` fails if a status column of a released filings file
   contains Chinese text, or if a message the display layer does not know is about to be written.
+
+### Appendix W (2026-12-17): a second aggregate, total barrels by year of settlement
+
+An outside reader asked for the hedge book in total barrels, split by how far out the hedges
+settle. This adds an aggregate and a figure. No extraction was run and no position row changed.
+
+- **Rule.** Same positions as the existing aggregate (`scripts/build_database.py`): outright
+  price protection on a single price index, open at the period end, not a subsequent event,
+  original filings only. For each position, volume per day times the number of calendar days
+  from the later of its first settlement day and the day after the period end, to its last
+  settlement day, split by calendar year (`src/cqlhedge/tenor.py`). Days up to the period end
+  do not count.
+- **Buckets.** The figure stacks by the calendar year of settlement, with the fifth year from
+  the earliest and everything later in one block. The file also carries `years_ahead`, the
+  settlement year minus the year of the period end. At a December period end `years_ahead` 0 is
+  empty by construction, which is why the figure uses calendar years and not relative buckets.
+- **Checks.** A month-by-month recomputation that does not use `tenor.py` agrees to within a
+  barrel in all 31 quarter-by-year cells. At the two December period ends the next-year block
+  equals the existing 12-month average times 365 (253.7 and 267.2 million barrels). The files
+  of the existing aggregate and the first two figures were regenerated and are byte-identical.
+- **Limits.** The limits of the first figure carry over: the company list is fixed as of 2026,
+  so the series is not like-for-like across mergers; filers that disclose totals only are
+  absent. Collars with unequal put and call volumes count at the put volume (DQ-14).

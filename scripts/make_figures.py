@@ -2,6 +2,7 @@
 
 figures/hedge_book_by_instrument.png  14 家公司合计：各季度末未平仓的价格保护头寸在其后 12 个月的日均量，按工具类别堆叠
 figures/hedge_ratio_latest.png        最近一个季度末：各公司其后 12 个月的套保量 ÷ 2025 年原油产量
+figures/hedge_book_by_settlement_year.png  同一批头寸在期末之后的总桶数，按结算所在的日历年堆叠（附录 W）
 图中数字同时写入 figures/*.csv，README 里附表。用法：python3 scripts/make_figures.py
 """
 import csv
@@ -31,6 +32,8 @@ SHORT = {"OCCIDENTAL PETROLEUM CORP /DE/": "Occidental", "CONOCOPHILLIPS": "Cono
          "MACH NATURAL RESOURCES LP": "Mach", "EXPAND ENERGY Corp": "Expand", "ANTERO RESOURCES Corp": "Antero",
          "GULFPORT ENERGY CORP": "Gulfport", "RANGE RESOURCES CORP": "Range", "EQT Corp": "EQT", "BKV Corp": "BKV",
          "CNX Resources Corp": "CNX", "COMSTOCK RESOURCES INC": "Comstock"}
+YEAR_RAMP = ["#0e3d7e", "#1757ac", "#257de0", "#519ced", "#84b9f3"]   # 序数色阶：同一色相由深到浅，相邻明度差不小于 0.06
+LAST_BUCKET = 4             # 结算年份从最早一年起数，第 5 档及以后并成一档
 MIN_OIL_BPD = 20_000        # 图 2 只画 2025 年原油产量不低于 2 万桶/日的公司；气为主的公司分母太小，比例没有意义
 
 
@@ -88,6 +91,42 @@ def main():
         w.writerow(["quarter_end", *CATS, "total_kbd"])
         for i, q in enumerate(quarters):
             w.writerow([q, *(round(agg[(q, c)], 1) for c in CATS), round(bottom[i], 1)])
+
+    # 图 3：总桶数，按结算年份
+    by_year = defaultdict(float)
+    rows_y = list(csv.DictReader((ROOT / "output" / "hedge_book_by_settlement_year.csv").open()))
+    first = min(int(r["settlement_year"]) for r in rows_y)
+    for r in rows_y:
+        by_year[(r["period_end"], min(int(r["settlement_year"]) - first, LAST_BUCKET))] += float(r["hedged_bbl"]) / 1e6
+    labels = [str(first + k) for k in range(LAST_BUCKET)] + [f"{first + LAST_BUCKET} or later"]
+    fig, ax = plt.subplots(figsize=(8.2, 4.6))
+    style(ax)
+    bottom = [0.0] * len(quarters)
+    for k, (lab, col) in enumerate(zip(labels, YEAR_RAMP)):
+        vals = [by_year[(q, k)] for q in quarters]
+        ax.bar(range(len(quarters)), vals, bottom=bottom, width=0.62, color=col, edgecolor=SURFACE, linewidth=2, label=lab)
+        for i, v in enumerate(vals):
+            if v >= 24:                                  # 只给放得下的段标数
+                ax.text(i, bottom[i] + v / 2, f"{v:,.0f}", ha="center", va="center", fontsize=8,
+                        color="#ffffff" if k <= 2 else INK)
+        bottom = [b + v for b, v in zip(bottom, vals)]
+    for i, t in enumerate(bottom):
+        ax.text(i, t + max(bottom) * 0.015, f"{t:,.0f}", ha="center", va="bottom", fontsize=9, color=INK)
+    ax.set_xticks(range(len(quarters)), [f"{q[:4]} Q{(int(q[5:7]) - 1) // 3 + 1}" for q in quarters])
+    ax.yaxis.grid(True, color=GRID, linewidth=0.8)
+    ax.set_ylim(0, max(bottom) * 1.12)
+    ax.set_ylabel("million barrels", color=MUTED, fontsize=9)
+    ax.set_title(f"Crude oil price hedges open at quarter end, total barrels by year of settlement\n"
+                 f"{n_co} U.S. producers, from 10-Q/10-K filings", loc="left", fontsize=11, color=INK)
+    ax.legend(frameon=False, fontsize=9, ncols=5, loc="upper left", bbox_to_anchor=(0, -0.09), labelcolor=MUTED,
+              handlelength=1.2, columnspacing=1.4, title="settles in", title_fontsize=9, alignment="left")
+    fig.tight_layout()
+    fig.savefig(FIG / "hedge_book_by_settlement_year.png", dpi=200)
+    with (FIG / "hedge_book_by_settlement_year.csv").open("w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["quarter_end", *labels, "total_mmbbl"])
+        for i, q in enumerate(quarters):
+            w.writerow([q, *(round(by_year[(q, k)], 1) for k in range(LAST_BUCKET + 1)), round(bottom[i], 1)])
 
     # 图 2：最近一个季度末各公司的套保比例
     prod, last = production(), quarters[-1]

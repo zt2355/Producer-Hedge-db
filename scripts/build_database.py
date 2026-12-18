@@ -5,6 +5,7 @@
   output/hedge_positions.csv    一行一笔披露的头寸（14 家公司、8 个季度），按公司、接收时间、申报内顺序排列
   output/filings.csv            一行一份申报：接收时间（美东）、行数、校验问题、对账结果
   output/hedge_book_next12m.csv 一行 = 公司 × 报告期末 × 工具类别：期末未平仓的"价格保护"头寸在其后 12 个月内的日均量
+  output/hedge_book_by_settlement_year.csv 一行 = 公司 × 报告期末 × 结算年份：同一批头寸在期末之后的总桶数（附录 W）；没有量的组合不写行
 "价格保护"头寸的口径（只用于汇总表和图，数据库本身不做筛选）：
   工具为 swap / two_way_collar / premium_collar / three_way_collar / purchased_put / put_spread，
   基准为单一价格（不含 WTI–Brent 价差和 NYMEX roll），status=open，非期后事项。
@@ -21,6 +22,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from cqlhedge.config import ROOT  # noqa: E402
+from cqlhedge.tenor import barrels_by_settlement_year  # noqa: E402
 
 OUT = ROOT / "output"
 CATEGORY = {"swap": "Swaps", "two_way_collar": "Two-way collars", "premium_collar": "Two-way collars",
@@ -79,10 +81,13 @@ def main():
         if not f["form"].endswith("/A"):
             original.setdefault((f["cik"], f["period_end"]), f)
     keep = {f["accession"] for f in original.values()}
-    book = defaultdict(float)
+    book, by_year = defaultdict(float), defaultdict(float)
     for p in positions:
         if (p["accession"] in keep and p["instrument"] in CATEGORY and p["index"] in OUTRIGHT
                 and p["status"] == "open" and p["subsequent_event"] == "False"):
+            for year, bbl in barrels_by_settlement_year(float(p["volume_bpd"]), p["settle_start"], p["settle_end"],
+                                                        p["period_end"]).items():
+                by_year[(p["cik"], p["period_end"], year)] += bbl
             w0, w1 = next12(p["period_end"])
             s0, s1 = month_span(p["settle_start"], p["settle_end"])
             days = (min(w1, s1) - max(w0, s0)).days + 1
@@ -95,6 +100,10 @@ def main():
             for (cik, pe) in sorted(original, key=lambda k: (int(k[0]), k[1]))
             for cat in dict.fromkeys(CATEGORY.values())]
     write("hedge_book_next12m.csv", rows)
+    write("hedge_book_by_settlement_year.csv",
+          [{"cik": cik, "company": name[cik], "period_end": pe, "settlement_year": year,
+            "years_ahead": year - int(pe[:4]), "hedged_bbl": round(bbl)}
+           for (cik, pe, year), bbl in sorted(by_year.items(), key=lambda kv: (int(kv[0][0]), kv[0][1], kv[0][2]))])
     print(f"公司 {len(name)} 家，报告期 {len({pe for _, pe in original})} 个，原始申报 {len(original)} 份")
 
 

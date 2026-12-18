@@ -48,6 +48,31 @@ Before reading either figure as producer behaviour:
   barrels for Occidental, ConocoPhillips, APA, and Kosmos and excludes acquired production.
   It shows producers with at least 20 kb/d of crude.
 
+## The same book in total barrels, by year of settlement
+
+![Open crude price hedges by year of settlement](figures/hedge_book_by_settlement_year.png)
+
+The first figure averages over the next 12 months. This one counts every barrel still to settle
+after the quarter end, however far out, and splits it by the calendar year in which it settles.
+Million barrels, same positions and same 29 companies:
+
+| Quarter end | 2024 | 2025 | 2026 | 2027 | 2028 or later | Total |
+|---|---|---|---|---|---|---|
+| 2024-09-30 | 92 | 172 | 28 | 5 | 4 | 301 |
+| 2024-12-31 | 0 | 254 | 46 | 9 | 1 | 309 |
+| 2025-03-31 | 0 | 257 | 67 | 5 | 1 | 330 |
+| 2025-06-30 | 0 | 192 | 163 | 21 | 1 | 377 |
+| 2025-09-30 | 0 | 99 | 210 | 25 | 1 | 334 |
+| 2025-12-31 | 0 | 0 | 267 | 36 | 3 | 307 |
+| 2026-03-31 | 0 | 0 | 362 | 118 | 17 | 497 |
+| 2026-06-30 | 0 | 0 | 252 | 173 | 19 | 444 |
+
+A year's block grows while producers add hedges for it and shrinks once that year is under way,
+because settled months drop out. At a December quarter end the current year is gone, so the
+nearest block is the whole of the next year: 254 million barrels at 2024-12-31 is the 695
+thousand bbl/d of the first table times 365. The caveats above apply here too; the 2026 Q1
+jump includes the Civitas merger.
+
 ## Accuracy
 
 Measured on a gold standard labelled before the extractor was run. Companies are split into
@@ -119,7 +144,8 @@ are no gold labels for these companies. What is known about their rows:
 |---|---|
 | `output/hedge_positions.csv` | One row per disclosed position. Fields in [docs/data_dictionary.md](docs/data_dictionary.md), plus `accepted_et`, `source_quote`, `uncertain`, and how many of the row's numbers a tagged fact confirms |
 | `output/filings.csv` | One row per filing: URL, SEC acceptance time (ET), row count, validation messages, reconciliation counts, and the extractor's notes on the filing (why it has no rows, which table it used) |
-| `output/hedge_book_next12m.csv` | Company × quarter end × instrument category, the aggregate behind the figures |
+| `output/hedge_book_next12m.csv` | Company × quarter end × instrument category, the aggregate behind the first two figures |
+| `output/hedge_book_by_settlement_year.csv` | Company × quarter end × settlement year, total barrels still to settle; behind the third figure |
 | `results/test_result.json`, `results/dev_result.json` | Evaluation output with commit and prompt hash |
 | `gold/` | Gold labels, the author's review sheets, labelling access log |
 | `docs/data_quality_log.md` | Filing and pipeline problems found, with cause and handling |
