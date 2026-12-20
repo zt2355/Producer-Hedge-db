@@ -290,3 +290,7 @@ handles it. Entries are appended, never rewritten.
   full submission file, and the index page shows 00:00:00. Proposed handling: where EDGAR has
   no acceptance time, the filing counts as public from the end of its filing date, 23:59:59 ET,
   and the row is marked as timed by date only.
+- **Adopted 2026-12-20** (PREREG Appendix Z), with a third condition: the filer has other
+  reports in the run and all of them pass. The rule is in
+  `scripts/explain_acceptance_failures.py`; its verdicts are in
+  `results/acceptance_failures.csv`: five explained, one timed by date only, none unexplained.

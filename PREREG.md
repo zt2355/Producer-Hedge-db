@@ -966,3 +966,80 @@ About $0.76 a report. This covers the hedge extraction of annual reports only. I
 the quarterly reports, the gold standard for old filings, and reading production. A second
 pass over the same documents for production would cost about as much again unless it shares
 the document with the first call. An estimate, not a quote, and not a decision to spend.
+
+### Appendix Z (2026-12-20): the open pool questions closed; the rule for failed acceptance checks adopted
+
+Decided before any backfill extraction. No model was called and nothing was spent.
+
+**1. The 99 company-years left open in Appendix Y.** The principle: no new exclusion where the
+two rules of the main text already give an answer. A filer is out if it does not own or operate
+producing oil and gas properties, or if a pool company consolidates it. Whatever is read carries
+its `kind`, so a total can be computed with or without it; what is not read cannot be added
+back without another run.
+
+- **Royalty trusts: out (11 trusts, 24 company-years).**
+  - 12 company-years fall under the existing rule. SandRidge Energy's 10-Ks for fiscal 2011 to
+    2015 say it is the primary beneficiary of its three royalty trusts and consolidates them.
+    Chesapeake's 10-Ks for fiscal 2012 to 2014 list the Chesapeake Granite Wash Trust as a
+    consolidated variable interest entity.
+  - The other 12 (seven trusts) are out under a clarification added here: a trust that only
+    holds a net profits or royalty interest carved out of a sponsor's properties is not counted
+    as a producer. What their 10-Ks show: in five the hedge contracts were entered into by the
+    sponsor and the trust receives a share of the settlements (MV Oil, VOC Energy, Pacific
+    Coast Oil, Whiting USA Trust II, Permianville); one mentions no hedge contracts (Gulf Coast
+    Ultra Deep); one is itself a party to hedges, natural gas only (ECA Marcellus Trust I).
+  - Cost: the contracts of four sponsors outside the pool, seen only through these trusts,
+    are not in the database. One sponsor, Whiting, is a pool company and is read from its own
+    reports.
+- **Independent mineral and royalty owners: in (5 companies, 26 company-years).** They own
+  interests in producing properties and no pool company consolidates them. Three hedge on
+  their own account: Black Stone and Kimbell print tables of open oil swaps, and Sitio entered
+  into swaps and collars in 2022. Brigham Minerals had no contracts in place at the end of
+  either of its two pool years, and Dorchester says it does not plan to hedge; for those two
+  the expected result is zero rows, which is itself the answer for an unhedged company. The two Viper registrants stay out, as before, because Diamondback
+  consolidates them. Their volumes are royalty volumes, not operated production.
+- **Service companies with a producing segment, and one midstream and upstream partnership: in
+  (3 companies, 49 company-years).** Helix and TETRA owned producing properties through a
+  subsidiary for part of their history and hedged its production (Helix's 10-K for 2006
+  prints an oil collar; TETRA's for 2008 says its subsidiary hedged). All their pool years are
+  read; picking the years by
+  hand would add a judgment, and years without the segment should yield no crude rows. Eagle
+  Rock owned producing properties alongside its midstream business.
+- **Result.** 1,509 company-years kept, 178 dropped, none open. Of those kept, 1,434 are
+  producers and 75 are the three kinds above (`mineral_or_royalty_owner`, `oilfield_services`,
+  `midstream_and_upstream`). Kept per year: 80 in 2006, 100 in 2014, 51 in 2025.
+  `universe/pool_by_year_reviewed_2026-12-19.csv` now has the `kind` column, and any total built
+  on this pool is reported with and without the 75.
+- **What these choices were made on.** The filings' own statements and counts of hedging terms
+  in the downloaded text. No extraction result existed for any of these filings.
+
+**2. Failed acceptance checks: rule adopted.** It replaces the rule of Appendix X and the
+proposal of Appendix Y, with one condition added. A filing that fails `pit.check_acceptance`
+is explained only if all three hold:
+
+1. at least 10 other 10-Qs and 10-Ks with the same filing date were accepted after 17:30 ET
+   that day;
+2. at least one filing with that date was accepted later than it;
+3. the filer has other reports in the run and all of them pass.
+
+Anything else stops the run. A filing for which EDGAR holds no acceptance time is public from
+23:59:59 ET on its filing date and marked `date_only`; this can only be late. The rule is code:
+`scripts/explain_acceptance_failures.py`, with tests, output in
+`results/acceptance_failures.csv`. On the 1,687 annual reports: five explained, one `date_only`,
+none unexplained. `pit.py` is unchanged and the five keep their `fail` status.
+
+The rule was written after these days were seen, and the threshold of 10 has no basis beyond
+them: the quietest of the four days has 14 other filings. The rule affects no number in the
+database, only whether a run stops. The acceptance time, which is what the panel uses, is never
+changed. The threshold is now fixed. Failures met in later runs are out of sample for it, and
+one that misses the threshold stops the run and is reported; the threshold is not moved.
+
+**3. Cost estimate, updated for the kept set** (method of Appendix Y).
+
+| Set | 10-Ks | Input tokens (m) | Standard price | Batch price |
+|---|---|---|---|---|
+| Kept | 1,509 | 267 | $1,155 | $577 |
+| of which producers | 1,434 | 253 | $1,096 | $548 |
+| of which the three other kinds | 75 | 14 | $59 | $30 |
+
+Still an estimate for the hedge extraction of annual reports only, and not a decision to spend.

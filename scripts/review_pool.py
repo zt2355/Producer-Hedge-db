@@ -7,8 +7,10 @@
    备注是人读申报后写的，每条都指到具体申报；
 3. 没有备注的公司默认是生产商、保留，表里标明"未逐家核实"，只附它自己的业务描述供抽查。
 
-keep_for_backfill：yes 保留；no 不读（信托、矿权、中游、油服、空壳，或整段都和母公司重复）；
-part 只去掉 drop_years 里的年份（那几年它的数字已经并在母公司的合并报表里）；review 留给人定。
+keep_for_backfill：yes 保留；no 不读（信托、中游、纯油服、空壳，或整段都和母公司重复）；
+part 只去掉 drop_years 里的年份（那几年它的数字已经并在母公司的合并报表里）；review 留给人定
+（PREREG 附录 Z 之后没有 review 了）。保留的不全是作业者：矿权公司、有产量板块的油服、半中游半上游
+的公司也保留，靠 kind 这一栏区分，汇总时可以带着它们算，也可以不带。
 
 输出：
   universe/pool_company_review_<DATE>.csv       公司一行
@@ -29,7 +31,7 @@ DATE = "2026-12-19"
 U = ROOT / "universe"
 TEXT = DATA / "annual_text"
 KINDS = {"producer", "royalty_trust", "mineral_or_royalty_owner", "midstream", "oilfield_services", "shell",
-         "lng_developer", "subsidiary_registrant", "holding_company_of_pool_company", "other"}
+         "lng_developer", "subsidiary_registrant", "holding_company_of_pool_company", "midstream_and_upstream", "other"}
 KEEP = {"yes", "no", "part", "review"}
 HEAD = re.compile(r"^\|?\s*(?:PART\s+I\W+)?Items?\s*1\.?(?:\s*(?:and|&)\s*2\.?)?\s*[\W_]*\s*Business", re.I)
 
@@ -98,6 +100,7 @@ def main():
     review.sort(key=lambda r: (r["keep_for_backfill"] == "yes", r["kind"], r["company"]))
 
     keep_of = {r["cik"]: r["keep_for_backfill"] for r in review}
+    kind_of = {r["cik"]: r["kind"] for r in review}
     by_year = []
     for r in pool:
         cik, y = int(r["cik"]), int(r["year"])
@@ -105,7 +108,7 @@ def main():
         if k == "part":
             k = "no" if y in drop[cik] else "yes"
         s = sizes[(cik, y)]
-        by_year.append({"year": y, "cik": cik, "company": r["company"], "keep": k, "form": s["form"],
+        by_year.append({"year": y, "cik": cik, "company": r["company"], "keep": k, "kind": kind_of[cik], "form": s["form"],
                         "accession": s["accession"], "period_end": s["period_end"], "filing_date": s["filing_date"],
                         "accepted_et": s["accepted_et"], "size_basis": r["size_basis"],
                         "revenue_usd_m": r["revenue_usd_m"], "in_current_29": r["in_current_29"]})
