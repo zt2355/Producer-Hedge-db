@@ -1,0 +1,32 @@
+{
+  "cik": 1655020,
+  "company": "Extraction Oil & Gas, Inc.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2020-12-31",
+  "accession": "0001655020-21-000118",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "2020",
+      "measure": "sales",
+      "includes_ngl": false,
+      "components": [
+        {
+          "label_as_printed": "Sales (BOE/d): Oil sales (Bbl/d)",
+          "value_as_printed": 34270,
+          "unit": "bbl_per_day"
+        }
+      ],
+      "source_section": "Item 7 MD&A, Results of Operations",
+      "source_quote": "Sales (BOE/d): (1) | 88,907 | 88,728 | Oil sales (Bbl/d) | 34,270 | 42,291"
+    }
+  ],
+  "notes": "Operating tables print only sales volumes: Oil sales (MBbl) 12,543 for 2020 (MD&A Sales Volumes and Results of Operations). The reserve roll-forward (Note 19) prints a Production line of (12,543) Mbbls crude oil for 2020, equal to the sales figure. NGLs printed separately and excluded. Company emerged from Chapter 11 on January 20, 2021, after the fiscal year; 2020 is a full twelve-month period.",
+  "uncertain": true,
+  "uncertain_reason": "Rule 5 (production before sales) and rule 6 (operating table before reserve roll-forward) point to different sources: operating table gives sales only, roll-forward gives production. Chose the operating table's daily sales; the two give the same annual volume."
+}

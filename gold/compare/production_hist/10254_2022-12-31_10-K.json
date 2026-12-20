@@ -1,0 +1,73 @@
+{
+ "filing": {
+  "cik": 10254,
+  "company": "EARTHSTONE ENERGY INC",
+  "form": "10-K",
+  "period_end": "2022-12-31"
+ },
+ "disagree_on": [],
+ "a": {
+  "cik": 10254,
+  "company": "EARTHSTONE ENERGY INC",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2022-12-31",
+  "accession": "0000010254-23-000058",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "Years Ended December 31, 2022",
+    "measure": "sales",
+    "includes_ngl": false,
+    "components": [
+     {
+      "label_as_printed": "Sales Volumes: Oil (MBbl)",
+      "value_as_printed": 11866,
+      "unit": "mbbl"
+     }
+    ],
+    "source_section": "Item 2 Properties, Net Oil, Natural Gas and Natural Gas Liquid Production, Average Price and Average Production Cost",
+    "source_quote": "Sales Volumes: | Oil (MBbl) | 11,866 | 4,381 | 3,180"
+   }
+  ],
+  "notes": "The table is introduced as \"net quantities of oil, natural gas and natural gas liquids produced and sold\" and labels the rows \"Sales Volumes\"; entered as sales. Natural gas liquids (7,599 MBbl) are on their own line and left out. Item 7 Results of Operations prints the same figure (Sales volumes: Oil (MBbl) 11,866). No daily oil figure is printed (only Boe per day).",
+  "uncertain": false,
+  "uncertain_reason": ""
+ },
+ "b": {
+  "cik": 10254,
+  "company": "EARTHSTONE ENERGY INC",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2022-12-31",
+  "accession": "0000010254-23-000058",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "2022",
+    "measure": "production",
+    "includes_ngl": false,
+    "components": [
+     {
+      "label_as_printed": "Sales Volumes: Oil (MBbl)",
+      "value_as_printed": 11866,
+      "unit": "mbbl"
+     }
+    ],
+    "source_section": "Item 2 Properties, Net Oil, Natural Gas and Natural Gas Liquid Production, Average Price and Average Production Cost",
+    "source_quote": "Years Ended December 31, | 2022 | 2021 | 2020 | Sales Volumes: | Oil (MBbl) | 11,866 | 4,381 | 3,180"
+   }
+  ],
+  "notes": "Table captioned 'The consolidated net quantities of oil, natural gas and natural gas liquids produced and sold by us'; row block headed 'Sales Volumes'. Same figure in MD&A Results of Operations and in the reserve roll-forward 'Production (11,866)'. Only Boe per day printed as a daily figure (78,167), so the annual oil total is used. NGLs (7,599 MBbl) on their own line, excluded. Area breakdown tables below sum to the total and are not used.",
+  "uncertain": false,
+  "uncertain_reason": ""
+ }
+}

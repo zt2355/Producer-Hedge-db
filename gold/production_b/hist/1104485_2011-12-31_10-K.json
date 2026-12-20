@@ -1,0 +1,32 @@
+{
+  "cik": 1104485,
+  "company": "NORTHERN OIL & GAS, INC.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2011-12-31",
+  "accession": "0001104485-12-000011",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "2011",
+      "measure": "production",
+      "includes_ngl": false,
+      "components": [
+        {
+          "label_as_printed": "Average daily production(1) \u2013 Crude oil (Bbl)",
+          "value_as_printed": 4910,
+          "unit": "bbl_per_day"
+        }
+      ],
+      "source_section": "Item 7 MD&A, Crude Oil, Natural Gas and NGL Sales, Production and Realized Price Calculations",
+      "source_quote": "Average daily production(1) | Crude oil (Bbl) | 4,910 | 2,328 | 752"
+    }
+  ],
+  "notes": "Annual total also printed: Crude oil (Bbl) 1,791,979 for 2011 (MD&A table and Item 2 Production History 'Net Production'). Footnote (1): represents volumes produced. NGLs grouped with natural gas in Mcf, not with oil.",
+  "uncertain": false,
+  "uncertain_reason": ""
+}

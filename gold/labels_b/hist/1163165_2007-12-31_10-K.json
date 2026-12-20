@@ -1,0 +1,13 @@
+{
+  "cik": 1163165, "company": "CONOCOPHILLIPS", "set": "hist",
+  "form": "10-K", "period_end": "2007-12-31", "accession": "0000950129-08-001094",
+  "url": "https://www.sec.gov/Archives/edgar/data/1163165/000095012908001094/h53977e10vk.htm",
+  "labeller": "hist-B", "labelled_on": "2026-12-20",
+  "table_as_of": "",
+  "no_crude_positions": true,
+  "no_position_evidence": "Item 7A and Note 19 Financial Instruments and Derivative Contracts print no crude oil position table with volumes and prices. Item 7A: \"Generally, our policy is to remain exposed to the market prices of commodities; however, executive management may elect to use derivative instruments to hedge the price risk of our crude oil and natural gas production, as well as refinery margins.\" Commodity price risk is described only through a VaR statement (\"immaterial to our net income and cash flows\") and commodity derivatives appear only as aggregate carrying amounts and fair values in millions of dollars.",
+  "file_uncertain": true,
+  "file_uncertain_reason": "No explicit sentence that the company holds no crude derivatives; the Commercial organization uses futures, forwards, swaps and options and commodity derivatives are carried at fair value in aggregate, but no per-position volume and price is printed. Concluded from searching swap|collar|floor|ceiling|hedg|NYMEX|WTI|option|futures across the filing.",
+  "labeller_notes": "Only crude-related derivative disclosure is aggregate: VaR (immaterial), derivative asset/liability totals, and carrying amount/fair value of commodity derivatives (Note 19). Gas swaps assumed with Utah/San Juan overriding royalty interests and offsetting swaps are natural gas and given only as fair values. Interest-rate and FX derivatives out of scope.",
+  "positions": []
+}

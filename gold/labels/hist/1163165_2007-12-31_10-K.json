@@ -1,0 +1,18 @@
+{
+  "cik": 1163165,
+  "company": "CONOCOPHILLIPS",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2007-12-31",
+  "accession": "0000950129-08-001094",
+  "url": "https://www.sec.gov/Archives/edgar/data/1163165/000095012908001094/h53977e10vk.htm",
+  "labeller": "hist-C (adjudicated A vs B)",
+  "labelled_on": "2026-12-20",
+  "table_as_of": "",
+  "no_crude_positions": true,
+  "no_position_evidence": "Item 7A and Note 19 (Financial Instruments and Derivative Contracts) describe commodity derivatives only in general terms and in aggregate. Item 7A / Note 19: \"Generally, our policy is to remain exposed to the market prices of commodities; however, executive management may elect to use derivative instruments to hedge the price risk of our crude oil and natural gas production, as well as refinery margins.\" Item 7A gives only a value-at-risk statement: \"The VaR for instruments held for purposes other than trading at December 31, 2007 and 2006, was also immaterial to our net income and cash flows.\" Note 19 gives only balance-sheet amounts in millions of dollars (\"Commodity derivatives | 495 | 959 | 495 | 959\"). Searched swap|collar|floor|ceiling|put|call|hedg|derivativ|NYMEX|WTI and subsequent event|commodity swaps: no table or sentence prints a crude oil derivative position with a volume and a price.",
+  "labeller_notes": "The company carries commodity derivatives (assets $495 million, liabilities $531 million at year-end 2007) but discloses them only as fair values and through VaR, so the filing has no rows. The commodity swaps assumed with the 2005 Utah / San Juan overriding royalty interests relate to natural gas production and are printed with fair values only. Interest rate and foreign currency swaps are out of scope. Adjudication: both labellers entered no rows and agreed on everything except `table_as_of` (hist-A 2007-12-31, hist-B empty). I left it empty: the field is defined as the date the main position table is stated as of, and this filing has no position table or position sentence. The aggregate fair-value and VaR disclosures from which the no-row conclusion is drawn are all stated at December 31, 2007.",
+  "file_uncertain": true,
+  "file_uncertain_reason": "Both labellers set file_uncertain for the same reason: there is no explicit statement that the company holds no crude oil derivative positions; the Commercial organization uses futures, forwards, swaps and options and commodity derivatives are reported in aggregate fair value only, so the absence of rows rests on there being no per-position volume and price anywhere in the filing. File-level disagreement: `table_as_of` only (hist-A entered the period end, hist-B left it empty). The protocol does not say what to enter when there is no position table; I left it empty, as the literal reading of the definition.",
+  "positions": []
+}

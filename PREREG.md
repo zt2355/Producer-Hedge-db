@@ -1043,3 +1043,196 @@ one that misses the threshold stops the run and is reported; the threshold is no
 | of which the three other kinds | 75 | 14 | $59 | $30 |
 
 Still an estimate for the hedge extraction of annual reports only, and not a decision to spend.
+
+### Appendix AA (2026-12-20): a gold sample from old annual reports, drawn and labelled before any backfill
+
+**Why.** Appendix S ended with: a backfill needs its own gold sample from old filings. The
+pilot gold standard covers annual reports for fiscal 2024 and 2025 and two quarters after
+them. The probes of Appendices R and U showed that the frozen pipeline reads old filings; they
+did not measure how well. This appendix draws the sample, records how it was labelled, and
+fixes what its opening will decide. No model extraction was run on any of these filings, and
+nothing was spent on the API.
+
+**Frame.** The kept annual reports of Appendix Z for fiscal 2006 to 2023, less: 6 for which a
+cached model response exists (the Appendix U probe); 11 whose financial statements sit in an
+EX-13 exhibit, which neither the labelling viewer nor the frozen extractor reads; 6 whose
+EDGAR report date is wrong (DQ-17), since the labels and the extractor both use it. That
+leaves 1,382 filings in three eras, cut where the Appendix R probe found the XBRL situation
+to change: A, fiscal 2006–2009, no XBRL (305 filings); B, 2010–2013, XBRL without usable hedge
+detail or only partly (352); C, 2014–2023, reconciliation available (725).
+
+**Draw** (`scripts/hist_gold_sample.py`, seed 20261220, run once). The frame is shuffled and
+read in order; a company is taken at most once; each era is filled to nine. The first six of
+an era are the **open set** (`hist`, 18 filings), the next three the **reserve**
+(`hist_reserve`, 9 filings). The 27 are entries 28 to 54 of `gold/manifest.json` and are
+listed in `gold/hist_sample_2026-12-20.csv`. Equal numbers per era oversample the old years
+on purpose. 26 of the 27 are producers and one is a service company with a producing
+subsidiary; 4 are companies of the current 29, in years the pipeline has not read. The draw
+used no information about what the filings contain.
+
+**Rules: unchanged.** The labelling protocol and the data dictionary are quoted by the frozen
+prompt, so editing them would change the extractor. They were applied as they stand.
+`docs/gold_labelling_hist_addendum.md` holds practical notes for long annual reports and says
+in its first line that it adds no rule. Where an old filing raises a case the rules do not
+settle, labellers flag the row, as ground rule 4 already requires.
+
+**Labelling of the open set.** Two labellers per filing, working apart and reading only
+through `scripts/gold_view.py`: labeller A, six Claude Fable 5.2 sub-agents; labeller B, six
+sub-agents that reported themselves as Claude Opus 5.5, the model of the extractor, as in
+Appendix H. Access log: 271 viewer calls by A, 195 by B, 28 by the third reader. The same labellers read each filing's
+annual crude production for Appendix AB.
+- `scripts/gold_compare.py hist`: A 105 rows, B 107 rows. 105 pairs agree on every evaluated
+  field. Two rows appear on B's side only, in two filings; in a third filing the two agree on
+  zero rows and differ on `table_as_of`.
+- Those three filings went to a third reader (Fable 5.2), who re-read each filing and wrote
+  its final file. It kept neither of the one-sided rows, settled the date, and flagged all
+  three filings at file level for the author. The other 15 are the mechanical merge of Appendix G.
+- Final open set: 105 rows in 18 filings (16 in era A, 43 in B, 46 in C), 46 flagged
+  uncertain, 5 filings flagged at file level, 3 filings with no rows.
+- The share of flagged rows, 46 of 105, is far above the pilot's 18 of 96. The labellers' reports say
+  why, in words: three filings print volumes per month, which the schema cannot hold without
+  arithmetic (DQ-21); several old tables never name the pricing index; one position table
+  carries no date. These are what old filings look like under rules written for new ones.
+
+**What the main session has seen.** Row counts, flag counts, and the labellers' descriptions
+of the cases they could not settle. No volume, price or instrument of any label. One viewer
+call by the main session on a reserve filing, a search with no matches made while testing the
+tool, is in the access log; the viewer now refuses reserve filings.
+
+**Deviation from §4, as in Appendix H.** §4 says labels are written before the pipeline is
+run on any gold filing. The pipeline has been run on other filings since October. It has not
+been run on any of these 27, and `cqlhedge.holdback` makes any model call on them fail until
+they are opened or released.
+
+**Author's check, blocking (§4).** `scripts/hist_review_sheet.py`, seed 20261220, writes
+`gold/review/review_hist.md`: every row flagged uncertain, 30% of the rest, every filing
+flagged at file level, and all 18 production figures. That is 46 flagged rows, 18 of the
+other 59, 5 filings and 18 figures, 87 items. If more than 5% of the checked rows are wrong,
+the author checks every row. Corrections go to `gold/corrections.md`. The
+labels are sealed by hash in a later appendix after this check.
+
+**What the opening measures, fixed now.**
+- The frozen pipeline (prompt hash `4bfcb77555409615`, `claude-opus-5-5`) is run once on the
+  18 filings. Metrics as in §5: recall, precision, per-field accuracy, and the fully-correct
+  rate FC over all gold rows; empty filings count as correct if nothing is returned.
+- Headline: FC pooled over the 18 filings, with the first pass line of §5, FC ≥ 0.95. Per-era
+  figures are reported and carry no pass line; era A has 16 rows, all of them flagged.
+- The rule baseline is run on the same filings and the ratio (1 − FC_llm) / (1 − FC_rule) is
+  reported. In era A there is no XBRL and the baseline has nothing to read; that is stated
+  with the ratio and not counted as a win.
+- Reported with and without the three per-month filings of DQ-21.
+- Estimated cost of the run: $13, or $14 with output at its 90th percentile (Appendix Y
+  method). $15.59 of the $150 cap is unspent.
+
+**What follows from the result.**
+- If the pass line is met: the annual-report backfill uses the frozen pipeline as it is, and
+  the reserve is released into it unlabelled.
+- If it is not met: the result is reported as it is. The 18 opened filings become the dev set
+  for old filings. Any changed pipeline is tested once on the reserve, which is labelled and
+  sealed first. §6 item 5 asks for a holdout of filings accepted after the opening; no old
+  filing can be, so for old filings "fresh" means never read by a model and sealed. The
+  reserve is small, nine filings from nine other companies, and that is its limit.
+
+**Not covered.** Old 10-Qs: they need a sample of their own once the list of quarterly
+filings exists, and DQ-15 shows they can differ in kind. The 11 EX-13 filers. The layouts of
+DQ-19 and DQ-20. With 18 filings and 105 rows this is the size of the pilot test set, with the
+same wide intervals.
+
+**A correction to Appendices Q and R, found while preparing this.** They say the plain-text
+filing of the history probe was passed to the extractor line by line. It was not; it reached
+the extractor with its white space collapsed, and so will the three plain-text annual reports
+in the pool. The probe's results stand, as results on collapsed text. Details in DQ-20.
+
+### Appendix AB (2026-12-20): a second reader, for annual crude oil production; defined before it is run
+
+**Why.** The pool of Appendix Z is oil and gas producers of every size and mix, gas companies
+included. Cutting it to crude producers above a production threshold needs each company's
+crude production in each year. EDGAR has no reliable structured figure (§2, DQ-07), and nobody
+can read 1,509 annual reports by hand. This appendix defines a reader for that one number. No
+model was called for anything in it.
+
+**Kept apart from the hedge extractor.** The extraction prompt, schema and request were frozen
+before the test set was opened and are not touched (`llm.prompt_hash()` is still
+`4bfcb77555409615`). The production reader is a separate call with its own prompt
+(`prompts/production_v1.md`), rules (`docs/production_protocol.md`), schema and cache
+(`src/cqlhedge/production.py`).
+
+**What is read.** Net crude oil and condensate production of the fiscal year, company-wide, as
+printed: the same quantity that was read by hand for the pilot ranking (§2). The rules settle
+which figure to take when a filing prints several (the printed total; daily before annual;
+production before sales; NGLs left out, or flagged when only a combined figure exists). The
+reader transcribes the number and its unit; code converts to barrels per day
+(`production.to_bpd`). It also returns the one or two earlier years printed in the same
+table.
+
+**Only excerpts are sent.** Production sits in a few tables of a long report. A fixed keyword
+rule (`production.excerpt`, no model) picks out table rows that mention oil near a production
+word and a barrel unit, with the lines around them. The excerpt is a median 12% of the text
+over the 1,509 kept reports. If the rule finds nothing, or the model answers that the passages
+do not hold the table, the whole filing is sent. The rule was tuned on the dev figures below
+and, structurally, on counts of table rows across the pool (DQ-19, DQ-20); it has not been
+tuned on the test labels.
+
+**Dev set.** The 30 figures for fiscal 2025 read by hand for the pilot ranking
+(`universe/production_manual_2026-10-14.csv` and the additions file; Appendices A and D).
+The main session knows these, and the prompt, the excerpt rule, the model and the effort
+setting may be changed on them. Excerpt rule on dev, no model call: the printed figure is
+inside the excerpt for 30 of 30 (`scripts/production_excerpt_recall.py`).
+
+**Test set.** The 18 annual reports of the old-filing gold sample (Appendix AA), fiscal 2007 to
+2022. Each was read for production by the same two independent labellers who labelled its
+hedges, under `docs/production_protocol.md`, before any reader was run on it.
+`scripts/production_gold.py compare`: the two agree on all 18 (same status, barrels per day
+within 0.5%, same NGL flag). 17 report a figure and one is marked not disclosed; 9 are flagged
+uncertain by at least one labeller, and the author checks all 18 against the filings
+(`gold/review/review_hist.md`, part three). The main session has seen counts only. Excerpt
+rule on these labels, counts only: the figure is inside the excerpt for 16 of the 17. The miss
+is the longest filing of the sample, where the excerpt runs into its size cap. The rule is
+left as it is; that filing depends on the model saying the table is missing.
+
+**Evaluation, fixed now.**
+- A filing is correct if the status equals the label's and, where a figure is reported, the
+  computed barrels per day are within 0.5% of the label's and the NGL flag is equal.
+- The reader's settings (prompt, rules, schema, model, effort, excerpt parameters) are hashed
+  together by `production.prompt_hash()`; today it is `217a0fcfcb0793b0`. The hash at freeze is recorded
+  in an appendix before the test labels are opened, and the test set is opened once.
+- Pass line: at least 17 of the 18 correct, and none on the wrong side of 10,000 bbl/d.
+  With 18 filings this is coarse, and it is said so here and not hidden.
+- Reported besides: accuracy on dev; how often the whole filing had to be sent; and a check
+  that needs no labels. The same company-year is printed in up to three annual reports, as
+  the current year in one and as an earlier year in the next two. The share of such pairs
+  that agree within 1% is reported, and the disagreements are listed; restatements and
+  divestitures make some of them legitimate.
+
+**How the figure would be used (proposal, for the author to confirm before the run).**
+- Threshold: 10,000 bbl/d of crude and condensate in the fiscal year.
+- A company-year is in the crude-producer panel if that year's figure is at or above the
+  threshold. The figure comes from that year's own annual report, so membership is known at
+  the same moment as the hedge book it is attached to.
+- Hedge extraction is run on every pool year of any company that reaches the threshold in at
+  least one year. Which filings get read therefore uses hindsight; which rows count in a
+  given year does not. Both columns are released, so a user can apply another rule.
+- Company-years whose only figure includes NGLs are kept and flagged.
+- Order of work: production first, because it is cheap and decides how many annual reports
+  the hedge extractor has to read.
+
+**Cost estimate** (`scripts/production_cost_estimate.py`, `results/production_cost_estimate.csv`).
+Input: 34 million tokens of excerpts, plus 16 million for whole filings on the assumption
+that 5% need them, added to the 19 reports with an empty excerpt (old gas and coal filers, a
+service company after it sold its producing subsidiary). Output tokens are unmeasured:
+
+| Output tokens per report (assumed) | Standard price | Batch price |
+|---|---|---|
+| 1,500 | $248 | $124 |
+| 4,000 | $327 | $164 |
+
+Reading production from whole filings in a second pass would cost about as much as the hedge
+extraction itself, $1,155. The characters-per-token figure is the one calibrated for the hedge
+extractor; excerpts are denser in numbers, so the input may run somewhat higher.
+
+**Limits.** The reader's code path to the API has been exercised with a stand-in client only
+(`tests/test_production.py`). Dev is one fiscal year of 30 large companies; test is 18 filings.
+"Net crude oil and condensate as printed" is not one quantity across companies: some totals
+include equity affiliates or noncontrolling interests, some filers print sales and not
+production, and one test filing covers six months. The record says which, in `measure`,
+`includes_ngl` and `notes`, and does not adjust.

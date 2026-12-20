@@ -1,0 +1,32 @@
+{
+  "cik": 1071993,
+  "company": "CONTANGO OIL & GAS CO",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2013-12-31",
+  "accession": "0001071993-14-000005",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "Six Months Ended December 31, 2013",
+      "measure": "production",
+      "includes_ngl": false,
+      "components": [
+        {
+          "label_as_printed": "Daily Production: Oil and condensate (thousand barrels per day) - Total oil and condensate",
+          "value_as_printed": 3.6,
+          "unit": "mbbl_per_day"
+        }
+      ],
+      "source_section": "Item 7 MD&A, Six Months Ended December 31, 2013 Compared to Six Months Ended December 31, 2012",
+      "source_quote": "Daily Production: | Oil and condensate (thousand barrels per day) | ... | Total oil and condensate | 3.6 | 1.1 | 114%"
+    }
+  ],
+  "notes": "Transition-period 10-K covering July 1 to December 31, 2013 (fiscal year changed from June 30 to December 31). Same table prints 'Annual Production' Total oil and condensate 425 thousand barrels for the six months. Crimson (merged October 1, 2013) fields are averaged over 92 days and Contango's offshore fields over 184 days (Item 1 footnote), so the 3.6 daily total sums rates over different day bases. NGLs on separate lines, excluded. Continuing operations only.",
+  "uncertain": true,
+  "uncertain_reason": "Filing covers a six-month transition period, not a twelve-month fiscal year (rule 10); the printed daily total mixes 184-day and 92-day averages, so it differs from 425 MBbl over 184 days."
+}

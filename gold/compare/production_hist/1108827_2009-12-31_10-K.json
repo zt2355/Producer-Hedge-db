@@ -1,0 +1,83 @@
+{
+ "filing": {
+  "cik": 1108827,
+  "company": "QEP RESOURCES, INC.",
+  "form": "10-K",
+  "period_end": "2009-12-31"
+ },
+ "disagree_on": [],
+ "a": {
+  "cik": 1108827,
+  "company": "QEP RESOURCES, INC.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2009-12-31",
+  "accession": "0001108827-10-000002",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "Year Ended December 31, 2009",
+    "measure": "production",
+    "includes_ngl": true,
+    "components": [
+     {
+      "label_as_printed": "Questar E&P - Volumes produced and sold - Oil and NGL (MMbbl)",
+      "value_as_printed": 3.5,
+      "unit": "mmbbl"
+     },
+     {
+      "label_as_printed": "Cost-of-Service - Volumes produced - Oil and NGL (MMbbl)",
+      "value_as_printed": 0.4,
+      "unit": "mmbbl"
+     }
+    ],
+    "source_section": "Items 1 and 2 Business and Properties, Exploration and Production, Production",
+    "source_quote": "Questar E&P | Volumes produced and sold | Oil and NGL (MMbbl) | 3.5 | 3.3 | 3.0 // Cost-of-Service | Volumes produced | Oil and NGL (MMbbl) | 0.4 | 0.4 | 0.4"
+   }
+  ],
+  "notes": "Filer is Questar Market Resources, Inc. The table is introduced as 'net production volumes'. Oil and NGL are printed only as one figure. No company total is printed: Questar E&P and Cost-of-Service (Wexpro) are separate blocks, entered as two components. The MD&A operating statistics and the reserve roll-forwards print the same figures (3.5 for Questar E&P; 0.4 for cost-of-service).",
+  "uncertain": true,
+  "uncertain_reason": "Whether the Cost-of-Service (Wexpro) volumes belong in the company figure is not settled by the rules: Wexpro is a subsidiary and sells its crude oil at market prices, but it produces under the Wexpro Agreement for the affiliate Questar Gas and the filing reports it apart from Questar E&P with no total. Entered both blocks as components under rule 2."
+ },
+ "b": {
+  "cik": 1108827,
+  "company": "QEP RESOURCES, INC.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2009-12-31",
+  "accession": "0001108827-10-000002",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "2009",
+    "measure": "production",
+    "includes_ngl": true,
+    "components": [
+     {
+      "label_as_printed": "Questar E&P - Volumes produced and sold - Oil and NGL (MMbbl)",
+      "value_as_printed": 3.5,
+      "unit": "mmbbl"
+     },
+     {
+      "label_as_printed": "Cost-of-Service - Volumes produced - Oil and NGL (MMbbl)",
+      "value_as_printed": 0.4,
+      "unit": "mmbbl"
+     }
+    ],
+    "source_section": "Item 2 Properties, Production",
+    "source_quote": "Questar E&P | Volumes produced and sold | Oil and NGL (MMbbl) | 3.5 | 3.3 | 3.0 ... Cost-of-Service | Volumes produced | Oil and NGL (MMbbl) | 0.4 | 0.4 | 0.4"
+   }
+  ],
+  "notes": "Net production table prints oil and NGL only as one figure, by segment (Questar E&P and Wexpro cost-of-service) with no company total; both entered as components. Reserve roll-forwards print the same 3.5 and 0.4 production lines.",
+  "uncertain": false,
+  "uncertain_reason": ""
+ }
+}

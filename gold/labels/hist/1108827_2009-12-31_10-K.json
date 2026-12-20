@@ -1,0 +1,87 @@
+{
+  "cik": 1108827,
+  "company": "QEP RESOURCES, INC.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2009-12-31",
+  "accession": "0001108827-10-000002",
+  "url": "https://www.sec.gov/Archives/edgar/data/1108827/000110882710000002/qmr10k4q2009.htm",
+  "labeller": "hist-A+B (identical; merged mechanically)",
+  "labelled_on": "2026-12-20",
+  "table_as_of": "2009-12-31",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "file_uncertain": false,
+  "file_uncertain_reason": "",
+  "labeller_notes": "[A] Filer is Questar Market Resources, Inc. (later QEP Resources). The only position table is in Note 6, as of December 31, 2009; gas rows and Energy Trading gas swaps are out of scope. Item 7A announces 'a table of the Market Resources derivative positions' but prints only fair-value tables and the summary sentence '2.7 million barrels of oil' (no prices), so it is not a source location. No subsequent-event positions found. [B] Questar Market Resources (QEP) 10-K. Crude positions only in the Note 6 table 'Questar E&P Production'. Energy Trading table is gas only. Item 7A states aggregate barrels and fair values only.",
+  "positions": [
+    {
+      "status": "open",
+      "subsequent_event": false,
+      "index_reference": "",
+      "notes": "Quantity printed in Mbbl (913). Column head: Year | Time Periods | Quantity | Average hedge price per Mcf or Bbl, net to the well(a) (estimated)",
+      "uncertain": true,
+      "uncertain_reason": "[A] The filing never names the pricing index of the oil contracts; WTI entered as the most plausible. The printed price is an estimated 'net to the well' price (contract price reduced by gathering costs and adjusted for product quality, footnote (a)), not the contract price on the index; entered as printed. [B] Index not named: the table gives prices 'net to the well', reduced by gathering costs and adjusted for quality, for production delivered into regional sales points; WTI entered as most plausible underlying.",
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2010-01",
+      "settle_end": "2010-12",
+      "volume_as_printed": 913000,
+      "volume_basis": "total",
+      "swap_price": 60.66,
+      "instrument_as_printed": "Fixed-price Swaps",
+      "index_as_printed": "",
+      "settle_as_printed": "2010 | 12 months",
+      "source_locations": [
+        "Note 6 Derivative Contracts"
+      ],
+      "source_quote": "Questar E&P Production | Oil (Mbbl) Fixed-price Swaps | 2010 | 12 months | 913 | 60.66 // footnote: (a) The fixed-price swap and collar prices are reduced by gathering costs and adjusted for product quality to determine the net-to-the-well price."
+    },
+    {
+      "status": "open",
+      "subsequent_event": false,
+      "index_reference": "",
+      "notes": "Quantity printed in Mbbl (730). The note text calls these costless collars.",
+      "uncertain": true,
+      "uncertain_reason": "[A] The filing never names the pricing index of the oil contracts; WTI entered as the most plausible. The printed price is an estimated 'net to the well' price (contract price reduced by gathering costs and adjusted for product quality, footnote (a)), not the contract price on the index; entered as printed. [B] Index not named: the table gives prices 'net to the well', reduced by gathering costs and adjusted for quality, for production delivered into regional sales points; WTI entered as most plausible underlying.",
+      "instrument": "two_way_collar",
+      "index": "WTI",
+      "settle_start": "2010-01",
+      "settle_end": "2010-12",
+      "volume_as_printed": 730000,
+      "volume_basis": "total",
+      "floor_price": 47.6,
+      "ceiling_price": 96.1,
+      "instrument_as_printed": "Collars",
+      "index_as_printed": "",
+      "settle_as_printed": "2010 | 12 months",
+      "source_locations": [
+        "Note 6 Derivative Contracts"
+      ],
+      "source_quote": "Questar E&P Production | Oil (Mbbl) Collars | Floor- Ceiling | 2010 | 12 months | 730 | $47.60 - $96.10 // footnote: (a) The fixed-price swap and collar prices are reduced by gathering costs and adjusted for product quality to determine the net-to-the-well price."
+    },
+    {
+      "status": "open",
+      "subsequent_event": false,
+      "index_reference": "",
+      "notes": "Quantity printed in Mbbl (1,095). The note text calls these costless collars.",
+      "uncertain": true,
+      "uncertain_reason": "[A] The filing never names the pricing index of the oil contracts; WTI entered as the most plausible. The printed price is an estimated 'net to the well' price (contract price reduced by gathering costs and adjusted for product quality, footnote (a)), not the contract price on the index; entered as printed. [B] Index not named: the table gives prices 'net to the well', reduced by gathering costs and adjusted for quality, for production delivered into regional sales points; WTI entered as most plausible underlying.",
+      "instrument": "two_way_collar",
+      "index": "WTI",
+      "settle_start": "2011-01",
+      "settle_end": "2011-12",
+      "volume_as_printed": 1095000,
+      "volume_basis": "total",
+      "floor_price": 51.73,
+      "ceiling_price": 102.1,
+      "instrument_as_printed": "Collars",
+      "index_as_printed": "",
+      "settle_as_printed": "2011 | 12 months",
+      "source_locations": [
+        "Note 6 Derivative Contracts"
+      ],
+      "source_quote": "Questar E&P Production | Oil (Mbbl) Collars | Floor- Ceiling | 2011 | 12 months | 1,095 | 51.73 - 102.10 // footnote: (a) The fixed-price swap and collar prices are reduced by gathering costs and adjusted for product quality to determine the net-to-the-well price."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+ "filing": {
+  "cik": 1106935,
+  "company": "IVANHOE ENERGY INC",
+  "form": "10-K",
+  "period_end": "2007-12-31"
+ },
+ "disagree_on": [],
+ "a": {
+  "cik": 1106935,
+  "company": "IVANHOE ENERGY INC",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2007-12-31",
+  "accession": "0000945234-08-000115",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "Net proved reserves, December 31, 2006 to December 31, 2007",
+    "measure": "production",
+    "includes_ngl": false,
+    "components": [
+     {
+      "label_as_printed": "Oil (MBbl) – Total – Production",
+      "value_as_printed": 675,
+      "unit": "mbbl"
+     }
+    ],
+    "source_section": "Supplementary Disclosures About Oil and Gas Production Activities, changes in net proved oil and gas reserves",
+    "source_quote": "Oil (MBbl) | Gas (MMcf) | U.S. | China | Total | U.S. | Production | (192) | (483) | (675) | (31)"
+   }
+  ],
+  "notes": "No operating table states volumes by product: Item 1/2 refers to the supplementary disclosures, and Item 7 prints net production only in Boe (682,429 Boe; 1,870 Boe/d for 2007). Under rule 6 the Production line of the reserve roll-forward is used. It is printed in parentheses as a deduction, (675) in the Total column (U.S. (192), China (483)); entered as a positive number.",
+  "uncertain": false,
+  "uncertain_reason": ""
+ },
+ "b": {
+  "cik": 1106935,
+  "company": "IVANHOE ENERGY INC",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2007-12-31",
+  "accession": "0000945234-08-000115",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "2007 (year ended December 31, 2007)",
+    "measure": "production",
+    "includes_ngl": false,
+    "components": [
+     {
+      "label_as_printed": "Oil (MBbl) - Total - Production",
+      "value_as_printed": 675,
+      "unit": "mbbl"
+     }
+    ],
+    "source_section": "Supplementary Disclosures About Oil and Gas Production Activities, changes in net proved reserves",
+    "source_quote": "Oil (MBbl) | U.S. | China | Total ... Production | (192) | (483) | (675) | (31)"
+   }
+  ],
+  "notes": "Operating tables in Items 1, 2 and 7 print production only in Boe (682,429 net Boe, 1,870 Boe/d for 2007), with no oil line, so the reserve roll-forward Production line is used per rule 6. Printed in parentheses as a deduction; entered as 675. Gas production 31 MMcf.",
+  "uncertain": false,
+  "uncertain_reason": ""
+ }
+}

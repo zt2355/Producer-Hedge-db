@@ -1,0 +1,73 @@
+{
+ "filing": {
+  "cik": 4447,
+  "company": "HESS CORP",
+  "form": "10-K",
+  "period_end": "2011-12-31"
+ },
+ "disagree_on": [],
+ "a": {
+  "cik": 4447,
+  "company": "HESS CORP",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2011-12-31",
+  "accession": "0001193125-12-081827",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "2011",
+    "measure": "production",
+    "includes_ngl": false,
+    "components": [
+     {
+      "label_as_printed": "Crude oil (thousands of barrels per day) - Total",
+      "value_as_printed": 249,
+      "unit": "mbbl_per_day"
+     }
+    ],
+    "source_section": "Items 1 and 2 Business and Properties, Exploration and Production, worldwide production table",
+    "source_quote": "Crude oil (thousands of barrels per day) | Total | 249 | 289 | 279"
+   }
+  ],
+  "notes": "Natural gas liquids are printed on their own lines (total 17) and left out. The MD&A table of 'net daily worldwide production' prints the same crude oil total (249, in thousands of barrels per day). The Item 1 and 2 table is headed 'Worldwide crude oil, natural gas liquids and natural gas production'; the word 'net' appears in the MD&A caption.",
+  "uncertain": false,
+  "uncertain_reason": ""
+ },
+ "b": {
+  "cik": 4447,
+  "company": "HESS CORP",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2011-12-31",
+  "accession": "0001193125-12-081827",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "2011",
+    "measure": "production",
+    "includes_ngl": false,
+    "components": [
+     {
+      "label_as_printed": "Crude oil (thousands of barrels per day) - Total",
+      "value_as_printed": 249,
+      "unit": "mbbl_per_day"
+     }
+    ],
+    "source_section": "Item 1 Business, Exploration and Production (worldwide production table)",
+    "source_quote": "Crude oil (thousands of barrels per day) ... Total | 249 | 289 | 279"
+   }
+  ],
+  "notes": "NGLs printed separately (Total 17 thousand b/d) and excluded. MD&A 'net daily worldwide production' table prints the same crude oil Total 249.",
+  "uncertain": false,
+  "uncertain_reason": ""
+ }
+}

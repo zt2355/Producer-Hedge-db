@@ -1,0 +1,16 @@
+{
+  "cik": 844965,
+  "company": "TETRA TECHNOLOGIES INC",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2017-12-31",
+  "accession": "0000844965-18-000004",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "status": "not_disclosed",
+  "evidence": "No production volume of any kind is printed. Item 1: \"Since the sales of its proved reserves, Maritech’s remaining oil and gas reserves and production were negligible.\" Item 7A: \"Prior to the disposal of Maritech in March 2018, we were exposed to the commodity price risk associated with Maritech’s oil and natural gas production on its remaining properties. Due to the minimal amount of production, such commodity price risk exposure is not significant.\" Note R (Supplemental Oil and Gas Disclosures) prints only dollar results: \"Oil and gas sales revenues | 538 | 751 | 2,438\" (in thousands) and states that reserve quantities \"have not been presented, as such information is immaterial\".",
+  "years": [],
+  "notes": "TETRA is an oil and gas services company. Its Maritech segment still had a small amount of oil and natural gas production in 2017 (oil and gas sales revenues of $538 thousand) but the filing prints no barrels, Mcf, or equivalent volumes, and no reserve quantity roll-forward.",
+  "uncertain": true,
+  "uncertain_reason": "Rule 12 does not cleanly settle this. The filing says Maritech had minimal 'oil and natural gas production' and prints no volumes, which I read as not_disclosed. It could also be read as no_oil_production: the company says the 2011-2012 property sales 'essentially removed us from the oil and gas exploration and production business', and the filing never says whether the remaining production included crude oil as opposed to natural gas only."
+}

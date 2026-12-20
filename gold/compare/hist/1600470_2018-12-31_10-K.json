@@ -1,0 +1,15 @@
+{
+ "filing": {
+  "cik": 1600470,
+  "company": "Montage Resources Corp",
+  "form": "10-K",
+  "period_end": "2018-12-31"
+ },
+ "field_disagreements": [],
+ "only_in_a": [],
+ "only_in_b": [],
+ "table_as_of": {
+  "a": "2018-12-31",
+  "b": "2018-12-31"
+ }
+}

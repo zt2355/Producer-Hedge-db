@@ -294,3 +294,63 @@ handles it. Entries are appended, never rewritten.
   reports in the run and all of them pass. The rule is in
   `scripts/explain_acceptance_failures.py`; its verdicts are in
   `results/acceptance_failures.csv`: five explained, one timed by date only, none unexplained.
+
+## DQ-19 · Annual reports with no HTML tables (2026-12-20)
+
+- **Where**: ConocoPhillips' 10-Ks for fiscal 2019, 2020 and 2021 (three of the 1,509 kept
+  annual reports).
+- **Symptom**: the linearised text has no table rows at all. The documents are laid out with
+  positioned blocks, not `<table>` elements, so every cell of a table comes out as a line of
+  its own: a row label, then each number on the next lines.
+- **Found by**: counting table rows in the text of every kept annual report
+  (`results/annual_report_sizes.csv`, column `main_table_rows`) while testing the excerpt rule
+  for the production reader.
+- **What it means**: the frozen extractor has not been run on this layout, and the "@n" column
+  markers it relies on are absent. Whether these three filings print crude positions has not
+  been checked. The production excerpt rule treats every line of such a filing as a table row
+  and widens its window (`cqlhedge.production.excerpt`).
+- **Handling**: none yet. The three filings are flagged here; their extraction, when run, is
+  read by hand against the filing.
+
+## DQ-20 · Plain-text annual reports with SGML table tags lose their column layout (2026-12-20)
+
+- **Where**: the three plain-text (`.txt`) annual reports among the kept ones, all for fiscal
+  2006: Meridian Resource, Pioneer Natural Resources, and Swift Energy (later SilverBow).
+- **Symptom**: `llm.filing_text` passes a plain-text filing through line by line only if it
+  holds no `<html>`, `<table>` or `<td>` tag (Appendix Q). These three mark their tables with
+  the old SGML `<TABLE>` tag, so they go through the HTML lineariser, which collapses white
+  space. A filing of 5,500 to 12,300 lines becomes 49 to 99 very long lines, and the columns of
+  its space-aligned tables run together.
+- **Found by**: the same count as DQ-19, and line counts of the stored text against the raw
+  file.
+- **What it means**: the numbers are all still there and in reading order, but the layout that
+  tells a reader which number sits under which heading is gone.
+- **Correction to Appendices Q and R.** They say the one plain-text filing of the history probe
+  (Pioneer's 10-Q for 2006-06-30) was passed through line by line. It was not: it carries the
+  same tag, and its 4,037 lines reached the extractor as 49. The cached response of that run
+  has the request hash of the collapsed text (`443f7380288b9a62`), recomputed on 2026-12-20.
+  The results reported for it stand as results on collapsed text: 16 rows returned, and the
+  four of them drawn for the author's check C were all correct. So the extractor has read one
+  such filing well, and the pass-through branch of `llm.filing_text` has never run on a real
+  filing. `llm.py` is frozen and unchanged.
+- **Handling**: none yet. Options for the backfill, to be decided before these three are run:
+  pass the raw lines to the extractor through its `text` argument, which changes the input and
+  not the prompt, or read the three by hand. Either way their rows are checked against the
+  filing. The old-filing gold sample (Appendix AA) does not contain this layout.
+
+## DQ-21 · Old filings that print hedge volumes per month (2026-12-20)
+
+- **Where**: three of the 18 annual reports in the old-filing gold sample (fiscal 2007, 2012
+  and 2013), as reported by both labellers of each filing.
+- **Symptom**: the position table gives a volume per month. `volume_basis` allows `per_day`
+  and `total` only, and the labelling rules, written from filings of 2024 to 2026, say to
+  transcribe and not to compute. Neither value fits without arithmetic.
+- **What the labellers did**: each of the six, independently, entered the monthly volume times
+  the number of months as a total and flagged every such row uncertain, as ground rule 4 asks.
+  The two labellers of each filing arrived at the same rows.
+- **What it means**: the frozen extractor has no rule for this either. If it enters the monthly
+  figure as a total, the row's volume is wrong by the number of months. This was known before
+  the gold sample is opened and is one of the things the opening will measure; results are
+  reported with and without these three filings.
+- **Handling**: none before opening. The rules are quoted by the frozen prompt and are not
+  changed.

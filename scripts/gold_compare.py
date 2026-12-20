@@ -1,9 +1,9 @@
-"""比对测试集的两份独立标注（gold/labels_a 与 gold/labels_b）。
+"""比对两份独立标注（gold/labels_a 与 gold/labels_b）；默认比测试集，也可指定集合（如 hist）。
 
 屏幕上只打印条数（行数、完全一致、有字段分歧、只在一方出现），不打印任何标签内容，
 主会话可以运行。分歧明细写入 gold/compare/<文件名>.json，只给裁决子代理和作者看。
 
-用法：python3 scripts/gold_compare.py
+用法：python3 scripts/gold_compare.py [SET]
 """
 import json
 import sys
@@ -15,11 +15,12 @@ from cqlhedge.match import pair  # noqa: E402
 
 
 def main():
-    out_dir = GOLD / "compare"
-    out_dir.mkdir(exist_ok=True)
+    which = sys.argv[1] if len(sys.argv) > 1 else "test"
+    out_dir = GOLD / "compare" if which == "test" else GOLD / "compare" / which
+    out_dir.mkdir(parents=True, exist_ok=True)
     tot = [0, 0, 0, 0, 0, 0]
     for n, e in enumerate(manifest()):
-        if e["set"] != "test":
+        if e["set"] != which:
             continue
         pa, pb = label_path(e, "labels_a"), label_path(e, "labels_b")
         if not (pa.exists() and pb.exists()):

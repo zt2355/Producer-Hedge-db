@@ -1,0 +1,173 @@
+{
+  "cik": 1071993,
+  "company": "CONTANGO OIL & GAS CO",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2013-12-31",
+  "accession": "0001071993-14-000005",
+  "url": "https://www.sec.gov/Archives/edgar/data/1071993/000107199314000005/mcf-20131231x10k.htm",
+  "labeller": "hist-A+B (identical; merged mechanically)",
+  "labelled_on": "2026-12-20",
+  "table_as_of": "2013-12-31",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "file_uncertain": false,
+  "file_uncertain_reason": "",
+  "labeller_notes": "[A] Transition-period 10-K (July 1 to December 31, 2013; fiscal year end changed from June 30 to December 31). The only position table is in Note 7 Derivative Instruments, 'The following derivative contracts were in place at December 31, 2013'. Item 7A and Item 1 describe the hedging policy without volumes or prices. Note 19 Subsequent Events reports nothing. Volumes are printed per month (column 'Volume/Month', average volume per month for the remaining contract term); every row is flagged for that. The four natural gas collars in the same table are out of scope. [B] Transition-period 10-K (July 1 to December 31, 2013). Crude positions only in Note 7 Derivative Instruments ('in place at December 31, 2013'); Item 7A refers to the note without a table; Note 19 Subsequent Events reports nothing. Natural gas collars out of scope. The table prints 'Volume/Month' (average volume per month for the remaining contract term); the schema has no per-month basis, so each row's volume_as_printed is the monthly figure times the number of months in the printed period, entered as total, and every row is flagged uncertain for that conversion.",
+  "positions": [
+    {
+      "instrument": "swap",
+      "index": "BRENT",
+      "settle_start": "2014-01",
+      "settle_end": "2014-12",
+      "volume_as_printed": 90000,
+      "volume_basis": "total",
+      "swap_price": 102.1,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Swap",
+      "index_as_printed": "Brent crude oil prices",
+      "settle_as_printed": "Jan 2014-Dec 2014",
+      "index_reference": "",
+      "source_locations": [
+        "Note 7 Derivative Instruments"
+      ],
+      "source_quote": "Crude Oil | Jan 2014-Dec 2014 | Swap | 7,500 Bbls | $102.10 (4) | (558) // footnote: (1) Average volume per month for the remaining contract term // footnote: (2) Average price per unit for the remaining contract term // footnote: (4) Commodity derivative based on Brent crude oil prices",
+      "notes": "Printed volume is 7,500 Bbls under the column head 'Volume/Month (1)', footnote (1) 'Average volume per month for the remaining contract term'. Entered as a total over the settlement period: 7,500 x 12 months = 90,000 Bbls.",
+      "uncertain": true,
+      "uncertain_reason": "[A] Volume is printed per month, which is neither per_day nor total. I applied the per-month unit over the printed period (monthly volume times number of months) and entered the result as a total; the protocol does not settle how to enter a monthly volume. [B] Volume printed per month; no per-month volume_basis exists, so converted to a period total by multiplying by the number of months."
+    },
+    {
+      "instrument": "swap",
+      "index": "BRENT",
+      "settle_start": "2014-01",
+      "settle_end": "2014-06",
+      "volume_as_printed": 12000,
+      "volume_basis": "total",
+      "swap_price": 108.07,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Swap",
+      "index_as_printed": "Brent crude oil prices",
+      "settle_as_printed": "Jan 2014-Jun 2014",
+      "index_reference": "",
+      "source_locations": [
+        "Note 7 Derivative Instruments"
+      ],
+      "source_quote": "Crude Oil | Jan 2014-Jun 2014 | Swap | 2,000 Bbls | $108.07 (4) | (21) // footnote: (1) Average volume per month for the remaining contract term // footnote: (2) Average price per unit for the remaining contract term // footnote: (4) Commodity derivative based on Brent crude oil prices",
+      "notes": "Printed volume is 2,000 Bbls under the column head 'Volume/Month (1)', footnote (1) 'Average volume per month for the remaining contract term'. Entered as a total over the settlement period: 2,000 x 6 months = 12,000 Bbls.",
+      "uncertain": true,
+      "uncertain_reason": "[A] Volume is printed per month, which is neither per_day nor total. I applied the per-month unit over the printed period (monthly volume times number of months) and entered the result as a total; the protocol does not settle how to enter a monthly volume. [B] Volume printed per month; no per-month volume_basis exists, so converted to a period total by multiplying by the number of months."
+    },
+    {
+      "instrument": "swap",
+      "index": "BRENT",
+      "settle_start": "2014-01",
+      "settle_end": "2014-12",
+      "volume_as_printed": 72000,
+      "volume_basis": "total",
+      "swap_price": 106.4,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Swap",
+      "index_as_printed": "Brent crude oil prices",
+      "settle_as_printed": "Jan 2014-Dec 2014",
+      "index_reference": "",
+      "source_locations": [
+        "Note 7 Derivative Instruments"
+      ],
+      "source_quote": "Crude Oil | Jan 2014-Dec 2014 | Swap | 6,000 Bbls | $106.40 (4) | (139) // footnote: (1) Average volume per month for the remaining contract term // footnote: (2) Average price per unit for the remaining contract term // footnote: (4) Commodity derivative based on Brent crude oil prices",
+      "notes": "Printed volume is 6,000 Bbls under the column head 'Volume/Month (1)', footnote (1) 'Average volume per month for the remaining contract term'. Entered as a total over the settlement period: 6,000 x 12 months = 72,000 Bbls.",
+      "uncertain": true,
+      "uncertain_reason": "[A] Volume is printed per month, which is neither per_day nor total. I applied the per-month unit over the printed period (monthly volume times number of months) and entered the result as a total; the protocol does not settle how to enter a monthly volume. [B] Volume printed per month; no per-month volume_basis exists, so converted to a period total by multiplying by the number of months."
+    },
+    {
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2014-01",
+      "settle_end": "2014-03",
+      "volume_as_printed": 120000,
+      "volume_basis": "total",
+      "swap_price": 97.0,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Swap",
+      "index_as_printed": "NYMEX West Texas Intermediate crude oil prices",
+      "settle_as_printed": "Jan 2014-Mar 2014",
+      "index_reference": "",
+      "source_locations": [
+        "Note 7 Derivative Instruments"
+      ],
+      "source_quote": "Crude Oil | Jan 2014-Mar 2014 | Swap | 40,000 Bbls | $97.00 (3) | (171) // footnote: (1) Average volume per month for the remaining contract term // footnote: (2) Average price per unit for the remaining contract term // footnote: (3) Commodity derivative based on NYMEX West Texas Intermediate crude oil prices",
+      "notes": "Printed volume is 40,000 Bbls under the column head 'Volume/Month (1)', footnote (1) 'Average volume per month for the remaining contract term'. Entered as a total over the settlement period: 40,000 x 3 months = 120,000 Bbls.",
+      "uncertain": true,
+      "uncertain_reason": "[A] Volume is printed per month, which is neither per_day nor total. I applied the per-month unit over the printed period (monthly volume times number of months) and entered the result as a total; the protocol does not settle how to enter a monthly volume. [B] Volume printed per month; no per-month volume_basis exists, so converted to a period total by multiplying by the number of months."
+    },
+    {
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2014-04",
+      "settle_end": "2014-05",
+      "volume_as_printed": 64000,
+      "volume_basis": "total",
+      "swap_price": 95.17,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Swap",
+      "index_as_printed": "NYMEX West Texas Intermediate crude oil prices",
+      "settle_as_printed": "Apr 2014-May 2014",
+      "index_reference": "",
+      "source_locations": [
+        "Note 7 Derivative Instruments"
+      ],
+      "source_quote": "Crude Oil | Apr 2014-May 2014 | Swap | 32,000 Bbls | $95.17 (3) | (142) // footnote: (1) Average volume per month for the remaining contract term // footnote: (2) Average price per unit for the remaining contract term // footnote: (3) Commodity derivative based on NYMEX West Texas Intermediate crude oil prices",
+      "notes": "Printed volume is 32,000 Bbls under the column head 'Volume/Month (1)', footnote (1) 'Average volume per month for the remaining contract term'. Entered as a total over the settlement period: 32,000 x 2 months = 64,000 Bbls.",
+      "uncertain": true,
+      "uncertain_reason": "[A] Volume is printed per month, which is neither per_day nor total. I applied the per-month unit over the printed period (monthly volume times number of months) and entered the result as a total; the protocol does not settle how to enter a monthly volume. [B] Volume printed per month; no per-month volume_basis exists, so converted to a period total by multiplying by the number of months."
+    },
+    {
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2014-06",
+      "settle_end": "2014-09",
+      "volume_as_printed": 52000,
+      "volume_basis": "total",
+      "swap_price": 93.22,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Swap",
+      "index_as_printed": "NYMEX West Texas Intermediate crude oil prices",
+      "settle_as_printed": "Jun 2014-Sep 2014",
+      "index_reference": "",
+      "source_locations": [
+        "Note 7 Derivative Instruments"
+      ],
+      "source_quote": "Crude Oil | Jun 2014-Sep 2014 | Swap | 13,000 Bbls | $93.22 (3) | (91) // footnote: (1) Average volume per month for the remaining contract term // footnote: (2) Average price per unit for the remaining contract term // footnote: (3) Commodity derivative based on NYMEX West Texas Intermediate crude oil prices",
+      "notes": "Printed volume is 13,000 Bbls under the column head 'Volume/Month (1)', footnote (1) 'Average volume per month for the remaining contract term'. Entered as a total over the settlement period: 13,000 x 4 months = 52,000 Bbls.",
+      "uncertain": true,
+      "uncertain_reason": "[A] Volume is printed per month, which is neither per_day nor total. I applied the per-month unit over the printed period (monthly volume times number of months) and entered the result as a total; the protocol does not settle how to enter a monthly volume. [B] Volume printed per month; no per-month volume_basis exists, so converted to a period total by multiplying by the number of months."
+    },
+    {
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2014-10",
+      "settle_end": "2014-12",
+      "volume_as_printed": 33000,
+      "volume_basis": "total",
+      "swap_price": 90.61,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "Swap",
+      "index_as_printed": "NYMEX West Texas Intermediate crude oil prices",
+      "settle_as_printed": "Oct 2014-Dec 2014",
+      "index_reference": "",
+      "source_locations": [
+        "Note 7 Derivative Instruments"
+      ],
+      "source_quote": "Crude Oil | Oct 2014-Dec 2014 | Swap | 11,000 Bbls | $90.61 (3) | (60) // footnote: (1) Average volume per month for the remaining contract term // footnote: (2) Average price per unit for the remaining contract term // footnote: (3) Commodity derivative based on NYMEX West Texas Intermediate crude oil prices",
+      "notes": "Printed volume is 11,000 Bbls under the column head 'Volume/Month (1)', footnote (1) 'Average volume per month for the remaining contract term'. Entered as a total over the settlement period: 11,000 x 3 months = 33,000 Bbls.",
+      "uncertain": true,
+      "uncertain_reason": "[A] Volume is printed per month, which is neither per_day nor total. I applied the per-month unit over the printed period (monthly volume times number of months) and entered the result as a total; the protocol does not settle how to enter a monthly volume. [B] Volume printed per month; no per-month volume_basis exists, so converted to a period total by multiplying by the number of months."
+    }
+  ]
+}

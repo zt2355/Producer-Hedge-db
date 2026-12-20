@@ -1,0 +1,32 @@
+{
+  "cik": 1106935,
+  "company": "IVANHOE ENERGY INC",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2007-12-31",
+  "accession": "0000945234-08-000115",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "2007 (year ended December 31, 2007)",
+      "measure": "production",
+      "includes_ngl": false,
+      "components": [
+        {
+          "label_as_printed": "Oil (MBbl) - Total - Production",
+          "value_as_printed": 675,
+          "unit": "mbbl"
+        }
+      ],
+      "source_section": "Supplementary Disclosures About Oil and Gas Production Activities, changes in net proved reserves",
+      "source_quote": "Oil (MBbl) | U.S. | China | Total ... Production | (192) | (483) | (675) | (31)"
+    }
+  ],
+  "notes": "Operating tables in Items 1, 2 and 7 print production only in Boe (682,429 net Boe, 1,870 Boe/d for 2007), with no oil line, so the reserve roll-forward Production line is used per rule 6. Printed in parentheses as a deduction; entered as 675. Gas production 31 MMcf.",
+  "uncertain": false,
+  "uncertain_reason": ""
+}

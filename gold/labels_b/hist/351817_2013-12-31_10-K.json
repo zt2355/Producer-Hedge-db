@@ -1,0 +1,85 @@
+{
+  "cik": 351817,
+  "company": "SILVERBOW RESOURCES, INC.",
+  "form": "10-K",
+  "period_end": "2013-12-31",
+  "accession": "0000351817-14-000009",
+  "url": "https://www.sec.gov/Archives/edgar/data/351817/000035181714000009/a2013-10k.htm",
+  "set": "hist",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "table_as_of": "2013-12-31",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "labeller_notes": "Single oil derivative table in Note 1 (Price-Risk Management Activities), as of December 31, 2013. Item 7A refers to Note 1 and prints no table. Subsequent events note: no material subsequent events. Natural gas and gas basis tables out of scope.",
+  "file_uncertain": false,
+  "file_uncertain_reason": "",
+  "positions": [
+    {
+      "index": "WTI",
+      "settle_start": "2014-01",
+      "settle_end": "2014-12",
+      "volume_basis": "total",
+      "status": "open",
+      "subsequent_event": false,
+      "index_as_printed": "NYMEX WTI Settlements",
+      "settle_as_printed": "2014 Contracts",
+      "index_reference": "",
+      "source_locations": [
+        "Note 1 Summary of Significant Accounting Policies, Price-Risk Management Activities"
+      ],
+      "notes": "",
+      "uncertain": false,
+      "uncertain_reason": "",
+      "instrument": "swap",
+      "volume_as_printed": 462000,
+      "swap_price": 98.19,
+      "instrument_as_printed": "Swaps",
+      "source_quote": "Oil Derivatives(NYMEX WTI Settlements) | Total Volumes (Bbls) | Swap Fixed Price | Purchased Call Price | FloorPrice | Ceiling Price | 2014 Contracts | Swaps | 462,000 | 98.19"
+    },
+    {
+      "index": "WTI",
+      "settle_start": "2014-01",
+      "settle_end": "2014-12",
+      "volume_basis": "total",
+      "status": "open",
+      "subsequent_event": false,
+      "index_as_printed": "NYMEX WTI Settlements",
+      "settle_as_printed": "2014 Contracts",
+      "index_reference": "",
+      "source_locations": [
+        "Note 1 Summary of Significant Accounting Policies, Price-Risk Management Activities"
+      ],
+      "notes": "Purchased call options (column 'Purchased Call Price'), strike $116.60/bbl, 87,000 Bbls, 2014. The instrument list has sold_call only, so entered as other. The policy paragraph mentions purchases of calls and 'participating collars'; the filing does not say whether these calls are paired with the swaps.",
+      "uncertain": true,
+      "uncertain_reason": "Purchased call is not in the instrument list (only sold_call); entered as other with the strike in notes.",
+      "instrument": "other",
+      "volume_as_printed": 87000,
+      "instrument_as_printed": "Calls",
+      "source_quote": "Oil Derivatives(NYMEX WTI Settlements) | Total Volumes (Bbls) | Swap Fixed Price | Purchased Call Price | FloorPrice | Ceiling Price | 2014 Contracts | Calls | 87,000 | 116.60"
+    },
+    {
+      "index": "WTI",
+      "settle_start": "2014-01",
+      "settle_end": "2014-12",
+      "volume_basis": "total",
+      "status": "open",
+      "subsequent_event": false,
+      "index_as_printed": "NYMEX WTI Settlements",
+      "settle_as_printed": "2014 Contracts",
+      "index_reference": "",
+      "source_locations": [
+        "Note 1 Summary of Significant Accounting Policies, Price-Risk Management Activities"
+      ],
+      "notes": "",
+      "uncertain": false,
+      "uncertain_reason": "",
+      "instrument": "two_way_collar",
+      "volume_as_printed": 87000,
+      "floor_price": 95.0,
+      "ceiling_price": 107.3,
+      "instrument_as_printed": "Collars",
+      "source_quote": "Oil Derivatives(NYMEX WTI Settlements) | Total Volumes (Bbls) | Swap Fixed Price | Purchased Call Price | FloorPrice | Ceiling Price | 2014 Contracts | Collars | 87,000 | 95.00 | 107.30"
+    }
+  ]
+}

@@ -197,7 +197,7 @@ about $0.46 per filing; the whole project (254 calls, including three dev runs) 
 - `src/cqlhedge/`: EDGAR download, text linearisation, XBRL parsing, schema and validation,
   LLM extraction, rule baseline, matching, reconciliation, point-in-time checks
 - `scripts/`: universe construction, gold tooling, evaluation, window runs, database, figures
-- `prompts/`: the extraction prompt
+- `prompts/`: the extraction prompt, and the prompt of the production reader
 - `gold/`, `universe/`, `docs/`, `results/`, `output/`, `figures/`, `tests/`
 
 ## Next
@@ -209,6 +209,10 @@ party named in their merger filings. Each of the 217 companies has since been re
 (`universe/pool_company_review_2026-12-19.csv`, Appendices Y and Z): non-producers and subsidiaries that
 file alongside a parent are marked, and every one of the 1,687 annual reports has been fetched,
 checked for its acceptance time and sized. It is not yet cut down to crude producers; that needs
-production read from each 10-K. Then: the fix for swap-option prices, measured on new filings; a second volume
+production read from each 10-K, and a separate reader for that number is defined and costed but
+not yet run (Appendix AB, `docs/production_protocol.md`). Before any backfill the frozen pipeline
+is to be measured on old filings: 18 annual reports for fiscal 2007 to 2022, drawn at random and
+labelled twice, wait for the author's check and are then opened once, with nine more held in
+reserve (Appendix AA). Then: the fix for swap-option prices, measured on new filings; a second volume
 field for asymmetric collars; a source for companies that disclose totals only; gas and NGL
 positions; and deltas, for comparison with swap-dealer positioning in the CFTC data.

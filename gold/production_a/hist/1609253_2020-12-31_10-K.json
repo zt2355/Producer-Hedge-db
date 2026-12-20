@@ -1,0 +1,32 @@
+{
+  "cik": 1609253,
+  "company": "California Resources Corp",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2020-12-31",
+  "accession": "0001609253-21-000047",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "Combined | Year Ended December 31, 2020",
+      "measure": "production",
+      "includes_ngl": false,
+      "components": [
+        {
+          "label_as_printed": "Average daily production - Oil (MBbl/d)",
+          "value_as_printed": 69,
+          "unit": "mbbl_per_day"
+        }
+      ],
+      "source_section": "Items 1 and 2 Business and Properties, Operations, Production, Price and Cost History",
+      "source_quote": "Successor November 1, 2020 - December 31, 2020 | Predecessor January 1, 2020 - October 31, 2020 | Combined Year Ended December 31, 2020 | Year Ended December 31, 2019 | Year Ended December 31, 2018 // Average daily production | Oil (MBbl/d) | 63 | 70 | 69 | 80 | 82"
+    }
+  ],
+  "notes": "Fresh start accounting at October 31, 2020 splits the fiscal year: the table prints Successor (November 1 - December 31, 2020) 63 MBbl/d, Predecessor (January 1 - October 31, 2020) 70 MBbl/d, and a Combined year column 69 MBbl/d. NGLs are on their own line (13) and left out. The MD&A table of average net production by basin prints the same oil totals (63 | 70 | 69) under 'Oil (MBbl/d) | Total'. The filing describes these as average net production volumes.",
+  "uncertain": true,
+  "uncertain_reason": "Fiscal year split into predecessor and successor periods (rule 10). The parts are printed only as daily averages (63 and 70 MBbl/d), which cannot be added as components, so the printed Combined-year daily average (69 MBbl/d) is entered as the single component instead of one component per part."
+}

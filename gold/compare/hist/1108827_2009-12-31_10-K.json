@@ -1,0 +1,15 @@
+{
+ "filing": {
+  "cik": 1108827,
+  "company": "QEP RESOURCES, INC.",
+  "form": "10-K",
+  "period_end": "2009-12-31"
+ },
+ "field_disagreements": [],
+ "only_in_a": [],
+ "only_in_b": [],
+ "table_as_of": {
+  "a": "2009-12-31",
+  "b": "2009-12-31"
+ }
+}

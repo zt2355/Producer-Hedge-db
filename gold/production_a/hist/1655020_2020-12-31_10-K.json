@@ -1,0 +1,32 @@
+{
+  "cik": 1655020,
+  "company": "Extraction Oil & Gas, Inc.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2020-12-31",
+  "accession": "0001655020-21-000118",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "For the Year Ended December 31, 2020",
+      "measure": "sales",
+      "includes_ngl": false,
+      "components": [
+        {
+          "label_as_printed": "Oil sales (Bbl/d)",
+          "value_as_printed": 34270,
+          "unit": "bbl_per_day"
+        }
+      ],
+      "source_section": "Item 7 MD&A, Historical Results of Operations and Operating Expenses (operating data table)",
+      "source_quote": "Oil sales (Bbl/d) | 34,270 | 42,291"
+    }
+  ],
+  "notes": "Daily average taken under rule 4. Annual total printed in the same table as 'Oil sales (MBbl) | 12,543 | 15,436' and in the Item 7 'Sales Volumes' table as 'Oil (MBbl) | 12,543 | 15,436'. NGL is on its own lines (7,945 MBbl; 21,708 Bbl/d) and is left out. The operating tables label all volumes as sales. The reserve roll-forward in the supplemental oil and gas information prints 'Production | (12,543)' in the Crude Oil Mbbls column, the same figure as annual oil sales, and Item 1 calls the BOE/d sales figure 'average net daily production'. The whole fiscal year 2020 falls in the predecessor period (emergence from Chapter 11 on January 20, 2021), so there is no split year.",
+  "uncertain": true,
+  "uncertain_reason": "Only the `measure` field is in doubt, not the number. Rule 6 points to the operating table, which prints oil volumes as 'sales'; rule 5 says to use production volumes if the filing prints them, and the reserve roll-forward does print a 'Production' line with the same oil figure. I entered measure = sales from the operating table."
+}

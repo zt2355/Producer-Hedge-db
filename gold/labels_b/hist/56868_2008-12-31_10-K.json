@@ -1,0 +1,42 @@
+{
+  "cik": 56868,
+  "company": "PRIMEENERGY RESOURCES CORP",
+  "form": "10-K",
+  "period_end": "2008-12-31",
+  "accession": "0001193125-09-072467",
+  "url": "https://www.sec.gov/Archives/edgar/data/56868/000119312509072467/d10k.htm",
+  "set": "hist",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "table_as_of": "2008-12-31",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "labeller_notes": "Only crude disclosure is a two-sentence aggregate in the fair value / derivatives note (Note 11 area): seven crude oil collars, 561 Mbbl in total, floor and ceiling given as ranges, no settlement period and no index. Item 7A says smaller reporting company, no response. No table. Labelled as one aggregate row, flagged uncertain. Gas and interest-rate swaps out of scope.",
+  "file_uncertain": true,
+  "file_uncertain_reason": "Unclear whether an aggregate sentence covering seven collars, with price ranges instead of weighted averages and no settlement period, is in scope as a position; labelled as one row.",
+  "positions": [
+    {
+      "instrument": "two_way_collar",
+      "index": "WTI",
+      "settle_start": "2009-01",
+      "settle_end": "2009-12",
+      "volume_as_printed": 561000,
+      "volume_basis": "total",
+      "floor_price": 60.0,
+      "ceiling_price": 77.4,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "oil price collars",
+      "index_as_printed": "",
+      "settle_as_printed": "",
+      "index_reference": "",
+      "source_locations": [
+        "Notes to Consolidated Financial Statements, derivative commodity instruments paragraph after Level 3 reconciliation"
+      ],
+      "source_quote": "At December 31, 2008, the Company had seven cash flow hedges open: seven crude oil collar arrangements. As of December 31, 2008, the oil price collars covers 561 Mbbl of production at a floor price ranging from $60.00 to $65.00, a ceiling price ranging from $77.40 to $86.50.",
+      "notes": "Seven collars aggregated in one sentence. Floor printed as range $60.00 to $65.00 and ceiling as range $77.40 to $86.50; no weighted average printed, so the low end of each range is entered. Settlement period not printed: 2009 is inferred from the reclassification sentence ('anticipated 2009 production'), but the note also mentions a $356 thousand long-term derivative receivable, so some volume may settle after 2009. Index never named. Text: Assuming no change in commodity prices, after December 31, 2008, the Company would expect to reclassify to the Statement of Operations, over the next 12 months, $1.12 million in after-tax income associated with commodity hedges. This reclassification represents the net short-term receivable associated with open positions currently not reflected in earnings at December 31, 2008 related to anticipated 2009 production.",
+      "uncertain": true,
+      "uncertain_reason": "Aggregate of seven collars; prices printed only as ranges (low ends entered, not weighted averages); settlement period not printed (2009 inferred, long-term receivable suggests some later settlement); index not named (WTI assumed)."
+    }
+  ]
+}

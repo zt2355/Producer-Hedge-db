@@ -1,0 +1,85 @@
+{
+  "cik": 351817,
+  "company": "SILVERBOW RESOURCES, INC.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2013-12-31",
+  "accession": "0000351817-14-000009",
+  "url": "https://www.sec.gov/Archives/edgar/data/351817/000035181714000009/a2013-10k.htm",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "table_as_of": "2013-12-31",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "labeller_notes": "One oil table, in Note 1 (Price-Risk Management Activities), stated as of December 31, 2013: three lines under '2014 Contracts'. Items 1 and 7A only refer to Note 1 and print no positions. The subsequent-events paragraph reports none. Natural gas and natural gas basis tables are out of scope. The 'Calls' line has its price in the 'Purchased Call Price' column: a bought call, which is not in the instrument list, entered as 'other' and flagged. Its volume equals that of the 'Collars' line (87,000 Bbls); the filing does not say whether the two belong to one structure, so they stay two rows as printed.",
+  "file_uncertain": false,
+  "file_uncertain_reason": "",
+  "positions": [
+    {
+      "status": "open",
+      "subsequent_event": false,
+      "index_reference": "",
+      "notes": "",
+      "uncertain": false,
+      "uncertain_reason": "",
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2014-01",
+      "settle_end": "2014-12",
+      "volume_as_printed": 462000,
+      "volume_basis": "total",
+      "swap_price": 98.19,
+      "instrument_as_printed": "Swaps",
+      "index_as_printed": "NYMEX WTI Settlements",
+      "settle_as_printed": "2014 Contracts",
+      "source_locations": [
+        "Note 1 Summary of Significant Accounting Policies, Price-Risk Management Activities"
+      ],
+      "source_quote": "Oil Derivatives(NYMEX WTI Settlements) | 2014 Contracts | Swaps | 462,000 | 98.19"
+    },
+    {
+      "status": "open",
+      "subsequent_event": false,
+      "index_reference": "",
+      "notes": "Purchased call. Strike 116.60 printed in the column 'Purchased Call Price'. No price field entered because ceiling_price is defined as a sold call strike. Same volume as the Collars line of the same table.",
+      "uncertain": true,
+      "uncertain_reason": "A purchased (bought) call is not in the instrument list; entered as 'other' with the strike 116.60 in notes. It may be the upper leg of the collar printed on the next line with the same volume, but the filing does not say so.",
+      "instrument": "other",
+      "index": "WTI",
+      "settle_start": "2014-01",
+      "settle_end": "2014-12",
+      "volume_as_printed": 87000,
+      "volume_basis": "total",
+      "instrument_as_printed": "Calls",
+      "index_as_printed": "NYMEX WTI Settlements",
+      "settle_as_printed": "2014 Contracts",
+      "source_locations": [
+        "Note 1 Summary of Significant Accounting Policies, Price-Risk Management Activities"
+      ],
+      "source_quote": "Oil Derivatives(NYMEX WTI Settlements) | 2014 Contracts | Calls | 87,000 | 116.60"
+    },
+    {
+      "status": "open",
+      "subsequent_event": false,
+      "index_reference": "",
+      "notes": "95.00 sits under 'Collars / Floor Price' and 107.30 under 'Collars / Ceiling Price' (checked with cols).",
+      "uncertain": false,
+      "uncertain_reason": "",
+      "instrument": "two_way_collar",
+      "index": "WTI",
+      "settle_start": "2014-01",
+      "settle_end": "2014-12",
+      "volume_as_printed": 87000,
+      "volume_basis": "total",
+      "floor_price": 95.0,
+      "ceiling_price": 107.3,
+      "instrument_as_printed": "Collars",
+      "index_as_printed": "NYMEX WTI Settlements",
+      "settle_as_printed": "2014 Contracts",
+      "source_locations": [
+        "Note 1 Summary of Significant Accounting Policies, Price-Risk Management Activities"
+      ],
+      "source_quote": "Oil Derivatives(NYMEX WTI Settlements) | 2014 Contracts | Collars | 87,000 | 95.00 | 107.30"
+    }
+  ]
+}

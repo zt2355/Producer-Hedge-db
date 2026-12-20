@@ -1,0 +1,28 @@
+{
+  "cik": 868809,
+  "company": "XTO ENERGY INC",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2007-12-31",
+  "accession": "0001193125-08-038833",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "2007",
+      "measure": "production",
+      "includes_ngl": false,
+      "components": [
+        {"label_as_printed": "Average Daily Production: Oil (Bbls)", "value_as_printed": 47047, "unit": "bbl_per_day"}
+      ],
+      "source_section": "Item 2 Properties, Oil and Gas Production, Sales Prices and Production Costs",
+      "source_quote": "Average Daily Production: | Oil (Bbls) | 47,047 | 45,041 | 39,051"
+    }
+  ],
+  "notes": "Same table prints Total Production Oil (Bbls) 17,172,191 for 2007; daily average entered per rule 4. NGLs printed on their own line and excluded.",
+  "uncertain": false,
+  "uncertain_reason": ""
+}

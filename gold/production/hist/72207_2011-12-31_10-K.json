@@ -1,0 +1,32 @@
+{
+  "cik": 72207,
+  "company": "NOBLE ENERGY INC",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2011-12-31",
+  "accession": "0001140361-12-006454",
+  "labeller": "hist-A+B (agree on the filing's fiscal year; A's record kept)",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "Year Ended December 31, 2011",
+      "measure": "sales",
+      "includes_ngl": false,
+      "components": [
+        {
+          "label_as_printed": "Sales Volumes – Crude Oil & Condensate MBbl/d – Total",
+          "value_as_printed": 66,
+          "unit": "mbbl_per_day"
+        }
+      ],
+      "source_section": "Items 1 and 2 Business and Properties, Sales Volumes, Price and Cost Data",
+      "source_quote": "Sales Volumes | Crude Oil & Condensate MBbl/d | Year Ended December 31, 2011 | Total Consolidated Operations | 64 | 811 | 15 | 100.93 | 3.04 | 48.35 | 5.07 | Equity Investee (3) | 2 | - | 5 | 108.76 | - | 72.71 | Total | 66 | 811 | 20 | 101.13 | 3.04 | 54.84"
+    }
+  ],
+  "notes": "[A] The filing prints sales volumes, not production volumes, in its operating tables. The Total line (66 MBbl/d) is Total Consolidated Operations (64) plus Equity Investee (2); footnote (3) says the equity investee volumes are sales of condensate and LPG from the LPG plant in Equatorial Guinea, with the condensate in the crude oil column and the LPG in the NGLs column. NGLs are a separate column and are left out. The same figures are printed in Item 7 (average daily sales volumes: Total Consolidated Operations 64, Equity Investees 2, Total 66); Item 6 prints Consolidated Crude Oil Sales (MBbl/d) 64. The reserve roll-forward prints production only for crude oil, condensate and NGLs combined. [B] Operating tables (Items 1-2 and MD&A) print only sales volumes by product; same figures in both. The printed Total (66 MBbl/d) includes the equity investee line (2 MBbl/d; footnote: sales of condensate and LPG from the Alba LPG plant); consolidated operations alone are 64 MBbl/d. Footnote (2) says LPG plant volumes are included in the crude oil information for Alba. The reserve roll-forward prints Production only for 'Crude Oil, Condensate and NGLs (MMBbls)': (32) total for 2011.",
+  "uncertain": true,
+  "uncertain_reason": "[B] Rule 5 (production before sales) and rule 6 (operating table first) pull apart: the only production figure is the reserve roll-forward line, which includes NGLs and is in MMBbls; the operating table with oil alone prints sales. Used the operating-table sales total. The crude column also includes some LPG from the Alba plant per footnotes, and the total includes the equity investee."
+}

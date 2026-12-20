@@ -1,0 +1,18 @@
+{
+  "cik": 56868,
+  "company": "PRIMEENERGY RESOURCES CORP",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2008-12-31",
+  "accession": "0001193125-09-072467",
+  "url": "https://www.sec.gov/Archives/edgar/data/56868/000119312509072467/d10k.htm",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "table_as_of": "2008-12-31",
+  "no_crude_positions": true,
+  "no_position_evidence": "Note 11 Financial Instruments: \"At December 31, 2008, the Company had seven cash flow hedges open: seven crude oil collar arrangements.\" ... \"As of December 31, 2008, the oil price collars covers 561 Mbbl of production at a floor price ranging from $60.00 to $65.00, a ceiling price ranging from $77.40 to $86.50.\" Item 7a: \"The Company is a smaller reporting company and no response is required pursuant to this item.\"",
+  "labeller_notes": "The company held seven open crude oil collars at the period end, but the filing has no position table. The only disclosure is one sentence in Note 11 giving the combined volume of the seven collars (561 Mbbl) with a range of floor prices and a range of ceiling prices. It prints no weighted average floor or ceiling, no settlement period, and no pricing index (Note 1 says only 'various market indices'). A row would need a single floor, a single ceiling and settlement months, none of which is printed, so no row was entered (transcribe, do not compute). Item 7a is omitted (smaller reporting company); MD&A, risk factors and the hedging policy paragraph in Note 1 print no volumes or prices. The interest rate swaps in the debt note are out of scope. No subsequent-event positions.",
+  "file_uncertain": true,
+  "file_uncertain_reason": "Not a filing without crude positions: seven crude collars were open. The filing prints one aggregate sentence with a total volume and price ranges (floor $60.00 to $65.00, ceiling $77.40 to $86.50) and no settlement period. The rules exclude summary sentences 'without prices' and aggregate discussion 'without any per-position volume and price'; this sentence has a volume and price ranges, so whether it should be one row (and with which prices and months) is not settled. I entered no row because floor, ceiling and settlement months would all have to be invented.",
+  "positions": []
+}

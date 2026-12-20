@@ -1,0 +1,32 @@
+{
+  "cik": 858470,
+  "company": "Coterra Energy Inc.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2021-12-31",
+  "accession": "0000858470-22-000009",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "2021(1)",
+      "measure": "production",
+      "includes_ngl": false,
+      "components": [
+        {
+          "label_as_printed": "Average Daily Production Volumes - Oil (Mbbl)",
+          "value_as_printed": 89,
+          "unit": "mbbl_per_day"
+        }
+      ],
+      "source_section": "Item 2 Properties, Production, Sales Price and Production Costs",
+      "source_quote": "Average Daily Production Volumes | Oil (Mbbl) | 89 | — | — // (1)On October 1, 2021, we completed the Merger. The production information presented in this table includes Cimarex production for the period subsequent to that date and not Cimarex production for the entire year."
+    }
+  ],
+  "notes": "Same table prints Production Volumes Oil (Mbbl) 8,150 for 2021 (annual total); daily entered per rule 4. Oil appears only after the October 1, 2021 Cimarex merger; 2020 and 2019 show no oil.",
+  "uncertain": true,
+  "uncertain_reason": "The daily figure (89 Mbbl/d) appears to be averaged over the post-merger days only (8,150 / 89 is about 92 days), not over the fiscal year, so daily and annual give very different full-year rates (about 22 Mbbl/d from the total). Entered the daily figure per rule 4; the year is effectively a partial period for oil (rule 10)."
+}

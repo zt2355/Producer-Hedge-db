@@ -1,0 +1,73 @@
+{
+ "filing": {
+  "cik": 813779,
+  "company": "CRIMSON EXPLORATION INC.",
+  "form": "10-K",
+  "period_end": "2012-12-31"
+ },
+ "disagree_on": [],
+ "a": {
+  "cik": 813779,
+  "company": "CRIMSON EXPLORATION INC.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2012-12-31",
+  "accession": "0000813779-13-000005",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "Year Ended December 31, 2012",
+    "measure": "sales",
+    "includes_ngl": false,
+    "components": [
+     {
+      "label_as_printed": "Sales volumes: Crude oil (Bbl)",
+      "value_as_printed": 753980,
+      "unit": "bbl"
+     }
+    ],
+    "source_section": "Item 7 MD&A, Results of Operations, Production",
+    "source_quote": "Sales volumes: | Crude oil (Bbl) | 753,980 | 396,760 | 357,220 | 90.0%"
+   }
+  ],
+  "notes": "Item 2 \"Production, Price and Cost History\" refers to Item 7. The Item 7 table sits under the heading \"Production\" and labels the rows \"Sales volumes\"; entered as sales. Natural gas liquids (300,435 Bbl) are on their own line and left out. The reserve roll-forward in the supplemental information prints Production (754) MBbls for crude oil in 2012, consistent with the operating table.",
+  "uncertain": false,
+  "uncertain_reason": ""
+ },
+ "b": {
+  "cik": 813779,
+  "company": "CRIMSON EXPLORATION INC.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2012-12-31",
+  "accession": "0000813779-13-000005",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "Year Ended December 31, 2012",
+    "measure": "production",
+    "includes_ngl": false,
+    "components": [
+     {
+      "label_as_printed": "Sales volumes: Crude oil (Bbl)",
+      "value_as_printed": 753980,
+      "unit": "bbl"
+     }
+    ],
+    "source_section": "Item 7 MD&A, Results of Operations, Production",
+    "source_quote": "Production | Year Ended December 31, | 2012 | 2011 | Change | Percent Change | Sales volumes: | Crude oil (Bbl) | 753,980 | 396,760 | 357,220 | 90.0%"
+   }
+  ],
+  "notes": "Operating table sits under the heading 'Production' but its rows are labelled 'Sales volumes'; the text below calls the same totals production ('Production was approximately 14.1 Bcfe in 2012'). The reserve roll-forward prints 'Production (754)' MBbls of crude oil for 2012, consistent. NGLs (300,435 Bbl) printed on their own line and excluded. All production in the United States.",
+  "uncertain": true,
+  "uncertain_reason": "Measure: the operating table labels the row 'Sales volumes' under a 'Production' heading; entered as production because the heading, the text and the reserve roll-forward production line all agree with the figure."
+ }
+}

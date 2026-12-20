@@ -1,0 +1,32 @@
+{
+  "cik": 72207,
+  "company": "NOBLE ENERGY INC",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2011-12-31",
+  "accession": "0001140361-12-006454",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "Year Ended December 31, 2011",
+      "measure": "sales",
+      "includes_ngl": false,
+      "components": [
+        {
+          "label_as_printed": "Sales Volumes – Crude Oil & Condensate MBbl/d – Total",
+          "value_as_printed": 66,
+          "unit": "mbbl_per_day"
+        }
+      ],
+      "source_section": "Items 1 and 2 Business and Properties, Sales Volumes, Price and Cost Data",
+      "source_quote": "Sales Volumes | Crude Oil & Condensate MBbl/d | Year Ended December 31, 2011 | Total Consolidated Operations | 64 | 811 | 15 | 100.93 | 3.04 | 48.35 | 5.07 | Equity Investee (3) | 2 | - | 5 | 108.76 | - | 72.71 | Total | 66 | 811 | 20 | 101.13 | 3.04 | 54.84"
+    }
+  ],
+  "notes": "The filing prints sales volumes, not production volumes, in its operating tables. The Total line (66 MBbl/d) is Total Consolidated Operations (64) plus Equity Investee (2); footnote (3) says the equity investee volumes are sales of condensate and LPG from the LPG plant in Equatorial Guinea, with the condensate in the crude oil column and the LPG in the NGLs column. NGLs are a separate column and are left out. The same figures are printed in Item 7 (average daily sales volumes: Total Consolidated Operations 64, Equity Investees 2, Total 66); Item 6 prints Consolidated Crude Oil Sales (MBbl/d) 64. The reserve roll-forward prints production only for crude oil, condensate and NGLs combined.",
+  "uncertain": false,
+  "uncertain_reason": ""
+}

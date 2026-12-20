@@ -1,0 +1,73 @@
+{
+ "filing": {
+  "cik": 880115,
+  "company": "CLAYTON WILLIAMS ENERGY INC /DE",
+  "form": "10-K",
+  "period_end": "2007-12-31"
+ },
+ "disagree_on": [],
+ "a": {
+  "cik": 880115,
+  "company": "CLAYTON WILLIAMS ENERGY INC /DE",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2007-12-31",
+  "accession": "0000880115-08-000004",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "2007",
+    "measure": "production",
+    "includes_ngl": false,
+    "components": [
+     {
+      "label_as_printed": "Average Daily Production: Oil (Bbls): Total",
+      "value_as_printed": 6351,
+      "unit": "bbl_per_day"
+     }
+    ],
+    "source_section": "Item 7 MD&A, Supplemental Information",
+    "source_quote": "Average Daily Production: | Oil (Bbls): | Total | 6,351 | 5,948 | 6,186"
+   }
+  ],
+  "notes": "Daily average taken under rule 4. The annual total is printed as 'Oil (MBbls) | 2,318 | 2,171 | 2,258' in Item 2 (Volumes, Prices and Production Costs) and again in the Item 7 Supplemental Information table. Natural gas liquids are on their own lines (222 MBbls; 608 Bbls per day) and are left out. The daily table also prints oil by area (Permian Basin, North Louisiana, South Louisiana, Austin Chalk (Trend), Other) above the total.",
+  "uncertain": false,
+  "uncertain_reason": ""
+ },
+ "b": {
+  "cik": 880115,
+  "company": "CLAYTON WILLIAMS ENERGY INC /DE",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2007-12-31",
+  "accession": "0000880115-08-000004",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "2007",
+    "measure": "production",
+    "includes_ngl": false,
+    "components": [
+     {
+      "label_as_printed": "Average Daily Production: Oil (Bbls): Total",
+      "value_as_printed": 6351,
+      "unit": "bbl_per_day"
+     }
+    ],
+    "source_section": "Item 7 MD&A, Supplemental Information (Average Daily Production)",
+    "source_quote": "Average Daily Production: | Oil (Bbls): | Total | 6,351 | 5,948 | 6,186"
+   }
+  ],
+  "notes": "Annual total also printed: Oil (MBbls) 2,318 for 2007 (Item 2 Volumes, Prices and Production Costs). NGLs printed separately and excluded.",
+  "uncertain": false,
+  "uncertain_reason": ""
+ }
+}

@@ -1,0 +1,63 @@
+{
+  "cik": 4447,
+  "company": "HESS CORP",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2011-12-31",
+  "accession": "0001193125-12-081827",
+  "url": "https://www.sec.gov/Archives/edgar/data/4447/000119312512081827/d270298d10k.htm",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "table_as_of": "2011-12-31",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "file_uncertain": false,
+  "file_uncertain_reason": "",
+  "labeller_notes": "No position table; positions are given in sentences in Note 17 (Corporate Risk Management). MD&A (Results of Operations, Exploration and Production) prints one combined sentence, 'Brent crude oil hedges using fixed-price swap contracts to hedge 120,000 boepd of crude oil sales volumes for the full year of 2012 at an average price of $107.70 per barrel', which merges the period-end 90,000 b/d with the January 2012 30,000 b/d; treated as a later-dated combined statement, not labelled and not listed as a source location. Not labelled: Brent hedges covering 24,000 barrels per day through 2012 that were closed in 2008 by offsetting contracts (Note 17 and MD&A): a volume is printed but no price for either leg. Not labelled: 'gross volume' tables of corporate risk management contracts (51 million barrels, 'primarily crude oil') and of trading contracts, which carry no prices; energy marketing and trading-partnership derivatives.",
+  "positions": [
+    {
+      "status": "open",
+      "subsequent_event": false,
+      "index_reference": "",
+      "notes": "",
+      "uncertain": true,
+      "uncertain_reason": "No price is printed for this tranche alone. 'The average price for these hedges is $107.70 per barrel' follows both the fourth-quarter 2011 hedges (90,000 b/d) and the January 2012 additions (30,000 b/d), and MD&A prints 120,000 boepd at $107.70, so 107.70 reads as the average of the combined 120,000 b/d; entered for each tranche as printed.",
+      "instrument": "swap",
+      "index": "BRENT",
+      "settle_start": "2012-01",
+      "settle_end": "2012-12",
+      "volume_as_printed": 90000,
+      "volume_basis": "per_day",
+      "swap_price": 107.7,
+      "instrument_as_printed": "fixed-price swap contracts",
+      "index_as_printed": "Brent crude oil",
+      "settle_as_printed": "full year of 2012",
+      "source_locations": [
+        "Note 17 Risk Management and Trading Activities"
+      ],
+      "source_quote": "During the fourth quarter of 2011, the Corporation entered into Brent crude oil hedges using fixed-price swap contracts to hedge the variability of expected future cash flows from 90,000 barrels per day of forecasted crude oil sales volumes for the full year of 2012. In January 2012, the Corporation entered into additional Brent crude oil hedges of 30,000 barrels per day for the full year of 2012. The average price for these hedges is $107.70 per barrel."
+    },
+    {
+      "status": "open",
+      "subsequent_event": true,
+      "index_reference": "",
+      "notes": "Entered after the period end (January 2012). The sentence does not name the instrument; taken as fixed-price swaps because it says 'additional' after the fixed-price swap sentence and MD&A describes the whole 120,000 as fixed-price swap contracts.",
+      "uncertain": true,
+      "uncertain_reason": "No price is printed for this tranche alone. 'The average price for these hedges is $107.70 per barrel' follows both the fourth-quarter 2011 hedges (90,000 b/d) and the January 2012 additions (30,000 b/d), and MD&A prints 120,000 boepd at $107.70, so 107.70 reads as the average of the combined 120,000 b/d; entered for each tranche as printed. The instrument of the January 2012 additions is inferred, not printed in the note sentence.",
+      "instrument": "swap",
+      "index": "BRENT",
+      "settle_start": "2012-01",
+      "settle_end": "2012-12",
+      "volume_as_printed": 30000,
+      "volume_basis": "per_day",
+      "swap_price": 107.7,
+      "instrument_as_printed": "additional Brent crude oil hedges",
+      "index_as_printed": "Brent crude oil",
+      "settle_as_printed": "full year of 2012",
+      "source_locations": [
+        "Note 17 Risk Management and Trading Activities"
+      ],
+      "source_quote": "In January 2012, the Corporation entered into additional Brent crude oil hedges of 30,000 barrels per day for the full year of 2012. The average price for these hedges is $107.70 per barrel."
+    }
+  ]
+}

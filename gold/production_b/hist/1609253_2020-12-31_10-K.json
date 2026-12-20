@@ -1,0 +1,32 @@
+{
+ "cik": 1609253,
+ "company": "California Resources Corp",
+ "set": "hist",
+ "form": "10-K",
+ "period_end": "2020-12-31",
+ "accession": "0001609253-21-000047",
+ "labeller": "hist-B",
+ "labelled_on": "2026-12-20",
+ "status": "reported",
+ "evidence": "",
+ "years": [
+  {
+   "year_offset": 0,
+   "period_as_printed": "Combined 2020",
+   "measure": "production",
+   "includes_ngl": false,
+   "components": [
+    {
+     "label_as_printed": "Oil (MBbl/d) - Total",
+     "value_as_printed": 69,
+     "unit": "mbbl_per_day"
+    }
+   ],
+   "source_section": "Item 7 MD&A, Production and Prices",
+   "source_quote": "Oil (MBbl/d) | Total | 63 | 70 | 69 | 80 | 82 (columns: Successor Nov 1 - Dec 31, 2020 | Predecessor Jan 1 - Oct 31, 2020 | Combined 2020 | 2019 | 2018)"
+  }
+ ],
+ "notes": "Fiscal 2020 split into Predecessor (Jan 1 - Oct 31, 2020: 70 MBbl/d) and Successor (Nov 1 - Dec 31, 2020: 63 MBbl/d) after emergence from Chapter 11; the filing also prints a Combined 2020 column (69 MBbl/d). Item 2 Production, Price and Cost History prints the same figures. NGLs on their own line, excluded.",
+ "uncertain": true,
+ "uncertain_reason": "Predecessor/successor split (rule 10). Parts are daily averages over different lengths, so entering them as components would be summed by code to a wrong annual rate; entered the printed Combined 2020 full-year figure instead."
+}

@@ -25,6 +25,8 @@ def main(argv):
     if not who:
         sys.exit("必须设置环境变量 GOLD_VIEWER（标注者代号）")
     e = manifest()[int(argv[0])]
+    if e["set"] == "hist_reserve" and not (GOLD / "hist_reserve_released").exists():
+        sys.exit("备用集（hist_reserve）在预注册附录放行之前不对任何人开放")
     with (GOLD / "access_log.csv").open("a") as fh:
         fh.write(f"{datetime.now(timezone.utc):%Y-%m-%dT%H:%M:%SZ},{e['set']},{e['cik']},{e['form']},"
                  f"{e['period_end']},{argv[1]},{who}\n")

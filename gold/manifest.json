@@ -278,5 +278,275 @@
   "accession": "0001866175-26-000114",
   "url": "https://www.sec.gov/Archives/edgar/data/1866175/000186617526000114/crgy-20260630.htm",
   "filing_date": "2026-08-03"
+ },
+ {
+  "set": "hist",
+  "cik": 56868,
+  "company": "PRIMEENERGY RESOURCES CORP",
+  "form": "10-K",
+  "period_end": "2008-12-31",
+  "accession": "0001193125-09-072467",
+  "url": "https://www.sec.gov/Archives/edgar/data/56868/000119312509072467/d10k.htm",
+  "filing_date": "2009-04-03"
+ },
+ {
+  "set": "hist",
+  "cik": 1163165,
+  "company": "CONOCOPHILLIPS",
+  "form": "10-K",
+  "period_end": "2007-12-31",
+  "accession": "0000950129-08-001094",
+  "url": "https://www.sec.gov/Archives/edgar/data/1163165/000095012908001094/h53977e10vk.htm",
+  "filing_date": "2008-02-22"
+ },
+ {
+  "set": "hist",
+  "cik": 868809,
+  "company": "XTO ENERGY INC",
+  "form": "10-K",
+  "period_end": "2007-12-31",
+  "accession": "0001193125-08-038833",
+  "url": "https://www.sec.gov/Archives/edgar/data/868809/000119312508038833/d10k.htm",
+  "filing_date": "2008-02-26"
+ },
+ {
+  "set": "hist",
+  "cik": 1106935,
+  "company": "IVANHOE ENERGY INC",
+  "form": "10-K",
+  "period_end": "2007-12-31",
+  "accession": "0000945234-08-000115",
+  "url": "https://www.sec.gov/Archives/edgar/data/1106935/000094523408000115/o39300e10vk.htm",
+  "filing_date": "2008-03-17"
+ },
+ {
+  "set": "hist",
+  "cik": 880115,
+  "company": "CLAYTON WILLIAMS ENERGY INC /DE",
+  "form": "10-K",
+  "period_end": "2007-12-31",
+  "accession": "0000880115-08-000004",
+  "url": "https://www.sec.gov/Archives/edgar/data/880115/000088011508000004/cwei10k123107.htm",
+  "filing_date": "2008-03-14"
+ },
+ {
+  "set": "hist",
+  "cik": 1108827,
+  "company": "QEP RESOURCES, INC.",
+  "form": "10-K",
+  "period_end": "2009-12-31",
+  "accession": "0001108827-10-000002",
+  "url": "https://www.sec.gov/Archives/edgar/data/1108827/000110882710000002/qmr10k4q2009.htm",
+  "filing_date": "2010-03-08"
+ },
+ {
+  "set": "hist",
+  "cik": 351817,
+  "company": "SILVERBOW RESOURCES, INC.",
+  "form": "10-K",
+  "period_end": "2013-12-31",
+  "accession": "0000351817-14-000009",
+  "url": "https://www.sec.gov/Archives/edgar/data/351817/000035181714000009/a2013-10k.htm",
+  "filing_date": "2014-03-03"
+ },
+ {
+  "set": "hist",
+  "cik": 813779,
+  "company": "CRIMSON EXPLORATION INC.",
+  "form": "10-K",
+  "period_end": "2012-12-31",
+  "accession": "0000813779-13-000005",
+  "url": "https://www.sec.gov/Archives/edgar/data/813779/000081377913000005/form10k.htm",
+  "filing_date": "2013-03-15"
+ },
+ {
+  "set": "hist",
+  "cik": 1071993,
+  "company": "CONTANGO OIL & GAS CO",
+  "form": "10-K",
+  "period_end": "2013-12-31",
+  "accession": "0001071993-14-000005",
+  "url": "https://www.sec.gov/Archives/edgar/data/1071993/000107199314000005/mcf-20131231x10k.htm",
+  "filing_date": "2014-03-03"
+ },
+ {
+  "set": "hist",
+  "cik": 72207,
+  "company": "NOBLE ENERGY INC",
+  "form": "10-K",
+  "period_end": "2011-12-31",
+  "accession": "0001140361-12-006454",
+  "url": "https://www.sec.gov/Archives/edgar/data/72207/000114036112006454/form10k.htm",
+  "filing_date": "2012-02-09"
+ },
+ {
+  "set": "hist",
+  "cik": 1104485,
+  "company": "NORTHERN OIL & GAS, INC.",
+  "form": "10-K",
+  "period_end": "2011-12-31",
+  "accession": "0001104485-12-000011",
+  "url": "https://www.sec.gov/Archives/edgar/data/1104485/000110448512000011/form10k_12312011.htm",
+  "filing_date": "2012-02-29"
+ },
+ {
+  "set": "hist",
+  "cik": 4447,
+  "company": "HESS CORP",
+  "form": "10-K",
+  "period_end": "2011-12-31",
+  "accession": "0001193125-12-081827",
+  "url": "https://www.sec.gov/Archives/edgar/data/4447/000119312512081827/d270298d10k.htm",
+  "filing_date": "2012-02-27"
+ },
+ {
+  "set": "hist",
+  "cik": 1600470,
+  "company": "Montage Resources Corp",
+  "form": "10-K",
+  "period_end": "2018-12-31",
+  "accession": "0001564590-19-008021",
+  "url": "https://www.sec.gov/Archives/edgar/data/1600470/000156459019008021/mr-10k_20181231.htm",
+  "filing_date": "2019-03-15"
+ },
+ {
+  "set": "hist",
+  "cik": 10254,
+  "company": "EARTHSTONE ENERGY INC",
+  "form": "10-K",
+  "period_end": "2022-12-31",
+  "accession": "0000010254-23-000058",
+  "url": "https://www.sec.gov/Archives/edgar/data/10254/000001025423000058/este-20221231.htm",
+  "filing_date": "2023-03-08"
+ },
+ {
+  "set": "hist",
+  "cik": 844965,
+  "company": "TETRA TECHNOLOGIES INC",
+  "form": "10-K",
+  "period_end": "2017-12-31",
+  "accession": "0000844965-18-000004",
+  "url": "https://www.sec.gov/Archives/edgar/data/844965/000084496518000004/tti2017123110k.htm",
+  "filing_date": "2018-03-05"
+ },
+ {
+  "set": "hist",
+  "cik": 858470,
+  "company": "Coterra Energy Inc.",
+  "form": "10-K",
+  "period_end": "2021-12-31",
+  "accession": "0000858470-22-000009",
+  "url": "https://www.sec.gov/Archives/edgar/data/858470/000085847022000009/cog-20211231.htm",
+  "filing_date": "2022-03-01"
+ },
+ {
+  "set": "hist",
+  "cik": 1655020,
+  "company": "Extraction Oil & Gas, Inc.",
+  "form": "10-K",
+  "period_end": "2020-12-31",
+  "accession": "0001655020-21-000118",
+  "url": "https://www.sec.gov/Archives/edgar/data/1655020/000165502021000118/xog-20201231.htm",
+  "filing_date": "2021-03-18"
+ },
+ {
+  "set": "hist",
+  "cik": 1609253,
+  "company": "California Resources Corp",
+  "form": "10-K",
+  "period_end": "2020-12-31",
+  "accession": "0001609253-21-000047",
+  "url": "https://www.sec.gov/Archives/edgar/data/1609253/000160925321000047/crc-20201231.htm",
+  "filing_date": "2021-03-11"
+ },
+ {
+  "set": "hist_reserve",
+  "cik": 1172139,
+  "company": "BILL BARRETT CORP",
+  "form": "10-K",
+  "period_end": "2009-12-31",
+  "accession": "0001193125-10-037005",
+  "url": "https://www.sec.gov/Archives/edgar/data/1172139/000119312510037005/d10k.htm",
+  "filing_date": "2010-02-23"
+ },
+ {
+  "set": "hist_reserve",
+  "cik": 1343719,
+  "company": "Energy XXI Ltd",
+  "form": "10-K",
+  "period_end": "2009-06-30",
+  "accession": "0001144204-09-047141",
+  "url": "https://www.sec.gov/Archives/edgar/data/1343719/000114420409047141/v159580_10k.htm",
+  "filing_date": "2009-09-04"
+ },
+ {
+  "set": "hist_reserve",
+  "cik": 77877,
+  "company": "PDC ENERGY, INC.",
+  "form": "10-K",
+  "period_end": "2008-12-31",
+  "accession": "0001140361-09-005340",
+  "url": "https://www.sec.gov/Archives/edgar/data/77877/000114036109005340/form10k.htm",
+  "filing_date": "2009-02-27"
+ },
+ {
+  "set": "hist_reserve",
+  "cik": 1358831,
+  "company": "LEGACY RESERVES LP",
+  "form": "10-K",
+  "period_end": "2013-12-31",
+  "accession": "0001358831-14-000003",
+  "url": "https://www.sec.gov/Archives/edgar/data/1358831/000135883114000003/lgcy1231201310k.htm",
+  "filing_date": "2014-02-21"
+ },
+ {
+  "set": "hist_reserve",
+  "cik": 1288403,
+  "company": "W&T OFFSHORE INC",
+  "form": "10-K",
+  "period_end": "2013-12-31",
+  "accession": "0001564590-14-000635",
+  "url": "https://www.sec.gov/Archives/edgar/data/1288403/000156459014000635/wti-10k_20131231.htm",
+  "filing_date": "2014-03-07"
+ },
+ {
+  "set": "hist_reserve",
+  "cik": 1168054,
+  "company": "CIMAREX ENERGY CO",
+  "form": "10-K",
+  "period_end": "2013-12-31",
+  "accession": "0001047469-14-001366",
+  "url": "https://www.sec.gov/Archives/edgar/data/1168054/000104746914001366/a2218500z10-k.htm",
+  "filing_date": "2014-02-26"
+ },
+ {
+  "set": "hist_reserve",
+  "cik": 732834,
+  "company": "CONTINENTAL RESOURCES, INC",
+  "form": "10-K",
+  "period_end": "2018-12-31",
+  "accession": "0000732834-19-000002",
+  "url": "https://www.sec.gov/Archives/edgar/data/732834/000073283419000002/clr201810-k.htm",
+  "filing_date": "2019-02-19"
+ },
+ {
+  "set": "hist_reserve",
+  "cik": 1281922,
+  "company": "Triangle Petroleum Corp",
+  "form": "10-K",
+  "period_end": "2014-01-31",
+  "accession": "0001047469-14-003862",
+  "url": "https://www.sec.gov/Archives/edgar/data/1281922/000104746914003862/a2219702z10-k.htm",
+  "filing_date": "2014-04-17"
+ },
+ {
+  "set": "hist_reserve",
+  "cik": 945764,
+  "company": "DENBURY INC",
+  "form": "10-K",
+  "period_end": "2018-12-31",
+  "accession": "0000945764-19-000021",
+  "url": "https://www.sec.gov/Archives/edgar/data/945764/000094576419000021/dnr-20181231x10k.htm",
+  "filing_date": "2019-03-01"
  }
 ]

@@ -1,0 +1,15 @@
+{
+ "filing": {
+  "cik": 1104485,
+  "company": "NORTHERN OIL & GAS, INC.",
+  "form": "10-K",
+  "period_end": "2011-12-31"
+ },
+ "field_disagreements": [],
+ "only_in_a": [],
+ "only_in_b": [],
+ "table_as_of": {
+  "a": "2011-12-31",
+  "b": "2011-12-31"
+ }
+}

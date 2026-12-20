@@ -1,0 +1,73 @@
+{
+ "filing": {
+  "cik": 351817,
+  "company": "SILVERBOW RESOURCES, INC.",
+  "form": "10-K",
+  "period_end": "2013-12-31"
+ },
+ "disagree_on": [],
+ "a": {
+  "cik": 351817,
+  "company": "SILVERBOW RESOURCES, INC.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2013-12-31",
+  "accession": "0000351817-14-000009",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "2013",
+    "measure": "production",
+    "includes_ngl": false,
+    "components": [
+     {
+      "label_as_printed": "Production Volume - Oil (MBbl) - 2013 Total",
+      "value_as_printed": 3926,
+      "unit": "mbbl"
+     }
+    ],
+    "source_section": "Item 7 MD&A, Revenues, table of oil and gas sales by quarter",
+    "source_quote": "Production Volume | Oil | (MBbl) | 2013 | Total | 3,926 | 2,320 | 31.9 | 11,746 | $103.42 | $31.39 | $3.32"
+   }
+  ],
+  "notes": "Two operating tables print the same oil figure. Item 2 Properties prints it under 'Net Sales Volume' ('Oil (MBbls) | 3,926 | 3,774 | 3,865', all fields, continuing operations); the MD&A quarterly table prints it under 'Production Volume' (2013 Total 3,926 MBbl). Rule 5 (production before sales) decides for the MD&A table. NGLs are on their own line (2,320 MBbl) and left out. The reserve roll-forward prints Production of 3,926,323 Bbls of oil for 2013. Continuing operations only (New Zealand discontinued since 2007).",
+  "uncertain": false,
+  "uncertain_reason": ""
+ },
+ "b": {
+  "cik": 351817,
+  "company": "SILVERBOW RESOURCES, INC.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2013-12-31",
+  "accession": "0000351817-14-000009",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+   {
+    "year_offset": 0,
+    "period_as_printed": "2013",
+    "measure": "production",
+    "includes_ngl": false,
+    "components": [
+     {
+      "label_as_printed": "Production Volume Oil (MBbl) - 2013 Total",
+      "value_as_printed": 3926,
+      "unit": "mbbl"
+     }
+    ],
+    "source_section": "Item 7 MD&A, quarterly oil and gas sales table",
+    "source_quote": "| Production Volume | Average Price / | Oil | NGL | Gas | Combined ... / | (MBbl) | (MBbl) | (Bcf) | (MBoe) ... / | 2013 / | Total | 3,926 | 2,320 | 31.9 | 11,746 | $103.42 | $31.39 | $3.32"
+   }
+  ],
+  "notes": "MD&A table is headed 'Production Volume'; Item 2 table prints the same 3,926 MBbls as 'Net Sales Volume: Oil (MBbls)' for continuing operations. Reserve roll-forward Production line prints oil 3,926,323 Bbls. NGLs printed on their own line and left out. The glossary says condensate is used synonymously with oil.",
+  "uncertain": false,
+  "uncertain_reason": ""
+ }
+}

@@ -1,0 +1,32 @@
+{
+  "cik": 56868,
+  "company": "PRIMEENERGY RESOURCES CORP",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2008-12-31",
+  "accession": "0001193125-09-072467",
+  "labeller": "hist-A+B (agree on the filing's fiscal year; A's record kept)",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "2008",
+      "measure": "production",
+      "includes_ngl": false,
+      "components": [
+        {
+          "label_as_printed": "Oil (barrels)",
+          "value_as_printed": 658000,
+          "unit": "bbl"
+        }
+      ],
+      "source_section": "Item 2 Properties, Oil and Gas Production",
+      "source_quote": "Oil (barrels) | 658,000 | 561,000 | 456,000"
+    }
+  ],
+  "notes": "[A] Table introduced as 'the Company's net production of crude oil and natural gas for each of the three years ended December 31, 2008', net after royalty interests. The same figure is printed in MD&A ('Barrels of Oil Produced | 658,000') and as the Production line of the reserve quantity table (658,000 bbls). No separate condensate or NGL line is printed. The figures are consolidated and include the affiliated Partnerships the company consolidates. [B] Table is introduced as the Company's net production after royalty interests. Same 658,000 appears in MD&A ('Barrels of Oil Produced') and in the reserve roll-forward Production line. Condensate not mentioned separately.",
+  "uncertain": false,
+  "uncertain_reason": ""
+}

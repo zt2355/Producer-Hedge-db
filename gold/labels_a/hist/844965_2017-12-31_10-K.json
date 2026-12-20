@@ -1,0 +1,18 @@
+{
+  "cik": 844965,
+  "company": "TETRA TECHNOLOGIES INC",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2017-12-31",
+  "accession": "0000844965-18-000004",
+  "url": "https://www.sec.gov/Archives/edgar/data/844965/000084496518000004/tti2017123110k.htm",
+  "labeller": "hist-A",
+  "labelled_on": "2026-12-20",
+  "table_as_of": "2017-12-31",
+  "no_crude_positions": true,
+  "no_position_evidence": "Item 7A, Commodity Price Risk: \"Prior to the disposal of Maritech in March 2018, we were exposed to the commodity price risk associated with Maritech’s oil and natural gas production on its remaining properties. Due to the minimal amount of production, such commodity price risk exposure is not significant.\" Note O (Market Risks and Derivative and Hedge Contracts), under 'Derivative Contracts', lists only the stock Warrants and 30-day foreign currency forward contracts; Item 7A prints only an interest rate table (no swaps) and the foreign currency forward table. Note O says only in general terms: \"Our financial risk management activities may at times involve, among other measures, the use of derivative financial instruments, such as swap and collar agreements, to hedge the impact of market price risk exposures.\" Searched 'swap|collar|floor|ceiling|put|call|hedg|derivativ|NYMEX|WTI' and 'commodity price|commodity deriv|price risk|fixed price': no crude oil derivative position with a volume and a price anywhere in the filing.",
+  "file_uncertain": true,
+  "file_uncertain_reason": "The filing never states outright that there are no commodity derivative contracts. The conclusion rests on the derivative disclosures (Item 7A, Note O) listing only warrants and foreign currency forwards and on the statement that commodity price risk exposure is not significant.",
+  "labeller_notes": "Oil and gas services company; its Maritech segment had negligible oil and gas production in 2017 and was sold on March 1, 2018. No crude oil derivative positions are printed.",
+  "positions": []
+}

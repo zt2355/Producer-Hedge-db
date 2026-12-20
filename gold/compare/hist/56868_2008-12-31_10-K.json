@@ -1,0 +1,24 @@
+{
+ "filing": {
+  "cik": 56868,
+  "company": "PRIMEENERGY RESOURCES CORP",
+  "form": "10-K",
+  "period_end": "2008-12-31"
+ },
+ "field_disagreements": [],
+ "only_in_a": [],
+ "only_in_b": [
+  [
+   "two_way_collar",
+   "WTI",
+   "2009-01",
+   "2009-12",
+   "open",
+   false
+  ]
+ ],
+ "table_as_of": {
+  "a": "2008-12-31",
+  "b": "2008-12-31"
+ }
+}

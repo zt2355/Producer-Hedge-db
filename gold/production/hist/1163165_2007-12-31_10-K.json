@@ -1,0 +1,32 @@
+{
+  "cik": 1163165,
+  "company": "CONOCOPHILLIPS",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2007-12-31",
+  "accession": "0000950129-08-001094",
+  "labeller": "hist-A+B (agree on the filing's fiscal year; A's record kept)",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "2007",
+      "measure": "production",
+      "includes_ngl": false,
+      "components": [
+        {
+          "label_as_printed": "Crude oil produced (Thousands of Barrels Daily) – unlabelled total after Total consolidated and Equity affiliates",
+          "value_as_printed": 854,
+          "unit": "mbbl_per_day"
+        }
+      ],
+      "source_section": "Item 7 MD&A, Segment Results, E&P, Operating Statistics",
+      "source_quote": "Thousands of Barrels Daily | Crude oil produced | Total consolidated | 770 | 856 | 786 | Equity affiliates* | Canada | 27 | - | - | Russia and Caspian | 15 | 15 | 15 | Venezuela | 42 | 101 | 106 | 854 | 972 | 907 // footnote: *Excludes our equity share of LUKOIL, which is reported in the LUKOIL Investment segment."
+    }
+  ],
+  "notes": "[A] The E&P operating table prints consolidated crude oil (770) and equity affiliates (Canada 27, Russia and Caspian 15, Venezuela 42) and then an unlabelled total of 854, which is entered (rule 8). That total includes E&P equity affiliates and excludes the equity share of LUKOIL. The LUKOIL Investment segment table in the same Item 7 prints separately \"Net crude oil production (thousands of barrels daily) | 401 | 360 | 235\", not entered. The supplemental oil and gas statistics print Total consolidated 770 and Total equity affiliates 485 (Russia and Caspian 416, which includes LUKOIL) with no grand total. Syncrude produced (23) is printed on its own line under mining operations and is left out. Natural gas liquids (155) are on their own lines and left out. [B] Total 854 MBD = consolidated 770 plus equity affiliates (Canada 27, Russia and Caspian 15, Venezuela 42), as printed. It excludes the LUKOIL Investment segment, printed separately in MD&A as 'Net crude oil production (thousands of barrels daily) 401' for 2007 (company's estimated net share of LUKOIL), and excludes Syncrude mining (23 MBD, printed on its own line). NGLs (155 MBD) printed on separate lines and excluded.",
+  "uncertain": true,
+  "uncertain_reason": "[A] The printed E&P total (854) leaves out the company's equity share of LUKOIL crude production (401), which the filing reports in a different segment table; no line in the filing prints a company-wide total across both segments. The rules do not say whether the LUKOIL segment figure should be a second component. The total line entered also carries no row label. [B] Company-wide figure is ambiguous: the E&P total excludes the equity share of LUKOIL (401 MBD, a separate segment with no combined total printed), and the Canada equity-affiliate line (27) is likely FCCL SAGD bitumen though printed under crude oil produced."
+}

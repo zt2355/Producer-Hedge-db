@@ -1,0 +1,15 @@
+{
+ "filing": {
+  "cik": 1071993,
+  "company": "CONTANGO OIL & GAS CO",
+  "form": "10-K",
+  "period_end": "2013-12-31"
+ },
+ "field_disagreements": [],
+ "only_in_a": [],
+ "only_in_b": [],
+ "table_as_of": {
+  "a": "2013-12-31",
+  "b": "2013-12-31"
+ }
+}

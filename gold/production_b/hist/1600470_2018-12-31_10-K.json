@@ -1,0 +1,32 @@
+{
+  "cik": 1600470,
+  "company": "Montage Resources Corp",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2018-12-31",
+  "accession": "0001564590-19-008021",
+  "labeller": "hist-B",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "2018",
+      "measure": "production",
+      "includes_ngl": false,
+      "components": [
+        {
+          "label_as_printed": "Average daily production volumes: Oil (Bbls/d)",
+          "value_as_printed": 6515,
+          "unit": "bbl_per_day"
+        }
+      ],
+      "source_section": "Item 2 Properties, Production and Price History",
+      "source_quote": "| 2018 | 2017 | 2016 / | Average daily production volumes(1): / | Oil (Bbls/d) | 6,515 | 4,445 | 3,672"
+    }
+  ],
+  "notes": "Table introduced as net production of natural gas, NGLs and oil. Annual total printed as Oil (MBbls) 2,378.0 in the same table and in MD&A; reserve roll-forward Production line prints 2,377.8 MBbls. NGLs on their own line, left out. Fiscal year precedes the BRMR Merger (closed 2019-02-28).",
+  "uncertain": false,
+  "uncertain_reason": ""
+}

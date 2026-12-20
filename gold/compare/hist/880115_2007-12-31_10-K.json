@@ -1,0 +1,24 @@
+{
+ "filing": {
+  "cik": 880115,
+  "company": "CLAYTON WILLIAMS ENERGY INC /DE",
+  "form": "10-K",
+  "period_end": "2007-12-31"
+ },
+ "field_disagreements": [],
+ "only_in_a": [],
+ "only_in_b": [
+  [
+   "other",
+   "WTI",
+   "2008-01",
+   "2008-12",
+   "closed",
+   false
+  ]
+ ],
+ "table_as_of": {
+  "a": "2007-12-31",
+  "b": "2007-12-31"
+ }
+}

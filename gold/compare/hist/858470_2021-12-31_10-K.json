@@ -1,0 +1,15 @@
+{
+ "filing": {
+  "cik": 858470,
+  "company": "Coterra Energy Inc.",
+  "form": "10-K",
+  "period_end": "2021-12-31"
+ },
+ "field_disagreements": [],
+ "only_in_a": [],
+ "only_in_b": [],
+ "table_as_of": {
+  "a": "2021-12-31",
+  "b": "2021-12-31"
+ }
+}

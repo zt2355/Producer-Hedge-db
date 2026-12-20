@@ -1,0 +1,32 @@
+{
+  "cik": 858470,
+  "company": "Coterra Energy Inc.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2021-12-31",
+  "accession": "0000858470-22-000009",
+  "labeller": "hist-A+B (agree on the filing's fiscal year; A's record kept)",
+  "labelled_on": "2026-12-20",
+  "status": "reported",
+  "evidence": "",
+  "years": [
+    {
+      "year_offset": 0,
+      "period_as_printed": "Year Ended December 31, 2021(1)",
+      "measure": "production",
+      "includes_ngl": false,
+      "components": [
+        {
+          "label_as_printed": "Average Daily Production Volumes – Oil (Mbbl)",
+          "value_as_printed": 89,
+          "unit": "mbbl_per_day"
+        }
+      ],
+      "source_section": "Items 1 and 2 Business and Properties, Production, Sales Price and Production Costs",
+      "source_quote": "Year Ended December 31, | 2021(1) | 2020 | 2019 | Production Volumes | Oil (Mbbl) | 8,150 | — | — | Average Daily Production Volumes | Oil (Mbbl) | 89 | — | — // footnote: (1)On October 1, 2021, we completed the Merger. The production information presented in this table includes Cimarex production for the period subsequent to that date and not Cimarex production for the entire year."
+    }
+  ],
+  "notes": "[A] The table prints both an annual total, Production Volumes Oil (Mbbl) 8,150, and a daily average, Average Daily Production Volumes Oil (Mbbl) 89. Under rule 4 the daily average is entered. The reserve roll-forward prints Production (8,150) Mbbl of oil for 2021, the same as the annual total. NGL is a separate line (7,104 Mbbl; 77 daily) and is left out. The company had no oil production line in 2020 or 2019 (printed as a dash). [B] Same table prints Production Volumes Oil (Mbbl) 8,150 for 2021 (annual total); daily entered per rule 4. Oil appears only after the October 1, 2021 Cimarex merger; 2020 and 2019 show no oil.",
+  "uncertain": true,
+  "uncertain_reason": "[A] The two printed figures do not describe the same thing. Oil production began with the merger on October 1, 2021 (footnote 1), and the printed daily average of 89 Mbbl matches the annual total of 8,150 Mbbl spread over the 92 days after the merger, not over the fiscal year; over 365 days the annual total is about 22 Mbbl per day. Rule 4 says to enter the daily average, so 89 is entered, but for a fiscal-year figure the annual total of 8,150 Mbbl may be the right one. The case also resembles rule 10 (a year in which the production covers fewer than twelve months). [B] The daily figure (89 Mbbl/d) appears to be averaged over the post-merger days only (8,150 / 89 is about 92 days), not over the fiscal year, so daily and annual give very different full-year rates (about 22 Mbbl/d from the total). Entered the daily figure per rule 4; the year is effectively a partial period for oil (rule 10)."
+}

@@ -1,0 +1,41 @@
+{
+  "cik": 1655020,
+  "company": "Extraction Oil & Gas, Inc.",
+  "set": "hist",
+  "form": "10-K",
+  "period_end": "2020-12-31",
+  "accession": "0001655020-21-000118",
+  "url": "https://www.sec.gov/Archives/edgar/data/1655020/000165502021000118/xog-20201231.htm",
+  "labeller": "hist-A+B (identical; merged mechanically)",
+  "labelled_on": "2026-12-20",
+  "table_as_of": "2020-12-31",
+  "no_crude_positions": false,
+  "no_position_evidence": "",
+  "file_uncertain": false,
+  "file_uncertain_reason": "",
+  "labeller_notes": "[A] The only position table is in Note 9 (open commodity derivative contracts as of December 31, 2020): one line, NYMEX WTI crude swaps for 2021. No gas positions are printed. Item 7 MD&A (Derivative Arrangements, Critical Accounting Policies) refers to Note 9 for open positions; its own table of 'historical derivative positions and the settlement amounts' for 2020 and 2019 shows volumes settled during the reporting periods and is not labelled. Item 7A says the information is not required of smaller reporting companies. No subsequent-event disclosure of new derivative positions was found (searched 'subsequent', 'January/February/March 2021', swap/collar/put/call/hedg/derivativ). Most hedges were terminated by counterparties in June 2020 after the Chapter 11 filing (Note 9, Effect of Chapter 11 Cases); that paragraph gives proceeds only, no volumes or prices. [B] Only position table is Note 9 (open contracts as of December 31, 2020); MD&A refers to it. Item 7A says smaller reporting company, not required. The MD&A table of historical derivative positions (puts, calls, swaps settled in 2020 and 2019) is settled volumes and not labelled. Hedges unwound in June 2020 under Chapter 11 printed only as aggregate proceeds. No subsequent-events hedge disclosure found.",
+  "positions": [
+    {
+      "instrument": "swap",
+      "index": "WTI",
+      "settle_start": "2021-01",
+      "settle_end": "2021-12",
+      "volume_as_printed": 2629700,
+      "volume_basis": "total",
+      "swap_price": 50.4,
+      "status": "open",
+      "subsequent_event": false,
+      "instrument_as_printed": "NYMEX WTI Crude Swaps",
+      "index_as_printed": "NYMEX WTI",
+      "settle_as_printed": "2021",
+      "index_reference": "",
+      "source_locations": [
+        "Note 9 Commodity Derivative Instruments"
+      ],
+      "source_quote": "2021 | NYMEX WTI Crude Swaps: | Notional volume (Bbl) | 2,629,700 | Weighted average fixed price ($/Bbl) | 50.40",
+      "notes": "Volume and price are on two consecutive lines under the heading 'NYMEX WTI Crude Swaps:'; the only column head is 2021.",
+      "uncertain": false,
+      "uncertain_reason": ""
+    }
+  ]
+}
