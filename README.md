@@ -203,6 +203,8 @@ about $0.46 per filing; the whole project (254 calls, including three dev runs) 
 ## Next
 
 A longer history comes first. It needs a dated universe and a merger map so that totals are
-like-for-like. Then: the fix for swap-option prices, measured on new filings; a second volume
+like-for-like. A first draft of both is in `universe/pool_*_2026-12-19.csv` (PREREG Appendix X):
+a wide pool of filers by fiscal year from 2006, and for those that stopped reporting, the other
+party named in their merger filings. It is not yet cut down to crude producers. Then: the fix for swap-option prices, measured on new filings; a second volume
 field for asymmetric collars; a source for companies that disclose totals only; gas and NGL
 positions; and deltas, for comparison with swap-dealer positioning in the CFTC data.

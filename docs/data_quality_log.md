@@ -201,7 +201,23 @@ handles it. Entries are appended, never rewritten.
   2020-07-30. The only one of the 254 filings processed so far (230 in the database, 24 in the probe) that fails `pit.check_acceptance`.
 - **Symptom**: the assertion expects a filing accepted after 17:30 ET to carry the next business
   day as its filing date.
-- **Root cause**: not established. The acceptance time in the header and the submissions JSON
-  agree with each other once the known offset is applied.
-- **Handling**: the acceptance time is kept as read; the filing is in the probe output only.
-  To be looked into before a backfill, since the assertion is what validates the time zone.
+- **Root cause** (established 2026-12-19): EDGAR stopped accepting filings on the afternoon of
+  2020-07-30 and the SEC kept that day's filing date for what came in once it resumed. Evidence
+  from every 10-Q and 10-K with that filing date (`scripts/audit_filing_day.py`,
+  `results/filing_day_audit.csv`): of 167, one was accepted between 14:00 and 17:00 and 81
+  between 17:33 and 19:17, Apache among them. The first filing dated 2020-07-31 was accepted at
+  19:20:19 on the 30th, so the cutoff that day sat between 19:17 and 19:20. On three comparison
+  days (2020-07-29, 2020-07-31, 2020-08-06; 1,137 filings) the latest same-day acceptance was
+  17:32:06 and nothing was accepted after 18:00. A registrant's 8-K of the same week states that
+  "technical issues" on EDGAR delayed the acceptance of its filing of July 30
+  (accession 0001193125-20-207185). No SEC notice for the day was found.
+- **What it means for point-in-time use**: nothing changes. The panel is keyed on the
+  acceptance time, 18:46:27 ET, which is when the filing became public. The filing date is used
+  only to validate the time zone, and the market-wide pattern validates it here: an error of an
+  hour or more would not put 81 acceptances in a block ending at 19:17 with the next day's
+  filings starting at 19:20.
+- **Handling**: the assertion and the acceptance time stay as they are; the row keeps its
+  `fail` status in the probe output. In a backfill, each filing that fails the assertion is run
+  through the same audit of its filing day. A failure counts as explained only if the day shows
+  this pattern (a gap in acceptances followed by a block after 17:30 with the same filing date);
+  anything else stops the run.

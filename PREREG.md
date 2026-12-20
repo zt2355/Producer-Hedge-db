@@ -796,3 +796,80 @@ settle. This adds an aggregate and a figure. No extraction was run and no positi
 - **Limits.** The limits of the first figure carry over: the company list is fixed as of 2026,
   so the series is not like-for-like across mergers; filers that disclose totals only are
   absent. Collars with unequal put and call volumes count at the put volume (DQ-14).
+
+### Appendix X (2026-12-19): the failed acceptance check explained; a draft pool of companies by year
+
+Two pieces of groundwork for a longer history. No model calls, no cost, and nothing in the
+extraction, validation or point-in-time modules changed. Project total stays at $134.41.
+
+**1. The one failed acceptance check (DQ-16).** The assertion expects a filing accepted after
+17:30 ET to carry the next business day as its filing date. One Apache 10-Q, accepted at
+18:46:27 on 2020-07-30 and dated that day, fails it. `scripts/audit_filing_day.py` reads the
+acceptance time of every 10-Q and 10-K with a given filing date (`results/filing_day_audit.csv`):
+
+| Filing date | 10-Q and 10-K | Accepted 14:00–17:00 | Accepted that day after 17:30 | Latest same-day acceptance |
+|---|---|---|---|---|
+| 2020-07-29 | 149 | 65 | 2 | 17:32:06 |
+| 2020-07-30 | 167 | 1 | 81 | 19:17:47 |
+| 2020-07-31 | 344 | 117 | 0 | 17:26:59 |
+| 2020-08-06 | 644 | 339 | 4 | 17:31:17 |
+
+EDGAR took almost nothing in on the afternoon of the 30th and then accepted 81 filings between
+17:33 and 19:17 with that day's date; the first filing dated the 31st was accepted at 19:20:19 on
+the 30th. An 8-K filed that week by another registrant says "technical issues" on EDGAR delayed
+the acceptance of its July 30 filing (accession 0001193125-20-207185). No SEC notice for the day
+was found. The acceptance time is therefore right, and it is the time the panel uses. The
+assertion and the `fail` status stay. Rule for a backfill: a filing that fails the assertion is
+explained only if its filing day shows this pattern in the same audit; otherwise the run stops.
+
+**2. A draft pool by fiscal year, 2006 to 2025** (`scripts/universe_by_year.py`,
+`universe/pool_by_year_2026-12-19.csv`, `universe/pool_companies_2026-12-19.csv`). It replaces
+the size estimate of Appendix R, which started in 2009 and used a $1bn revenue floor.
+
+- **Who is in.** A filer enters the pool for fiscal year *y* if (a) its SIC code is 1311, or its
+  code is 1381, 1382 or 1389 and it reports at least $100m of oil and gas properties in XBRL in
+  some year, or it is one of three manual additions with a stated reason (ConocoPhillips and Hess,
+  SIC 2911; Houston Exploration, SIC 1382, gone before XBRL); (b) it filed a 10-K for *y*; and
+  (c) it is large enough, by the first available of: XBRL revenue for the year of at least $100m;
+  year-end total assets of at least $1bn where revenue has no value; for years before the filer's
+  first XBRL data, its first XBRL revenue (no later than 2012) carried back; for filers that never
+  had XBRL data, the market value held by non-affiliates printed on the 10-K cover, at least
+  $250m.
+- **Why $100m.** The floor is meant to lose no company above 10,000 bbl/d of crude. The lowest
+  annual average WTI price in the period is $39.16 in 2020 (EIA), at which 10,000 bbl/d is about
+  $143m of revenue.
+- **Size.** 1,681 company-years and 217 companies; from 57 companies (2025) to 117 (2014), 86 in
+  2006. Size rests on revenue of the year for 1,424 company-years, carried-back revenue for 144,
+  cover market value for 76 and assets for 37. The current 29 companies account for 11 of the 86
+  in 2006 and 20 of the 117 in 2014.
+- **What it is not.** It is not a list of crude producers. EDGAR has no reliable structured
+  crude production (DQ-06), so the cut at 10,000 bbl/d, and the removal of midstream, service,
+  royalty and mineral companies and of subsidiaries that file alongside their parent, need the
+  production tables of the 10-Ks. A column flags 22 companies whose name suggests they do not
+  operate wells.
+- **Companies that stopped reporting.** 155 of the 217 no longer file a 10-K or 10-Q. For each,
+  the script reads the filings around its last periodic report. The other party named on the
+  index pages of merger filings (425, SC TO-T, SC 14D9, SC 13E3, DEFM14A) is found for 79, and
+  for 58 of them that party is itself in the pool. A sentence naming the parties to the merger
+  agreement is copied from the proxy or tender document for 71; one or the other exists for 87.
+  47 have an 8-K reporting bankruptcy in the window. 27 have none of the three and need to be
+  looked up by hand, among them Apache, whose successor after a holding-company reorganisation
+  files under another CIK. The table records evidence. It does not say which party survived or
+  whether the deal closed.
+- **Known gaps.**
+  - Before 2009 a producer outside SIC 1311 can be found only by name. Houston Exploration was
+    found that way; there may be others. `universe/pool_review_other_sic_2026-12-19.csv` lists
+    the 13 filers under SIC 1381, 1382 and 1389 that stopped reporting before XBRL and clear the
+    market-value floor; by name none is a producer (drilling, seismic and service companies).
+  - A company acquired before it filed a 10-K for fiscal 2006 is absent. Kerr-McGee is one: its
+    last 10-K is for 2005, and it filed 10-Qs for the first two quarters of 2006.
+  - Diversified parents with a producing subsidiary and filers of Form 40-F or 20-F are outside.
+  - 173 company-years of 90 filers could not be sized and are listed in
+    `universe/pool_unsized_2026-12-19.csv`; nearly all are partnerships, trusts and shells.
+  - Carried-back revenue is from a later year and misses a company that shrank below the floor
+    before its first XBRL filing.
+  - Names are the current EDGAR names; earlier names are in `former_names`.
+- **Not reproducible to the byte.** The pool is built from EDGAR's live filing lists and frames,
+  which change as filings arrive. The files are dated; the parsing rules are covered by
+  `tests/test_universe.py`.
+
