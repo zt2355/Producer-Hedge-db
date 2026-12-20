@@ -11,6 +11,18 @@ def test_fiscal_year_uses_period_then_filing_date():
     assert u.fiscal_year({"period": "", "filed": "2007-03-15"}) == 2006
 
 
+def test_fiscal_year_ignores_a_report_date_that_is_the_filing_date():
+    # EDGAR 把报告期误记成申报日：这份 2014 年 2 月交的 10-K 属于 2013 财年
+    assert u.fiscal_year({"period": "2014-02-21", "filed": "2014-02-21"}) == 2013
+    assert u.fiscal_year({"period": "2007-02-28", "filed": "2007-03-01"}) == 2006
+    # 财年截止在 3 月底的公司，6 月交的 10-K 属于当年
+    annual = [{"period": "2012-03-31", "filed": "2012-06-14"}, {"period": "2013-03-31", "filed": "2013-06-13"},
+              {"period": "2011-06-09", "filed": "2011-06-16"}]
+    assert u.usual_year_end(annual) == "03-31"
+    assert u.fiscal_year(annual[2], "03-31") == 2011
+    assert u.usual_year_end([]) == "12-31"
+
+
 def test_market_value_takes_the_largest_amount_after_the_anchor():
     text = ("The aggregate market value of the Common Stock, par value $0.01 per share, held by "
             "non-affiliates was approximately $866,816,656 based on the closing price of $17.71.")

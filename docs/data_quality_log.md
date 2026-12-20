@@ -221,3 +221,72 @@ handles it. Entries are appended, never rewritten.
   through the same audit of its filing day. A failure counts as explained only if the day shows
   this pattern (a gap in acceptances followed by a block after 17:30 with the same filing date);
   anything else stops the run.
+
+## DQ-17 · EDGAR report date equal to the filing date on some 10-Ks (2026-12-19)
+
+- **Where**: 15 annual reports of pool companies filed from 2006 on, among them Southwestern
+  Energy (filed 2006-03-06, 2007-03-01, 2012-02-28, 2018-03-01), Helix Energy Solutions
+  (CIK 866829; 2014-02-21, 2015-02-18), Abraxas, Clayton Williams, Northern Oil & Gas, Geokinetics, Regency,
+  Vanguard Natural Resources, Pioneer Southwest and Earthstone.
+- **Symptom**: the `reportDate` field of the EDGAR submissions feed holds the filing date, or a
+  date a few days before it, instead of the fiscal year end. A rule that takes the fiscal year
+  from that field puts the report one year late: Southwestern's 10-K for fiscal 2005 was read as
+  the one for 2006, and the real 2006 report was then hidden behind the 2007 one.
+- **Found by**: checking, for every pool company-year, that the 10-K was filed between 20 and
+  250 days after its period end.
+- **Effect on the draft pool of the same day**: six company-years were missing (Clayton Williams
+  2009, Geokinetics 2008, Helix 2013, Pioneer Southwest 2010, Southwestern 2011 and 2017) and
+  two rows pointed at the report of the year before (Southwestern 2006, Helix 2014). The pool goes from 1,681 to 1,687
+  company-years; the 217 companies are the same.
+- **Handling**: a report date less than 15 days before the filing date is treated as missing.
+  The fiscal year is then the year of the latest fiscal year end before the filing date, using
+  the month and day most common among that company's other annual reports (`fiscal_year` and
+  `usual_year_end` in `scripts/universe_by_year.py`, with tests). The pool files of 2026-12-19
+  were rebuilt with the corrected rule.
+
+## DQ-18 · More filings accepted after 17:30 with a same-day date; one with no acceptance time (2026-12-19)
+
+- **Where**: the 1,687 annual reports of the pool, each run through `pit.check_acceptance`
+  (`scripts/size_annual_reports.py`, `results/annual_report_sizes.csv`). 1,681 pass. Five fail
+  and one has no acceptance time.
+
+  | Filer, fiscal year | Accepted (ET) | Filing date |
+  |---|---|---|
+  | Patterson-UTI, 2010 | 2011-02-14 19:24:05 | 2011-02-14 |
+  | Constellation Energy Partners (now Evolve Transition), 2010 | 2011-02-25 17:41:06 | 2011-02-25 |
+  | Pioneer Southwest, 2010 | 2011-02-25 17:41:09 | 2011-02-25 |
+  | Comstock Resources, 2015 | 2016-02-26 17:55:30 | 2016-02-26 |
+  | Magnolia Oil & Gas (then a blank check company), 2017 | 2018-02-14 18:10:05 | 2018-02-14 |
+
+- **What the filing days look like** (`scripts/audit_filing_day.py`, all 10-Qs and 10-Ks with
+  that filing date, `results/filing_day_audit.csv`):
+
+  | Filing date | 10-Q and 10-K | Accepted 14:00–17:00 | Accepted that day after 17:30 | Latest that day |
+  |---|---|---|---|---|
+  | 2011-02-14 | 361 | 92 | 154 | 19:28:01 |
+  | 2011-02-25 | 384 | 182 | 15 | 17:41:58 |
+  | 2016-02-26 | 430 | 153 | 46 | 18:06:35 |
+  | 2018-02-14 | 185 | 58 | 24 | 18:16:43 |
+
+  None of the four shows the pattern of DQ-16, an afternoon with almost nothing accepted. They
+  are busy days in the annual-report season on which many filings carry that day's date and an
+  acceptance time after 17:30: between 15 and 154, against 0 to 4 on the three ordinary days
+  audited for DQ-16. Each failing filing was accepted before the last of them. The likely
+  reading, not checked against any SEC notice: the filing date follows when a submission
+  arrived and the acceptance stamp comes when EDGAR finished processing it, which ran behind on
+  these days, by up to two hours on 2011-02-14.
+- **What it means for point-in-time use**: nothing changes for these filings. The panel uses
+  the acceptance time. A time-zone error would shift every filing of a company, and each of
+  these companies has all its other annual reports passing.
+- **The rule of DQ-16 was too narrow.** It said a failure is explained only by a gap in
+  acceptances followed by a block. Under that wording these five are unexplained and a backfill
+  would stop. Proposed replacement, written after seeing these days and before any backfill
+  run: a failure is explained if at least 10 other 10-Qs and 10-Ks with the same filing date
+  were accepted after 17:30 that day and the failing filing was accepted no later than the last
+  of them. All five, and the Apache filing of DQ-16, meet it. Anything else still stops the run.
+  `pit.py` is unchanged and the five keep their `fail` status.
+- **No acceptance time**: Ultra Petroleum's 10-K for 2008 (accession 0000950129-09-000482,
+  filed 2009-02-23). The `ACCEPTANCE-DATETIME` field is empty in the EDGAR header and in the
+  full submission file, and the index page shows 00:00:00. Proposed handling: where EDGAR has
+  no acceptance time, the filing counts as public from the end of its filing date, 23:59:59 ET,
+  and the row is marked as timed by date only.

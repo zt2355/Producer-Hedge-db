@@ -117,9 +117,28 @@ def company(cik: int) -> dict | None:
             "former": "; ".join(f["name"] for f in data.get("formerNames", [])), "filings": rows}
 
 
-def fiscal_year(f: dict) -> int:
-    """10-K 所属财年：报告期的年份；老申报没有报告期时，用申报日的前一年。"""
-    return int(f["period"][:4]) if f["period"] else int(f["filed"][:4]) - 1
+MIN_LAG_DAYS = 15        # 10-K 不可能在财年结束后 15 天内交；更短说明 EDGAR 记的报告期是错的
+
+
+def period_is_usable(f: dict) -> bool:
+    """EDGAR 的报告期有时为空，有时误记成申报日当天或前几天（池内公司有 15 份 10-K 如此）。"""
+    return bool(f["period"]) and (date.fromisoformat(f["filed"]) - date.fromisoformat(f["period"])).days >= MIN_LAG_DAYS
+
+
+def usual_year_end(annual: list[dict]) -> str:
+    """这家公司报告期可用的 10-K 里最常见的财年截止月日，没有就按 12-31。"""
+    ends = Counter(f["period"][5:] for f in annual if period_is_usable(f))
+    return ends.most_common(1)[0][0] if ends else "12-31"
+
+
+def fiscal_year(f: dict, year_end: str = "12-31") -> int:
+    """10-K 所属财年：报告期的年份；报告期不可用时，取申报日之前最近一个财年截止日所在的年份。"""
+    if period_is_usable(f):
+        return int(f["period"][:4])
+    y = int(f["filed"][:4])
+    if year_end == "02-29":
+        year_end = "02-28"
+    return y if f"{y}-{year_end}" <= (date.fromisoformat(f["filed"]) - timedelta(days=MIN_LAG_DAYS)).isoformat() else y - 1
 
 
 MONEY = re.compile(r"\$\s*([\d,]+(?:\.\d+)?)\s*(billion|million|thousand)?", re.I)
@@ -262,9 +281,10 @@ def main():
         if co is None:
             continue
         tenk = {}
-        for f in co["filings"]:
-            if f["form"] in ANNUAL_FORMS:
-                tenk[fiscal_year(f)] = f          # 同一财年有多份时取最后申报的
+        annual = [f for f in co["filings"] if f["form"] in ANNUAL_FORMS]
+        year_end = usual_year_end(annual)
+        for f in annual:
+            tenk[fiscal_year(f, year_end)] = f    # 同一财年有多份时取最后申报的
         if not any(y in tenk for y in YEARS):
             continue
         first_xbrl = min((y for y in rev if cik in rev[y]), default=None)

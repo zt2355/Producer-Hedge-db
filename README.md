@@ -205,6 +205,10 @@ about $0.46 per filing; the whole project (254 calls, including three dev runs) 
 A longer history comes first. It needs a dated universe and a merger map so that totals are
 like-for-like. A first draft of both is in `universe/pool_*_2026-12-19.csv` (PREREG Appendix X):
 a wide pool of filers by fiscal year from 2006, and for those that stopped reporting, the other
-party named in their merger filings. It is not yet cut down to crude producers. Then: the fix for swap-option prices, measured on new filings; a second volume
+party named in their merger filings. Each of the 217 companies has since been reviewed
+(`universe/pool_company_review_2026-12-19.csv`, Appendix Y): non-producers and subsidiaries that
+file alongside a parent are marked, and every one of the 1,687 annual reports has been fetched,
+checked for its acceptance time and sized. It is not yet cut down to crude producers; that needs
+production read from each 10-K. Then: the fix for swap-option prices, measured on new filings; a second volume
 field for asymmetric collars; a source for companies that disclose totals only; gas and NGL
 positions; and deltas, for comparison with swap-dealer positioning in the CFTC data.

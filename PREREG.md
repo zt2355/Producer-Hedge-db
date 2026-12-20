@@ -873,3 +873,96 @@ the size estimate of Appendix R, which started in 2009 and used a $1bn revenue f
   which change as filings arrive. The files are dated; the parsing rules are covered by
   `tests/test_universe.py`.
 
+
+### Appendix Y (2026-12-19): the pool reviewed company by company; every pool 10-K fetched, timed and sized
+
+No model was called and nothing was spent. Everything here prepares a backfill and none of it
+is a result about hedging.
+
+**1. A correction to the pool of Appendix X.** EDGAR's report date is wrong on 15 annual reports
+of pool companies: it holds the filing date instead of the fiscal year end (DQ-17). The pool
+took the fiscal year from that field, so six company-years were missing and two rows pointed at
+the report of the year before. With the corrected rule (`fiscal_year`, `usual_year_end` in
+`scripts/universe_by_year.py`) the pool is 1,687 company-years, up from 1,681, of the same 217
+companies; 87 in 2008, 84 in 2009, 82 in 2010, 106 in 2011, 113 in 2013 and 88 in 2017, other
+years as in Appendix X. Size rests on revenue of the year for 1,429, carried-back revenue for
+145, cover market value for 76 and assets for 37. The counts about companies that stopped
+reporting are unchanged. The four pool files keep their date and were rebuilt.
+
+**2. Review of the 217 companies** (`scripts/review_pool.py`,
+`universe/pool_review_notes_2026-12-19.csv`, `universe/pool_company_review_2026-12-19.csv`,
+`universe/pool_by_year_reviewed_2026-12-19.csv`).
+
+- **How.** The opening of each company's business description was read, together with what the
+  filings themselves show by rule: co-registrants on the 10-K, the reduced disclosure format
+  that only wholly-owned subsidiaries may use, and how often the text mentions barrels and
+  hedging terms. 72 companies have a hand-written note, each pointing at a filing by accession
+  number. The other 145 are kept as producers by default and the table says so
+  (`basis = default; not individually reviewed`); their business descriptions are in the table
+  for spot checks.
+- **Rule for what is out.** The rule of the main text, applied to every year: filers that do
+  not own or operate producing oil and gas properties, and filers whose numbers sit inside the
+  consolidated report of another pool company. Where a company is out only for some years (a
+  producer before it was acquired, a subsidiary only after), only those years are dropped.
+- **Result, by company-year.** 1,434 kept, 154 dropped, 99 left open.
+  - Dropped: 5 midstream companies; 4 service companies; a blank check company whose
+    planned merger was terminated; a vehicle that only held units of a pool company; a refiner; 13
+    subsidiaries or holding companies in the years their parent or twin is in the pool (Apache
+    under APA Corp from 2021, EPL under Energy XXI, Berry under Linn, EP Energy LLC, CNX Gas,
+    Encore Energy Partners, Pioneer Southwest, Memorial Production Partners, Atlas Resource
+    Partners, Apco, Rice Energy Operating, Alta Mesa Holdings, Denver Parent); the two Viper
+    registrants, consolidated by Diamondback as in the current list; the refining years of Par
+    Pacific; and the blank-check years of two companies that later bought producing assets.
+  - Left open, because each is a rule to choose once and not a fact to look up: 11 royalty
+    trusts (24 company-years), 5 independent mineral and royalty owners (26), 2 service
+    companies that had a producing subsidiary (40), and one partnership that was both midstream
+    and upstream (9).
+- **The 27 companies of Appendix X with no merger or bankruptcy evidence.** All now have a
+  stated end, with the filing that shows it: 6 are trusts; 6 ended voluntary filing or
+  deregistered while still operating; 4 went private, sold their assets or simply stopped
+  filing; 5 are registrants replaced by a successor or a parent that is in the pool; 2 were
+  acquired; the other four are the blank check company, a foreign filer that moved to Form 40-F
+  before it was acquired, a company that deregistered on the day it signed a restructuring
+  support agreement with its lenders, and a service company.
+- **What it still is not.** Not a list of crude producers. Gas producers are in, and the cut at
+  10,000 bbl/d still needs production read from each 10-K. The review does not say which side
+  of a merger survived beyond what the note for a company states.
+
+**3. Every pool 10-K fetched, timed and sized** (`scripts/size_annual_reports.py`,
+`results/annual_report_sizes.csv`).
+
+- 1,687 annual reports (1,684 10-K, 3 10-KT), none failed to download. Each is linearised by
+  the function the extraction uses.
+- **Acceptance times.** 1,681 pass `pit.check_acceptance`. Five fail and one has no acceptance
+  time in EDGAR (DQ-18). The five were accepted between 17:41 and 19:24 on four busy days of
+  the annual-report season, on each of which between 15 and 154 other 10-Qs and 10-Ks carry
+  the same filing date and an acceptance time after 17:30. None of the four days shows the
+  outage pattern of DQ-16, so under the rule of Appendix X a backfill would have stopped.
+  **Replacement rule, stated after seeing these days and before any backfill run:** a failure
+  is explained if at least 10 other 10-Qs and 10-Ks with the same filing date were accepted
+  after 17:30 that day and the failing filing was accepted no later than the last of them;
+  anything else stops the run. A filing with no acceptance time in EDGAR counts as public from
+  23:59:59 ET on its filing date and is marked as timed by date only. `pit.py` is unchanged.
+- **Financial statements in an exhibit.** 11 reports carry an EX-13 (Murphy Oil 2006 to 2014,
+  Anadarko 2006 and 2007), small next to the main document. The worry that old 10-Ks keep the
+  hedge tables in an exhibit the pipeline does not read does not apply to this pool.
+- **Size.** Median 173,000 input tokens, 90th percentile 225,000, largest 406,000, against a
+  context window of 1,000,000 for the model in use.
+
+**4. Cost estimate for reading the 10-Ks** (`scripts/backfill_cost_estimate.py`,
+`results/backfill_cost_estimate.csv`). Calibrated on the 260 calls already paid for: input
+tokens ≈ 16,030 + characters / 2.91; over the 65 annual reports among them the prediction is
+within 0.3% of the actual total, and for single filings the 5th to 95th percentile of the error
+is −9% to +10%. Output is taken as the mean of those 65 reports, 2,872 tokens; it is the
+weaker half of the estimate, though input is over 90% of the cost.
+
+| Set | 10-Ks | Input tokens (m) | Standard price | Batch price |
+|---|---|---|---|---|
+| Kept | 1,434 | 253 | $1,096 | $548 |
+| Kept and open | 1,533 | 270 | $1,168 | $584 |
+| Whole pool | 1,687 | 294 | $1,274 | $637 |
+
+About $0.76 a report. This covers the hedge extraction of annual reports only. It leaves out
+the quarterly reports, the gold standard for old filings, and reading production. A second
+pass over the same documents for production would cost about as much again unless it shares
+the document with the first call. An estimate, not a quote, and not a decision to spend.
