@@ -354,3 +354,29 @@ handles it. Entries are appended, never rewritten.
   reported with and without these three filings.
 - **Handling**: none before opening. The rules are quoted by the frozen prompt and are not
   changed.
+
+## DQ-22 · Filing dates moved back after acceptance (2026-12-20)
+
+- **Where**: four quarterly reports of three registrants among the 1,932 reports listed for the
+  2015 to 2022 window (Appendix AC). Periods ending 2016-03-31, 2019-09-30 (two) and 2020-06-30.
+- **Symptom**: `pit.check_acceptance` fails. Three were accepted at 18:18, 19:00 and 20:20 ET
+  and carry that day as filing date; one was accepted at 08:56 ET and carries the day before.
+  They do not meet the rule of Appendix Z: on the two 2019 days no other 10-Q or 10-K dated
+  that day was accepted after 17:30, on the 2016 day none was accepted later than this one, and
+  the fourth is the other kind of failure, which the rule does not cover.
+- **What EDGAR shows**: in three of the four headers the date of filing-date change is later
+  than the filing date, by 3, 5 and 13 days; an ordinary filing has the two equal. For the two
+  2019 reports and the 2020 one, the daily index of the following day lists the report under
+  that following day, which is the date the 17:30 rule expects; the submissions list and the
+  header now carry the earlier date. For the 2016 report the following day's index already
+  carries the earlier date. The 2020 report is dated 2020-07-30, the day of the EDGAR outage of
+  DQ-16. The plain reading is that the filer asked for and got an earlier filing date after
+  the fact. The acceptance time is not in doubt: the same registrants' other reports in the
+  window, 25 or more each, pass.
+- **Handling**: none yet. The panel uses the acceptance time, which is the later of the two in
+  all four. The rule for failed checks is not changed; under it these four stop a run, and the
+  author decides before the full window is extracted. A candidate addition, written after
+  seeing them: accept a failure when the header's date of filing-date change is later than the
+  filing date. It would cover three of the four.
+- **Also here**: the layout of DQ-19 (no HTML tables, one cell per line) occurs in nine reports
+  of this window, six of them quarterly.

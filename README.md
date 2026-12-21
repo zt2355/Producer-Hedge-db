@@ -202,7 +202,15 @@ about $0.46 per filing; the whole project (254 calls, including three dev runs) 
 
 ## Next
 
-A longer history comes first. It needs a dated universe and a merger map so that totals are
+The first stretch of history to be read is now fixed: quarterly and annual reports for periods
+ending 2015-12-31 to 2022-06-30, for a given list of companies, so that the result can be set
+against an industry survey of those years that was shared privately. The survey, its numbers
+and its company list are not in this repository. What is: the list of our own filings by
+quarter (1,932 reports from 93 registrants, each fetched, timed and sized,
+`results/window_inventory_summary.csv`), the cost estimate, and the rules of the comparison,
+written before any of those filings is read (PREREG Appendix AC). Earlier years come after.
+
+The wider plan is unchanged. A longer history comes first. It needs a dated universe and a merger map so that totals are
 like-for-like. A first draft of both is in `universe/pool_*_2026-12-19.csv` (PREREG Appendix X):
 a wide pool of filers by fiscal year from 2006, and for those that stopped reporting, the other
 party named in their merger filings. Each of the 217 companies has since been reviewed

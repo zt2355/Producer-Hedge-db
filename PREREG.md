@@ -1236,3 +1236,153 @@ extractor; excerpts are denser in numbers, so the input may run somewhat higher.
 include equity affiliates or noncontrolling interests, some filers print sales and not
 production, and one test filing covers six months. The record says which, in `measure`,
 `includes_ngl` and `notes`, and does not adjust.
+
+### Appendix AC (2026-12-20): a first target for the backfill, reports for 2015 to mid-2022; the filing list and the comparison rules, fixed before any filing in that window is read
+
+An outside reader shared, privately, an industry survey of producer hedging and proposed its
+aggregate oil hedge book as the first benchmark for the backfill. The survey is not public.
+At the request of the person who shared it, the document, its numbers and its company list stay
+out of this repository; what is recorded here is the procedure, counts of our own filings and
+a hash of the company list. No model was called and nothing was spent.
+
+**1. Change of order.** The backfill now starts with reports for periods ending 2015-12-31 to
+2022-06-30, 27 quarter ends, for the survey's companies. If that reproduces the benchmark, the
+series is extended forward to the present. Fiscal 2006 to 2014 comes after that, if at all.
+Appendices AA and AB stand as written; the old-filing gold sample still gates any annual report
+it holds back, and the production reader is not needed for this stage, because the company list
+is given and is not cut by size.
+
+**2. What the benchmark is.** A third party's hand-collected series, described in its own text
+in a few sentences: one snapshot of each company's hedge book per quarter, on a date that varies
+by company and often falls after the period end; crude oil hedged at a fixed price or with
+options, on WTI, Brent and domestic grades; pure basis hedges and NGLs kept apart. It is a
+benchmark and not a set of labels. Agreement with it is evidence that the two collections
+describe the same thing; disagreement has to be traced to a cause before it means anything.
+The accuracy of the extraction continues to rest on gold labels (§4, Appendix AA) and on
+nothing in this appendix.
+
+**3. The company list.** Kept in a file outside the repository; SHA-256 of that file:
+`1faaf3d2b7a19ce33389c120a766f9a4711f9f7338c2555f97af93415a97aa76`. The survey names 92 companies once renamed and reorganised
+companies are written out. Mapped to EDGAR by hand, they are 96 registrants: 94 counted and 2
+listed only because they file a second report on a hedge book already counted through a parent.
+Three registrants are marked as succeeded by another (a holding company placed on top, a
+successor after a reorganisation, a redomiciled parent); in a quarter where the successor
+files, the predecessor's report is not counted.
+
+- 88 of the 92 names were already in the pool of Appendices X to Z, which was built from EDGAR
+  without this list. The four that were not: a mineral owner below the pool's revenue floor, a
+  small producer below it, a utility holding company whose producing subsidiary the survey
+  names, and a foreign filer.
+- The list is wider than the pool's definition of a crude oil producer: it includes gas
+  producers and mineral owners with a few thousand barrels a day. It is followed as given.
+- Out of reach: the foreign filer files Form 40-F throughout the window, and one other company
+  did so for the first four quarters of it. This project reads 10-Q and 10-K only, so those quarters
+  are missing from our side of the comparison and are subtracted from neither side.
+
+**4. The filing list** (`scripts/window_inventory.py`; detail in `data/`, not committed,
+because it would reveal the list; `results/window_inventory_summary.csv` by quarter).
+
+- **Counts.** 1,960 original reports fall on the 27 quarter ends; 89 amended reports are not
+  listed. 1,932 are counted: 499 annual (one of them a transition report) and 1,433 quarterly,
+  from 93 registrants. 28 are not counted: 27 from a second registrant on a hedge book already
+  counted, and one second copy of a quarterly report filed twice with identical text, where the
+  earliest accepted is kept, as the database has always done. Registrants per quarter: 78 at
+  the first, 86 at the most (2018Q2), 48 at the last. No registrant has a missing quarter
+  between its first and last report.
+- **Quarter assignment.** For three reports EDGAR records the filing date as the period end;
+  they are assigned to the last quarter end at least 15 days before filing, the rule already
+  used for annual reports. One of them is an annual report that would otherwise land a quarter
+  late. One registrant changed its fiscal year and filed a November quarter and a transition
+  report to December; the aggregate uses the report that ends on the quarter end.
+- **Size.** Every report was fetched and linearised with the extractor's own function. Input
+  tokens: median 78,000, 90th percentile 193,000, largest 291,000. The layout of DQ-19, a
+  report with no HTML tables, occurs in nine of them, six quarterly.
+- **Gold.** Six annual reports in the window belong to the old-filing gold sample, four to the
+  open set and two to the reserve. They are held back.
+- **Acceptance times.** 1,925 of the 1,932 pass `pit.check_acceptance`. Seven fail. Under the
+  rule of Appendix Z, after auditing five more filing days (`results/filing_day_audit.csv`),
+  three are explained and four are not (DQ-22). The four are quarterly reports whose acceptance
+  time is later than their recorded filing date allows: three accepted in the evening and dated
+  that day, on days when no or almost no other report was, and one accepted the next morning.
+  EDGAR's own records point to the filing date having been moved back afterwards: three of the
+  four headers carry a date of filing-date change 3 to 13 days later, and for three of the four
+  the daily index of the following day lists the report under that following day. The rule is
+  not changed here. As it stands, these four stop a run; none is in the stage 1 quarter. What
+  to do with them is for the author to decide before stage 2. The panel keys on acceptance
+  time, which in all four is the later of the two.
+- **Cost** (method of Appendix Y, calibrated on 260 paid calls). Ten of the reports were
+  already extracted in the history probe and are left out.
+
+| Set | Reports | Input tokens (m) | Standard price | Batch price |
+|---|---|---|---|---|
+| Whole window, still to read | 1,922 | 195 | $898 | $449 |
+| of which annual | 498 | | $399 | |
+| of which quarterly | 1,424 | | $499 | |
+| Stage 1, period ending 2022-06-30 | 48 quarterly | 3.4 | $17 | $8 |
+
+  About $0.80 per annual report and $0.35 per quarterly report. An estimate, not a decision to
+  spend: $15.59 remains under the current cap of $150, so stage 1 at the standard price needs
+  the cap raised. The batch price assumes a wrapper that sends the frozen request through the
+  batch endpoint; that wrapper does not exist yet and `llm.py` is not to be changed.
+
+**5. How our series is built for the comparison.** Fixed now.
+
+- **Rows.** Same as the existing aggregates (`scripts/build_database.py`, Appendix W): crude
+  oil; swap, two-way collar, premium collar, three-way collar, purchased put, put spread; a
+  single outright price index; status open; original filings only. Basis swaps, roll swaps,
+  sold calls and sold puts printed on their own, and swaptions are left out.
+- **Unit.** Total barrels from the day after the snapshot date to the last settlement day,
+  split by calendar year of settlement (`src/cqlhedge/tenor.py`).
+- **Snapshot date, two variants, both reported.** *Period end*: rows that are not subsequent
+  events, counted from the day after the period end. This is the definition used so far.
+  *Latest*: all open rows including subsequent events, counted from the day after the later of
+  the period end and the filing's `table_as_of`. The survey's dating matches the second more
+  closely, so the second is the one compared first; the gap between the two is reported, since
+  it is itself a finding about how much is added between the balance sheet date and the filing.
+- **One hedge book, one registrant.** Per item 3.
+- **Quarter labels.** One of the survey's figures labels a snapshot by the calendar quarter in
+  which it was taken, another by the reporting quarter. This is inferred from the figures (the
+  first has one more point than the second, and a calendar year's hedges last four snapshots in
+  it), and is not stated in the text. Our series is keyed by period end.
+
+**6. Stage 1: one quarter, company by company.** Reports for the period ending 2022-06-30. The
+survey prints, for that snapshot, each surviving company's hedged share of a baseline output
+for each of the next five quarters, and the baseline. Share times baseline gives barrels per
+day per company per quarter, to the precision of two rounded figures.
+
+- For every company and quarter: our barrels per day, the survey's implied figure, the ratio.
+- Reported: how many company-quarters agree within 10%, how many are zero on both sides, and
+  for every other one a cause from this list, assigned after looking at the filing:
+  snapshot date; instrument scope (for example sold options, swaptions); index scope; a source
+  other than the 10-Q; rounding of a small baseline; the survey's figure not reproducible from
+  the filing; an extraction error; not determined.
+- An extraction error found this way is logged in the data quality log with the filing and the
+  row. It does not change the frozen pipeline. Any change it later motivates is evaluated only
+  as §6.5 allows.
+- No pass mark is set on agreement with the survey, because the survey is not ground truth.
+  What is fixed in advance is what gets reported and how a difference is classified.
+
+**7. Stage 2: the full window.** Run only after stage 1 has been read and a budget set.
+
+- The aggregate by snapshot and settlement year, both variants, against the survey's two
+  aggregate figures, read off the page.
+- Composition: the survey's totals may or may not include companies that left its sample. Both
+  versions of our total are computed.
+- The annual reports in the window that belong to the old-filing gold sample stay held back
+  until Appendix AA's set is opened or released; `cqlhedge.holdback` enforces it.
+- Proposed, for the author to confirm: before stage 2, a gold sample of quarterly reports drawn
+  from this filing list and labelled under the unchanged protocol. The frozen extractor has
+  been tested on 10-Qs from 2024 on and probed on 30 older filings (Appendices Q, R); no
+  labelled 10-Q from 2016 to 2022 exists.
+
+**8. What is published.** Our own series and the method. The survey's numbers are not, and
+neither is any statistic from which they could be recovered given our public series: no
+quarter-by-quarter ratios. Published summaries are limited to counts and shares (how many
+company-quarters agree, the split of causes) and to the range of the aggregate ratio. The
+detailed comparison stays outside the repository.
+
+**Limits.** The mapping from names to registrants was made by hand and by one reader. The
+survey's method is known only from its own short description. A match on the aggregate can
+hide offsetting differences, which is why stage 1 is company by company. Quarters reported on
+Form 40-F are missing. Fiscal years that end off the calendar quarter are assigned to the
+nearest calendar quarter end.
