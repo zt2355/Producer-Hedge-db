@@ -1386,3 +1386,92 @@ survey's method is known only from its own short description. A match on the agg
 hide offsetting differences, which is why stage 1 is company by company. Quarters reported on
 Form 40-F are missing. Fiscal years that end off the calendar quarter are assigned to the
 nearest calendar quarter end.
+
+### Appendix AD (2026-12-20): stage 1 of Appendix AC run; one quarter set against the survey, company by company
+
+**What was run.** The frozen pipeline (prompt hash `4bfcb77555409615`, unchanged) on the 48
+quarterly reports for the period ending 2022-06-30 that the filing list of Appendix AC counts,
+one call each, none repeated (`scripts/run_inventory_quarter.py`). Cost $17.06 against an
+estimate of $16.54; $151.47 spent in total, under a cap the author raised to $170 for this run.
+The rows and the raw responses are kept outside the repository for now, because accession
+numbers would give away the company list; whether they can be published is an open question
+and a limit on how far this appendix can be checked from outside.
+
+**What came back.** 350 rows from 37 reports; 11 reports with no crude oil position. No row
+failed validation. The extractor flagged 55 rows and 9 whole reports as uncertain. 16 rows in
+three reports are subsequent events. Of 836 printed numbers, 767 (91.7%) equal an XBRL fact in
+the same filing. 41 hedge-related XBRL facts in 13 reports are not matched to a row; §5 asks
+for none, and these have not been examined yet.
+
+**The comparison**, by the rules of Appendix AC item 6, with the *latest* snapshot variant.
+The survey lists 49 companies for this snapshot; 48 are read, the other files Form 40-F. Five
+quarters each gives 240 company-quarters.
+
+| | Company-quarters | Share |
+|---|---|---|
+| Zero on both sides | 77 | 32.1% |
+| Within 10% | 123 | 51.3% |
+| Outside 10% but inside the rounding of the survey's two printed figures | 8 | 3.3% |
+| Differ | 32 | 13.3% |
+
+Leaving out the cells that are zero on both sides, 131 of 163 agree. 36 of the 48 companies
+agree in all five quarters. Summed over the 48, our barrels per day divided by the survey's
+range from 0.87 to 1.05 across the five quarters (0.85 to 1.01 with the period-end variant).
+Our own total for these 48 reports, in barrels after the snapshot date: 409 million with the
+latest variant, 396 million with the period-end variant.
+
+**The 32 cells that differ**, each traced to the filing and the extracted rows:
+
+| Cause | Cells | Companies |
+|---|---|---|
+| A source other than the 10-Q | 20 | 6 |
+| Instrument scope | 3 | 1 |
+| The survey's figure not reproducible from the filing | 3 | 1 |
+| Not determined | 3 | 1 |
+| Our aggregation rule (not on the list fixed in advance) | 1 | 1 |
+| Snapshot date | 1 | 1 |
+| Rounding of a small baseline | 1 | 1 |
+| Extraction error | 0 | 0 |
+
+- *A source other than the 10-Q.* One company's report gives oil derivatives only as a
+  notional total per instrument type, with no settlement periods or prices, so under the
+  labelling rules it yields no rows; this is the largest single gap. Five reports print one
+  figure for a calendar year, which we spread evenly over it, while the survey's quarters within
+  that year are uneven. For those five the disagreement is about shape within the year.
+- *Instrument scope.* The survey's figure matches ours once swaptions are added. We leave them
+  out as the counterparty's option.
+- *Not reproducible.* The report prints four swap lines; the survey's figure equals two of them.
+- *Not determined.* Swaptions and sold calls, which we leave out, cover most of the gap, and the
+  survey's snapshot is a month later. The two cannot be separated from the filing.
+- *Our aggregation rule.* The extraction is right: the report shows a quarter's swaps fully
+  offset by opposite contracts, and the rows carry `status` `offsetting`. The aggregate counts
+  `open` rows and ignores `offsetting` ones, so it reports a hedge where the net is zero. See
+  finding 1.
+- *Snapshot date.* See finding 2.
+
+No extraction error was found, but this is weaker than it sounds. Cells that agree were not
+checked against the filings, a cell can agree by offsetting errors, and the survey is not
+ground truth. It is one quarter of recent, well-formatted reports.
+
+**Three findings about method.**
+
+1. **Offsetting positions are not netted** (DQ-23). The aggregate of `scripts/build_database.py`
+   and Appendix W should subtract `offsetting` rows from `open` rows of the same kind and
+   period. The published database has no offsetting row (all 1,255 rows are open), so no
+   published number is affected. This run has nine, in two reports. The numbers above are as the
+   rule fixed in advance gives them. A netting rule is proposed for stage 2 and for the
+   database; it is written after seeing this comparison and is the author's to adopt.
+2. **A full table dated after the period end is not read.** The labelling rules say to label
+   the period-end table when a report prints both. So the *latest* variant picks up hedges
+   reported as subsequent events, and not a later table that restates the whole book. At least
+   two of the 48 reports print such a table, and the survey used it. The two variants differ by
+   3% in total barrels here. Reading the later table would be a change to the rules the frozen
+   prompt quotes, which §6.5 governs.
+3. **Annual and total-only disclosure.** A database built from 10-Qs cannot give the quarterly
+   shape inside a year for filers that print one figure per year, and gives nothing for a filer
+   that prints totals only. The stage 2 comparison is by calendar year of settlement, which
+   the first of these does not affect.
+
+**Not done.** Stage 2 has not been run and no budget is set for it. Still open from Appendix
+AC: the four unexplained acceptance checks (DQ-22) and whether to label a gold sample of
+quarterly reports from the window first.

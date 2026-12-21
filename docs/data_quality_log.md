@@ -380,3 +380,18 @@ handles it. Entries are appended, never rewritten.
   filing date. It would cover three of the four.
 - **Also here**: the layout of DQ-19 (no HTML tables, one cell per line) occurs in nine reports
   of this window, six of them quarterly.
+
+## DQ-23 · Offsetting positions counted as hedged in the aggregate (2026-12-20)
+
+- **Where**: the aggregates of `scripts/build_database.py` (hedge book over the next 12 months,
+  and total barrels by settlement year). Found in the first run on 2022 reports (Appendix AD):
+  one report shows a quarter of swaps and an equal volume of contracts entered to offset them.
+- **Symptom**: the rows are right, one `open` and one `offsetting` for the same period. The
+  aggregate keeps rows with `status` `open` and drops the rest, so the offset volume is counted
+  as hedged when the net exposure is zero. In that report it is 87,000 barrels a day for one
+  quarter.
+- **Reach**: `output/hedge_positions.csv` has no `offsetting` row, so the published aggregates
+  and figures are not affected. The 2022 run has nine such rows in two reports.
+- **Handling**: none yet. Proposed: subtract `offsetting` rows from `open` rows of the same
+  instrument class and settlement period before aggregating. To be decided by the author before
+  the full window is aggregated; the position rows themselves do not change.
