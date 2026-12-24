@@ -1500,3 +1500,68 @@ Two things it does show. The out-of-scope filter of `reconcile.py` treats a fact
 priced at $20 or more as crude oil, so propane passes, and it trusts the filer's member, so
 gas tagged under an oil member passes. And the schema records no price for a swaption; the
 strike is in `notes` only. Neither is changed here.
+
+### Appendix AF (2026-12-23): follow-up to stage 1; a spot check, a correction to Appendix AD, earnings releases as a source, and the aggregation script
+
+No model was called for any of this.
+
+**1. Spot check of cells that agree.** Appendix AD checked only the cells that differ. Of the
+131 agreeing cells that are not zero on both sides, 20 were drawn with a fixed seed before any
+was looked at (15 reports). The 27 counted rows behind them were read against the position
+tables in the filing text: volume, prices and settlement period match in all 27, and no
+in-scope crude line for those quarters is missing from the rows. Zero errors in 20 puts the
+share of agreeing cells with a wrong row below about 14% at 95% confidence, no tighter. The
+reader was the session that ran the comparison, reading linearised text.
+
+**2. Correction to Appendix AD.** Two of its cause assignments were wrong or incomplete. Both
+were settled by reading the companies' earnings releases (8-K, Exhibit 99), which had not
+been opened when AD was written.
+
+- The three cells put under *instrument scope* belong under *a source other than the 10-Q*.
+  The 10-Q shows a swaption for the following year; the release, with a table dated a month
+  after the period end, shows no such swaption and a three-way collar of the same volume. The
+  survey's snapshot date for this company is the date of the release's table. Adding the
+  swaption to our figure matched the survey only because the two volumes are equal.
+- The three cells put under *not determined* are determined: the survey's figure equals the
+  release's swaps and collars, the collars being absent from the 10-Q, plus the swaptions we
+  leave out. Two causes at once.
+
+| Cause, corrected | Cells | Companies |
+|---|---|---|
+| A source other than the 10-Q | 23 | 7 |
+| A source other than the 10-Q, and instrument scope | 3 | 1 |
+| The survey's figure not reproducible from the filing | 3 | 1 |
+| Our aggregation rule | 1 | 1 |
+| Snapshot date | 1 | 1 |
+| Rounding of a small baseline | 1 | 1 |
+| Instrument scope alone; not determined; extraction error | 0 | 0 |
+
+The counts of cells that agree and differ are unchanged.
+
+**3. Earnings releases.** For the nine companies behind the first, second and fifth rows of
+that table, the release filed for the same quarter was read.
+
+- In five, the release text has a crude oil hedge table. In two of them the table is by
+  quarter where the 10-Q prints one figure for the year, and the survey's quarterly figures
+  equal the release's. In one it is by quarter for the current year only. In two it is dated
+  about a month after the period end and differs from the 10-Q's.
+- In four, the release text has no hedge table; one attaches slides as images. Where the
+  survey got its quarterly shape for these is not known.
+- For the five, the survey's snapshot date equals the date of the release's table. The
+  survey's main source is likely the release, not the 10-Q.
+- The releases were accepted by EDGAR on the same day as the 10-Q or the day before.
+- A rough text screen over all 48 companies finds a crude hedge table in the release of about
+  20 of the 47 that filed one in the window. The screen was not checked company by company;
+  it missed two tables that had been read by hand before a looser version found them.
+
+So a second public, timestamped source exists for part of what the 10-Q lacks: quarterly
+shape and a later snapshot. It does not cover every company. Reading it would be a new
+extraction task on a different kind of document, with its own gold sample; nothing is decided.
+
+**4. Aggregation script.** `scripts/window_aggregate.py` builds the series of Appendix AC item
+5 from the per-quarter runs: total barrels after the snapshot, by calendar year of settlement,
+for both snapshot variants. It also computes the netting proposed in DQ-23 next to the rule
+fixed in advance: within one filing, instrument class, index and settlement month, open
+volume less offsetting volume, not below zero. On the stage 1 quarter it reproduces Appendix
+AD (396 and 409 million barrels); with netting these are 387 and 399. The netting rule is
+still a proposal.

@@ -211,7 +211,8 @@ quarter (1,932 reports from 93 registrants, each fetched, timed and sized,
 written before any of those filings is read (PREREG Appendix AC). One quarter has been run
 as a first check, the 48 reports for the period ending 2022-06-30: of 240 company-quarters,
 208 agree with the survey, and none of the 32 that differ was traced to an extraction error
-(Appendix AD). Earlier years come after.
+(Appendices AD to AF; most of the 32 trace to earnings releases, which the survey appears to
+have used and the 10-Q does not repeat). Earlier years come after.
 
 The wider plan is unchanged. A longer history comes first. It needs a dated universe and a merger map so that totals are
 like-for-like. A first draft of both is in `universe/pool_*_2026-12-19.csv` (PREREG Appendix X):
