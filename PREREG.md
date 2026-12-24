@@ -1475,3 +1475,28 @@ ground truth. It is one quarter of recent, well-formatted reports.
 **Not done.** Stage 2 has not been run and no budget is set for it. Still open from Appendix
 AC: the four unexplained acceptance checks (DQ-22) and whether to label a gold sample of
 quarterly reports from the window first.
+
+### Appendix AE (2026-12-23): the 41 unmatched XBRL facts of Appendix AD, examined
+
+Appendix AD left 41 hedge-related XBRL facts in 13 reports that no extracted row accounts for.
+§5 asks for none. Each was traced to the filing text and the rows. No model was called.
+
+| What the fact is | Facts | Reports |
+|---|---|---|
+| A subtotal of rows we have, or the average price of one; the rows add up to it exactly | 8 | 3 |
+| Not crude oil: propane swaps, and natural gas the filer tagged in barrels under an oil member | 8 | 3 |
+| The low and high of a price range printed beside the average we record | 8 | 1 |
+| The same volume in another unit: a monthly average, or a period total beside a daily rate | 6 | 2 |
+| A price the schema has no field for, kept in the row's notes: a swaption strike, a put price net of premium | 6 | 4 |
+| Notional totals per instrument type in the report that yields no rows (Appendix AD) | 4 | 1 |
+| Not a derivative: a ceiling-test price caught by the concept filter | 1 | 1 |
+
+None points to a missing or a wrong row, apart from the four that belong to the total-only
+report already counted in Appendix AD. The check of `reconcile.py` is one-sided here: it
+flagged 41 facts and all 41 are explained by how filers tag, which says the rows cover what
+XBRL holds and says nothing about table cells a filer did not tag.
+
+Two things it does show. The out-of-scope filter of `reconcile.py` treats a fact in barrels
+priced at $20 or more as crude oil, so propane passes, and it trusts the filer's member, so
+gas tagged under an oil member passes. And the schema records no price for a swaption; the
+strike is in `notes` only. Neither is changed here.
